@@ -176,15 +176,22 @@ def composition_art(frame_svg: Path, comp_id: str, frame_code: str, voice: str, 
         else:
             camera.append(child)
     ET.SubElement(artwork, svg_tag("rect"), {
-        "id": "entry-wipe", "x": "0", "y": "0", "width": "1080", "height": "1920",
-        # Scene 1 opens on Black Cherry; matching the wipe to its backdrop avoids
-        # a one-frame cream flash when the composition is first seeked to t=0.
+        "id": "entry-wipe", "x": "0", "y": "0",
+        # Scene 1 is already the first beat, so show the presenter at t=0. Other
+        # compositions retain their wipe for transitions between storyboard beats.
+        "width": "0" if scene_kind == "scene-01" else "1080", "height": "1920",
         "fill": "#351E2A" if scene_kind == "scene-01" else ("#F8F3EA" if index % 2 == 0 else "#351E2A"),
     })
     ET.indent(artwork, space="  ")
     artwork_html = ET.tostring(artwork, encoding="unicode")
 
     extra_css = caption_css("17%" if comp_id.startswith("scene-02") else "23%")
+    if scene_kind == "scene-01":
+        entry_camera_js = "tl.to(camera,{scale:1,x:0,y:0,duration:.7,ease:'power3.out',onUpdate:updateCamera},0);"
+    else:
+        entry_camera_js = """tl.fromTo('#art-camera',{opacity:0},{opacity:1,duration:.25,ease:'power1.out'},0)
+  .to(camera,{scale:1,x:0,y:0,duration:.7,ease:'power3.out',onUpdate:updateCamera},.05)
+  .fromTo('#entry-wipe',{attr:{width:1080}},{attr:{width:0},duration:.56,ease:'power3.inOut'},0);"""
     html = f'''<!doctype html><template>
 <style>
 @font-face{{font-family:'Space Grotesk';src:url('assets/fonts/SpaceGrotesk-Variable.ttf') format('truetype');font-weight:300 700}}
@@ -205,9 +212,7 @@ const tl=gsap.timeline({{paused:true}});
 const camera={{scale:1.025,x:0,y:18}};
 const updateCamera=()=>{{const cx=540,cy=760;document.querySelector('#art-camera').setAttribute('transform',`translate(${{cx*(1-camera.scale)+camera.x}} ${{cy*(1-camera.scale)+camera.y}}) scale(${{camera.scale}})`);}};
 updateCamera();
-tl.fromTo('#art-camera',{{opacity:0}},{{opacity:1,duration:.25,ease:'power1.out'}},0)
-  .to(camera,{{scale:1,x:0,y:0,duration:.7,ease:'power3.out',onUpdate:updateCamera}},.05)
-  .fromTo('#entry-wipe',{{attr:{{width:1080}}}},{{attr:{{width:0}},duration:.56,ease:'power3.inOut'}},0);
+{entry_camera_js}
 {scene_motion_js(comp_id, scene_kind, duration, index)}
 {caption_js(comp_id, duration)}
 window.__timelines['{comp_id}']=tl;
