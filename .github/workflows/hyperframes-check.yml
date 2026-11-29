@@ -61,6 +61,11 @@ jobs:
       - name: Install the pinned HyperFrames browser
         run: npx --yes hyperframes@0.9.106 browser ensure
 
+      - name: Install FFmpeg tools for audio checks
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes ffmpeg
+
       - name: Check composition in Chromium
         run: npx --yes hyperframes@0.9.106 check --json
 
