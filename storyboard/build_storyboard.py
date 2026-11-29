@@ -58,6 +58,31 @@ CASE_TINTS = ["#FFE3D3", "#DCEFE4", "#FCE9C2"]
 PALETTE = [PLUM, SAGE, TERRACOTTA, MUSTARD, PEACH, CREAM, ESPRESSO]
 PALETTE_NAMES = ["deep plum", "sage", "terracotta", "mustard", "peach", "cream", "espresso"]
 
+# Current art direction: Cherry Cola Editorial. Legacy constants above stay
+# available to source-illustration recolor maps; authored composition layers
+# are converted in add(), which keeps imported Storyset art untouched.
+BLACK_CHERRY = "#351E2A"
+CHERRY_RED = "#A83F55"
+BUTTER_YELLOW = "#F2D98D"
+POWDER_BLUE = "#C7DCE8"
+WARM_CREAM = "#F8F3EA"
+MUTED_SAGE = "#A8B5A0"
+EDITORIAL_PALETTE = [BLACK_CHERRY, CHERRY_RED, BUTTER_YELLOW, POWDER_BLUE, WARM_CREAM, MUTED_SAGE]
+EDITORIAL_PALETTE_NAMES = ["Black Cherry", "Cherry Red", "Butter Yellow", "Powder Blue", "Warm Cream", "Muted Sage"]
+EDITORIAL_COLOR_MAP = {
+    "#263238": BLACK_CHERRY, ESPRESSO: BLACK_CHERRY, PLUM: BLACK_CHERRY,
+    TERRACOTTA: CHERRY_RED, CORAL: CHERRY_RED,
+    MUSTARD: BUTTER_YELLOW,
+    PEACH: POWDER_BLUE, BLUE: POWDER_BLUE, BLUE_PALE: POWDER_BLUE, LILAC: POWDER_BLUE,
+    BLUE_DARK: BLACK_CHERRY, MUTED: BLACK_CHERRY, "#E3E8ED": POWDER_BLUE,
+    CREAM: WARM_CREAM, PAPER: WARM_CREAM, WHITE: WARM_CREAM,
+    SAGE: MUTED_SAGE, MINT: MUTED_SAGE,
+    "#FFE3D3": POWDER_BLUE, "#DCEFE4": POWDER_BLUE, "#FCE9C2": POWDER_BLUE,
+}
+EDITORIAL_COLOR_MAP = {old.lower(): new for old, new in EDITORIAL_COLOR_MAP.items()}
+PALETTE = EDITORIAL_PALETTE
+PALETTE_NAMES = EDITORIAL_PALETTE_NAMES
+
 ASSETS = {
     "presenter": {"file": ASSETS_DIR / "People-creating-robot_Rafiki.svg", "title": "People Creating Robot · Rafiki", "url": "https://storyset.com/illustration/people-creating-robot/rafiki", "license": "Storyset free with attribution"},
     "feed": {"file": REPO / "Feed-rafiki.svg", "title": "Feed", "url": "https://storyset.com/illustration/feed/rafiki"},
@@ -98,7 +123,7 @@ SCENE1_COMMENT_SOURCES = [
     },
     {
         "id": "narcissistic", "quote": "Nggak sesuai ekspektasi dikit, langsung dibilang narcissistic.",
-        "lines": ["Nggak sesuai ekspektasi dikit,", "langsung dibilang narcissistic."], "sequence": 4,
+        "lines": ["Nggak sesuai ekspektasi", "dikit, langsung dibilang", "narcissistic."], "sequence": 4,
         "alias": "Dito",
         "platform": "Tiruan · tidak berasal dari platform atau akun nyata", "url": "",
         "posted": "Tiruan, ditulis 2026-11-26", "accessed": "2026-11-26", "kind": "TIRUAN (bukan komentar asli)",
@@ -192,7 +217,7 @@ SCENES = [
         "motion": "Komentar masuk cepat mengitari presenter. Presenter menunjuk kamera; garis zoom mengantar ke layar smartphone.",
         "voice": "Guys, pernah nggak sih, cuma karena seseorang nggak membalas chat, kita langsung bilang, 'Dia avoidant!' Teman nggak jadi datang, kita sebut toxic. Lagi sedih beberapa hari, langsung merasa depresi. Atau ketika seseorang nggak sesuai ekspektasi, tiba-tiba kita bilang, 'That's narcissistic!' Wait. Are we actually understanding psychology, or are we just throwing psychological terms everywhere? Welcome to Therapy Speak Gone Wrong. Let's talk about it!",
         "assets": [], "roles": ["Frame presenter live dan antarmuka smartphone dibuat sebagai vektor SVG yang bisa diedit."],
-        "credits": [], "background": "Warm paper, a blue footage frame, and small coral comment accents.",
+        "credits": [], "background": "Black Cherry #351E2A presenter field, Warm Cream comment cards, Butter Yellow emphasis, Cherry Red terms, and Powder Blue accents.",
     },
     {
         "no": 2, "slug": "what-is-therapy-speak", "time": "00:30–01:05", "title": "What Is Therapy Speak?",
@@ -201,7 +226,7 @@ SCENES = [
         "motion": "02A · 00:30–00:45: comments scroll; the gaslighting comment pops out and zooms on the left as the VO names the term. 02B · 00:45–00:55: selected terms lift into a full-screen hashtag stack during the benefits of learning psychology. 02C · 00:55–01:05: the final problem statement arrives on the VO's ‘But here's the problem’ and holds.",
         "voice": "Di era social media, istilah psikologi semakin sering kita dengar. Mulai dari toxic relationship, gaslighting, trauma, sampai narcissistic behavior. Fenomena ini sering disebut sebagai therapy speak, yaitu penggunaan istilah yang berasal dari dunia psikologi atau terapi dalam percakapan sehari-hari. Actually, there's nothing wrong with learning psychological terms. Justru, memahami psikologi bisa membantu kita mengenali emosi, memahami perilaku, dan membangun hubungan yang lebih sehat. But here's the problem: ketika istilah-istilah tersebut digunakan tanpa memahami maknanya, kita bisa salah menilai diri sendiri maupun orang lain.",
         "assets": ["feed"], "roles": ["Feed-rafiki.svg: karakter dan sofa dipisahkan dari seluruh perangkat latar; ukurannya disesuaikan dengan komposisi ruang yang lebih lebar.", "Rak buku, bunga, TV, lukisan, dan latar ruang biru adalah vektor editable.", "Scene-02-komponen.svg: enam komentar tambahan sebagai grup SVG terpisah untuk animasi scroll."],
-        "credits": ["feed"], "background": "02A: cream room, espresso phone, plum UI details, and restrained warm accents. 02B: deep plum full-screen word cloud in Caveat handwritten font, with cream base text and selected terracotta, mustard, and peach terms. 02C: centered sage and terracotta statements.",
+        "credits": ["feed"], "background": "02A: Warm Cream room, Black Cherry phone, Powder Blue feed accents, Cherry Red terms, and Butter Yellow details. 02B: Black Cherry cloud in Caveat with Warm Cream type and selected Cherry Red, Butter Yellow, and Powder Blue terms. 02C: Muted Sage understanding card and Cherry Red misuse card.",
         "frames": [
             {"code": "02A", "slug": "02a-comment-scroll", "title": "Phone Zoom + Comment Scroll", "time": "00:30–00:45"},
             {"code": "02B", "slug": "02b-hashtag-cloud", "title": "Hashtag Cloud Transition", "time": "00:45–00:55"},
@@ -215,7 +240,7 @@ SCENES = [
         "motion": "03A–03C: tiap contoh tampil sendiri; bubble terracotta muncul lebih dulu, lalu koreksi sage. 03B memakai ilustrasi Raka yang sama dengan 4A dan penanda target gagal yang terpisah. 03D: ketiga contoh bertemu dan kalimat penutup tampil di tengah.",
         "voice": "Contoh pertama. Teman kita belum membalas chat selama beberapa jam. Lalu kita langsung menyimpulkan bahwa dia punya avoidant attachment. Padahal, mungkin dia sedang sibuk, kelelahan, atau memang belum sempat membalas. One situation doesn't define someone's entire personality. Contoh kedua. Kita merasa sedih setelah gagal mencapai target. Kemudian langsung menyebut diri sendiri mengalami depresi. Padahal, sedih merupakan emosi manusia yang normal. Kesedihan setelah mengalami kegagalan tidak otomatis menunjukkan adanya gangguan depresi. Contoh ketiga. Seseorang tidak setuju dengan pendapat kita, lalu langsung dituduh melakukan gaslighting. Padahal, disagreement atau perbedaan pendapat tidak otomatis termasuk gaslighting. Kita perlu melihat konteks, pola perilaku, dan bagaimana tindakan tersebut terjadi.",
         "assets": ["texting", "student_stress", "couple"], "roles": ["Texting-rafiki.svg: pesan belum dibalas di 03A.", "Student-stress_Rafiki.svg: Raka dari pose 4A dipakai kembali di 03B; penanda target gagal menjadi overlay animasi terpisah.", "Couple stress-rafiki.svg: konteks perbedaan pendapat."],
-        "credits": ["texting", "student_stress", "couple"], "background": "Case 1 peach tint #FFE3D3, Case 2 sage tint #DCEFE4, and Case 3 mustard tint #FCE9C2; terracotta labels and sage corrections use the PDF's contrast rules.",
+        "credits": ["texting", "student_stress", "couple"], "background": "Powder Blue field for each independent case; Warm Cream illustration cards; Cherry Red mistaken labels; Muted Sage corrections; Butter Yellow insight accents.",
         "frames": [
             {"code": "03A", "slug": "03a-case-01-avoidant", "title": "Case 1 · Unanswered Message", "time": "01:05–01:20"},
             {"code": "03B", "slug": "03b-case-02-depressed", "title": "Case 2 · Sadness After Failure", "time": "01:20–01:35"},
@@ -232,7 +257,7 @@ SCENES = [
         "assets": ["feeling_blue", "couple", "bullying", "research"],
         "roles": ["04A · Feeling Blue: emosi sedih menjadi self-label.", "04B · Couple Stress: beda pendapat berubah menjadi label personal dan jarak.", "04C · Bullying: stigma divisualkan sebagai pelabelan yang mengucilkan seseorang; kartu konteks menjaga pengalaman tetap terlihat kompleks.", "04D · Research Paper: menutup rantai dengan bukti dan konteks; teks layar muncul terakhir."],
         "credits": ["feeling_blue", "couple", "bullying", "research"],
-        "background": "04A peach, 04B mustard, 04C sage, and 04D cream; terracotta marks careless labels, sage carries context, and plum anchors the closing statement.",
+        "background": "Warm Cream scene field; Raka in Powder Blue and Dina in Muted Sage; Cherry Red marks unsupported labels and conflict; Butter Yellow highlights emotion and context.",
         "frames": [
             {"code": "04A", "slug": "04a-emotions-misunderstood", "title": "Normal Emotions Misread", "time": "01:55–02:08"},
             {"code": "04B", "slug": "04b-label-causes-conflict", "title": "A Label Turns Disagreement Into Conflict", "time": "02:08–02:15"},
@@ -247,7 +272,7 @@ SCENES = [
         "motion": "Dokumen terbuka dengan gerak lembaran, empat kartu pasal masuk bertahap dengan aksen penanda, lalu pita dasar ilmiah menyapu sebagai penutup. Tidak ada judul produksi, timestamp, atau footer di dalam frame.",
         "voice": "That's also why ethical responsibility matters when we talk about psychology. Dalam Kode Etik Psikologi Indonesia, ada beberapa prinsip yang relevan dengan fenomena ini. Pasal 9 menekankan bahwa keputusan psikolog dan ilmuwan psikologi harus didasarkan pada pengetahuan ilmiah dan sikap profesional yang telah teruji. Artinya, psychological claims should not be based on assumptions or viral trends alone. Pasal 15 membahas penghindaran dampak buruk. Jadi, informasi psikologi perlu disampaikan dengan mempertimbangkan kemungkinan dampaknya terhadap orang lain. Pasal 28 mengingatkan bahwa pernyataan publik harus disampaikan secara bijaksana, jujur, teliti, dan hati-hati, serta berpedoman pada dasar ilmiah. Sementara itu, Pasal 31 menekankan bahwa pernyataan melalui media harus konsisten dengan kode etik dan didasarkan pada pengetahuan serta praktik psikologi yang tepat. So, sharing psychology is not just about being relatable. It's also about being responsible.",
         "assets": ["document", "research"], "roles": ["Online document-rafiki.svg: halaman digital.", "Research paper-rafiki.svg: konteks dasar ilmiah.", "Empat kartu pasal dibuat sebagai vektor."],
-        "credits": ["document", "research"], "background": "Warm white document page on a pale-lilac digital canvas.",
+        "credits": ["document", "research"], "background": "Black Cherry field with Warm Cream article cards, Cherry Red article numbers, Butter Yellow highlights, and Powder Blue accents.",
     },
     {
         "no": 6, "slug": "use-therapy-speak-wisely", "time": "03:20–03:50", "title": "How to Use Therapy Speak Wisely",
@@ -256,16 +281,16 @@ SCENES = [
         "motion": "Checklist bergerak masuk dan tiga langkah tersusun berurutan. Frasa ‘Allow normal human emotions.’ menjadi teks terakhir di layar. Frame hanya berisi ilustrasi, langkah, ikon, dan teks animasi.",
         "voice": "So, how can we use psychological terms more wisely? Here's your three-step reminder. Number one, understand before you label. Cari tahu makna suatu istilah sebelum menggunakannya. Number two, describe behavior, not diagnose people. Daripada langsung menyebut seseorang narcissist, lebih baik jelaskan perilaku spesifik yang membuat kita merasa tidak nyaman. Number three, know your limits. Konten media sosial bisa menjadi sumber edukasi awal, but it cannot replace professional assessment. And most importantly, allow yourself and others to experience normal human emotions without immediately turning them into disorders.",
         "assets": ["todo"], "roles": ["To-do list-rafiki.svg: ilustrasi checklist; tiga langkah dan ikon pendamping disusun sebagai vektor."],
-        "credits": ["todo"], "background": "Light mint backdrop with blue checklist rows.",
+        "credits": ["todo"], "background": "Butter Yellow field, Warm Cream checklist cards, Cherry Red numbering, Muted Sage checks, and Powder Blue highlights.",
     },
     {
         "no": 7, "slug": "closing", "time": "03:50–04:00", "title": "Closing",
         "visual": "Komposisi penutup portrait: kelompok berada di bagian atas, istilah viral memudar, empat ekspresi emosi memenuhi area tengah, lalu pesan penutup hadir di bagian bawah.",
-        "screen": "THINK BEFORE YOU LABEL.\nStay curious. Stay kind!",
-        "motion": "Istilah viral meredup, empat ekspresi menyala bergantian, kemudian ‘THINK BEFORE YOU LABEL.’ dan ‘Stay curious. Stay kind!’ masuk sebagai teks akhir. Tidak ada slot produksi atau identitas pembuat di artwork.",
+        "screen": "THINK BEFORE YOU LABEL.\nPsychology should help us understand people, not reduce them to labels.",
+        "motion": "Istilah viral meredup, empat ekspresi menyala bergantian, kemudian ‘THINK BEFORE YOU LABEL.’ dan kalimat penutup muncul sebagai teks akhir. Tidak ada slot produksi atau identitas pembuat di artwork.",
         "voice": "Psychology should help us understand people, not reduce them to labels. So, before you say it, make sure you understand it. Because not every emotion is a disorder, and not every behavior needs a psychological label. Think before you label. Stay curious, stay kind!",
         "assets": ["social"], "roles": ["Social interaction-rafiki.svg: kelompok dengan ekspresi beragam.", "Empat ikon emosi dan end card dibuat sebagai vektor."],
-        "credits": ["social"], "background": "Soft peach paper, muted fading labels, and a clear final card.",
+        "credits": ["social"], "background": "Black Cherry field, Warm Cream type, Powder Blue THINK, Butter Yellow LABEL, and Muted Sage call to action.",
     },
 ]
 
@@ -277,7 +302,7 @@ SCENES[0].update({
     "assets": ["presenter"],
     "roles": ["People Creating Robot · Rafiki: hanya objek perempuan dari grup Character dipakai. Robot, panel, dan latar sumber tidak dimasukkan. Crop menampilkan setengah badan; enam path pakaian biru diwarnai Cream. Tablet kecil tetap di tangannya agar pose sumber tersambung alami. Dari 41 drawable dalam objek Character, enam terpotong oleh crop dan enam diwarnai ulang; 29/41 (70,7%) tetap utuh.", "Empat kartu komentar memakai potongan publik. Kartu memakai nama samaran Naya, Bagas, Rani, dan Dito; nama akun sumber, foto profil, serta logo platform tidak ditampilkan. Tiga komentar berlabel ASLI dengan tautan; komentar narcissistic diberi label TIRUAN (bukan komentar asli) pada audit sumber.", "Presenter, empat kartu komentar, dan pertanyaan penutup adalah grup SVG editable. Tidak ada pointer atau bingkai presenter."],
     "credits": ["presenter"],
-    "background": "Deep Plum #3D2645 polos. Pakaian presenter memakai Cream #FFF6EC, kulit mengikuti warna ilustrasi sumber, dan kartu komentar memakai Cream, Espresso, serta Peach.",
+    "background": "Black Cherry #351E2A polos. Outfit presenter memakai Warm Cream; kartu komentar Warm Cream dengan teks Black Cherry, Butter Yellow highlight, Cherry Red istilah keliru, dan Powder Blue aksen.",
     "frames": [
         {"code": "01", "slug": "01-the-hook", "title": "The Hook · One Continuous Scene", "time": "00:00–00:30"},
     ],
@@ -289,7 +314,7 @@ SCENES[2].update({
     "roles": ["Texting · Rafiki: teman mengirim pesan yang hanya dibaca, tanpa balasan.", "Co-workers · Rafiki: Raka yang sama dengan 4B/4A dipakai dengan pose stres; suasana meja belajar dan kartu target gagal tetap terpisah sebagai layer komposisi.", "Couple Stress · Rafiki: dua orang tidak sependapat. Semua asset credit dan komposisi tetap berada di luar artwork frame."],
     "assets": ["texting", "student_stress", "couple", "coworkers"],
     "credits": ["texting", "student_stress", "couple", "coworkers"],
-    "background": "Case 1 peach muda #FFE3D3, Case 2 sage muda #DCEFE4, Case 3 mustard muda #FCE9C2. Label terracotta dengan teks putih; koreksi sage dengan teks espresso. Maksimal tiga warna dominan per case.",
+    "background": "Ketiga case memakai Powder Blue #C7DCE8 dengan card Warm Cream #F8F3EA. Label keliru Cherry Red #A83F55; koreksi Muted Sage #A8B5A0; insight Butter Yellow #F2D98D.",
     "frames": [
         {"code": "03A", "slug": "03a-case-01-avoidant", "title": "Case 1 · Unanswered Message", "time": "01:05–01:20", "voice": "Contoh pertama. Teman kita belum membalas chat selama beberapa jam. Lalu kita langsung menyimpulkan bahwa dia punya avoidant attachment. Padahal, mungkin dia sedang sibuk, kelelahan, atau memang belum sempat membalas. One situation doesn't define someone's entire personality."},
         {"code": "03B", "slug": "03b-case-02-depressed", "title": "Case 2 · Sadness After Failure", "time": "01:20–01:35", "voice": "Contoh kedua. Kita merasa sedih setelah gagal mencapai target. Kemudian langsung menyebut diri sendiri mengalami depresi. Padahal, sedih merupakan emosi manusia yang normal. Kesedihan setelah mengalami kegagalan tidak otomatis menunjukkan adanya gangguan depresi."},
@@ -306,7 +331,7 @@ SCENES[3].update({
     "assets": ["coworkers"],
     "roles": ["4A · Co-workers · Rafiki: Raka sendiri di ruang kantor setelah Dina dihilangkan dari komposisi. Kartu target dan label pikiran adalah overlay terpisah.", "4B dan 4B2 · Co-workers · Rafiki: karakter Raka dan Dina di rapat serta cap NARSISTIK. Bubble dialog 4B tanpa panah/garis penghubung; cap tetap kesimpulan Raka, bukan diagnosis.", "4C · Post peringatan dan rantai notifikasi dibuat sebagai layer SVG editable di sisi kanan komposisi.", "4D · Co-workers · Rafiki Dina tetap menjadi satu-satunya karakter; wash cream, area meja yang ditutup, bubble ‘...’, notifikasi tak terjawab, bayangan label memudar, dan teks penutup adalah layer komposisi terpisah."],
     "credits": ["coworkers"],
-    "background": "Palet Opsi B. 4A dan 4C memakai cream, plum, dan terracotta; 4B dan 4B2 mempertahankan palette rapat; 4D memudarkan ruang menjadi cream dan plum. Terracotta hanya menandai label/kesalahan, sage dipakai untuk tanda pemahaman.",
+    "background": "Cherry Cola Editorial. Scene field Warm Cream; Raka menggunakan aksen Powder Blue dan Dina Muted Sage. Cherry Red menandai konflik/label, sementara Butter Yellow menarik perhatian ke emosi dan konteks.",
     "frames": [
         {"code": "4A", "slug": "4a-self-misunderstanding", "title": "Raka Mislabels His Own Sadness", "time": "01:55–02:07", "voice": "Now, why should we care? First, misusing psychological terms can make us misunderstand our own emotions. Normal feelings like sadness, fear, or disappointment can feel like something is seriously wrong with us."},
         {"code": "4B", "slug": "4b-conflict-in-the-meeting", "title": "Misjudgment Becomes Conflict", "time": "02:07–02:12", "voice": "Second, it can create unnecessary conflict."},
@@ -329,7 +354,12 @@ def frame_duration(frame):
 
 
 def add(parent, name: str, **attrs):
-    return ET.SubElement(parent, tag(name), {k.replace("_", "-"): str(v) for k, v in attrs.items()})
+    normalized = {}
+    for key, value in attrs.items():
+        if key in {"fill", "stroke", "stop_color", "flood_color", "color"}:
+            value = EDITORIAL_COLOR_MAP.get(str(value).lower(), value)
+        normalized[key.replace("_", "-")] = str(value)
+    return ET.SubElement(parent, tag(name), normalized)
 
 
 def rect(parent, x, y, w, h, fill, rx=0, stroke=None, sw=1, opacity=None):
@@ -369,7 +399,9 @@ def path(parent, d, fill="none", stroke=None, sw=2, opacity=None):
 
 
 def txt(parent, x, y, value, size=24, fill=INK, weight=400, anchor="start", letter=0, opacity=None):
-    node = add(parent, "text", x=x, y=y, fill=fill, font_family="Arial, Helvetica, sans-serif", font_size=size,
+    family = ("Space Grotesk, sans-serif" if size >= 30 else
+              "IBM Plex Mono, monospace" if letter and size <= 18 else "DM Sans, sans-serif")
+    node = add(parent, "text", x=x, y=y, fill=fill, font_family=family, font_size=size,
                font_weight=weight, text_anchor=anchor, letter_spacing=letter)
     if opacity is not None:
         node.set("opacity", str(opacity))
@@ -380,11 +412,11 @@ def txt(parent, x, y, value, size=24, fill=INK, weight=400, anchor="start", lett
 
 
 def inline_txt(parent, x, y, pieces, size=18, anchor="start"):
-    node = add(parent, "text", x=x, y=y, fill=INK, font_family="Arial, Helvetica, sans-serif", font_size=size,
+    node = add(parent, "text", x=x, y=y, fill=INK, font_family="DM Sans, sans-serif", font_size=size,
                font_weight=500, text_anchor=anchor)
     for value, color, bold in pieces:
         color = ESPRESSO if color == INK else TERRACOTTA if color in (BLUE, BLUE_DARK, CORAL) else color
-        span = add(node, "tspan", fill=color, font_weight=700 if bold else 500)
+        span = add(node, "tspan", fill=EDITORIAL_COLOR_MAP.get(str(color).lower(), color), font_weight=700 if bold else 500)
         span.text = value
     return node
 
@@ -541,9 +573,11 @@ def draw_public_comment(root, comment, x, y, width=432, height=174):
     txt(group, x + 63, y + 38, comment["alias"].upper(), 15, PLUM, 700, letter=0.9)
     line(group, x + 22, y + 60, x + width - 22, y + 60, PEACH, 2)
     lines = comment["lines"]
-    first_y = y + (110 if len(lines) == 2 else 125)
+    first_y = y + (96 if len(lines) > 2 else 110 if len(lines) == 2 else 125)
+    line_step = 27 if len(lines) > 2 else 36
+    text_size = 20 if len(lines) > 2 else 23
     for index, line_text in enumerate(lines):
-        txt(group, x + width / 2, first_y + index * 36, line_text, 23, ESPRESSO, 600, "middle")
+        txt(group, x + width / 2, first_y + index * line_step, line_text, text_size, ESPRESSO, 600, "middle")
     delay = [3.0, 8.0, 13.0, 18.0][comment["sequence"] - 1]
     add(group, "animate", attributeName="opacity", values="0;1", begin=f"{delay}s", dur="0.25s", fill="freeze")
     return group
@@ -969,7 +1003,7 @@ def draw_case_frame(case_index):
         # Reuse Raka's source illustration without redrawing his character.
         embed_asset(root, "coworkers", 190, 455, 700, 700,
                     include_ids={"background-complete", "Desk", "character-2"},
-                    color_map={"#407BFF": PLUM}, raka_expression=True,
+                    color_map={"#407BFF": POWDER_BLUE}, raka_expression=True,
                     child_omit_indices={"character-2": (52,)})
         target = add(root, "g", id="missed-target-prop")
         rect(target, 682, 405, 320, 82, CREAM, rx=18, stroke=PEACH, sw=3)
@@ -1151,7 +1185,7 @@ def build_scene_4(scene):
     return build_scene_4d(scene)
 
 
-def continuous_office_base(title, description, frame_id, isolate_dina=False, character_color=PLUM,
+def continuous_office_base(title, description, frame_id, isolate_dina=False, character_color=POWDER_BLUE,
                            omit_dina=False, art_y=620, art_x=0, art_size=1080):
     root = portrait_frame(title, description, CREAM, frame_id)
     if isolate_dina:
@@ -1176,19 +1210,22 @@ def continuous_office_base(title, description, frame_id, isolate_dina=False, cha
     if isolate_dina:
         embed_asset(
             root, "coworkers", art_x, art_y, art_size, art_size,
-            omit_ids={"character-2"}, color_map={"#407BFF": PLUM},
+            omit_ids={"character-2"}, color_map_by_group={"character-1": {"#407BFF": MUTED_SAGE}},
             color_map_policy={"background-simple": (0, 1), "Chat": (0, 1), "Desk": (1, 3), "character-1": (6, 3)},
         )
     elif omit_dina:
         embed_asset(
             root, "coworkers", art_x, art_y, art_size, art_size,
-            omit_ids={"Chat", "background-simple", "character-1"}, color_map={"#407BFF": character_color}, raka_expression=True,
+            omit_ids={"Chat", "background-simple", "character-1"}, color_map_by_group={"character-2": {"#407BFF": character_color}}, raka_expression=True,
             child_omit_indices={"character-2": (52,)},
         )
     else:
         embed_asset(
             root, "coworkers", art_x, art_y, art_size, art_size,
-            omit_ids={"Chat", "background-simple"}, color_map={"#407BFF": character_color}, raka_expression=True,
+            omit_ids={"Chat", "background-simple"}, color_map_by_group={
+                "character-2": {"#407BFF": POWDER_BLUE},
+                "character-1": {"#407BFF": MUTED_SAGE},
+            }, raka_expression=True,
             child_omit_indices={"character-2": (52,)},
         )
     return root
@@ -1418,7 +1455,7 @@ def build_story_04b(scene):
 
     embed_asset(
         root, "coworkers", 130, 540, 760, 760,
-        include_ids={"character-1"}, color_map={"#407BFF": PLUM},
+        include_ids={"character-1"}, color_map={"#407BFF": MUTED_SAGE},
         color_map_policy={"character-1": (6, 3)},
     )
     ending = add(root, "g", id="final-onscreen-text")
@@ -1428,7 +1465,7 @@ def build_story_04b(scene):
     return root
 
 def build_scene_5(scene):
-    root = portrait_frame(scene["title"], scene["visual"], CREAM, "05")
+    root = portrait_frame(scene["title"], scene["visual"], BLACK_CHERRY, "05")
     doc_colors = {"#263238": ESPRESSO, "#407BFF": PLUM, "#D58745": MUSTARD, "#EBB376": PEACH,
                   "#E0E0E0": PEACH, "#E6E6E6": CREAM, "#EBEBEB": CREAM, "#F0F0F0": CREAM,
                   "#F5F5F5": CREAM, "#FAFAFA": CREAM}
@@ -1436,7 +1473,7 @@ def build_scene_5(scene):
                        "#EBC0BB": PEACH, "#EEC1BB": PEACH}
     embed_asset(root, "document", 80, 280, 440, 260, color_map=doc_colors)
     embed_asset(root, "research", 560, 280, 440, 260, color_map=research_colors)
-    pill(root, 122, 548, 836, 44, "KODE ETIK PSIKOLOGI INDONESIA", PLUM, MUSTARD, 15, stroke=PEACH)
+    pill(root, 122, 548, 836, 44, "KODE ETIK PSIKOLOGI INDONESIA", WARM_CREAM, BLACK_CHERRY, 15, stroke=POWDER_BLUE)
     articles = [
         ("9", "Dasar ilmiah & profesional", "Keputusan psikologi berlandaskan pengetahuan yang teruji."),
         ("15", "Menghindari dampak buruk", "Sampaikan informasi dengan mempertimbangkan dampaknya."),
@@ -1445,19 +1482,19 @@ def build_scene_5(scene):
     ]
     for i, (num, title, desc) in enumerate(articles):
         y = 610 + i * 142
-        rect(root, 66, y + 5, 948, 124, ESPRESSO, rx=19, opacity=0.10)
-        rect(root, 56, y, 948, 124, PLUM, rx=19, stroke=PEACH, sw=2)
-        circle(root, 126, y + 62, 29, MUSTARD)
-        txt(root, 126, y + 70, num, 20, ESPRESSO, 700, "middle")
-        txt(root, 180, y + 34, "PASAL " + num, 12, MUSTARD, 700, letter=1)
-        txt(root, 180, y + 66, title, 19, CREAM, 700)
-        txt(root, 180, y + 99, desc, 14, CREAM, 400)
-    pill(root, 56, 1184, 948, 58, "SCIENTIFIC BASIS  +  PROFESSIONAL CARE", PLUM, CREAM, 20, stroke=PEACH)
+        rect(root, 66, y + 5, 948, 124, BLACK_CHERRY, rx=19, opacity=0.16)
+        rect(root, 56, y, 948, 124, WARM_CREAM, rx=19, stroke=POWDER_BLUE, sw=2)
+        circle(root, 126, y + 62, 29, CHERRY_RED)
+        txt(root, 126, y + 70, num, 20, WARM_CREAM, 700, "middle")
+        txt(root, 180, y + 34, "PASAL " + num, 12, CHERRY_RED, 700, letter=1)
+        txt(root, 180, y + 66, title, 19, BLACK_CHERRY, 700)
+        txt(root, 180, y + 99, desc, 14, BLACK_CHERRY, 400)
+    pill(root, 56, 1184, 948, 58, "SCIENTIFIC BASIS  +  PROFESSIONAL CARE", BLACK_CHERRY, WARM_CREAM, 20, stroke=POWDER_BLUE)
     return root
 
 
 def build_scene_6(scene):
-    root = portrait_frame(scene["title"], scene["visual"], CREAM, "06")
+    root = portrait_frame(scene["title"], scene["visual"], BUTTER_YELLOW, "06")
     todo_colors = {"#263238": ESPRESSO, "#407BFF": SAGE, "#E6E6E6": CREAM, "#EBEBEB": CREAM,
                    "#F0F0F0": CREAM, "#F5F5F5": CREAM, "#FAFAFA": CREAM,
                    "#ED847E": PEACH, "#FFC3BD": PEACH}
@@ -1470,26 +1507,26 @@ def build_scene_6(scene):
     ]
     for i, (num, title, desc) in enumerate(steps):
         y = 620 + i * 158
-        card(root, 56, y, 968, 132, CREAM, PEACH, 22)
-        circle(root, 128, y + 66, 31, MUSTARD)
-        txt(root, 128, y + 74, num, 22, ESPRESSO, 700, "middle")
-        title_node = add(root, "text", x=182, y=y + 56, fill=PLUM, font_family="Arial, Helvetica, sans-serif", font_size=23, font_weight=700)
+        card(root, 56, y, 968, 132, WARM_CREAM, POWDER_BLUE, 22)
+        circle(root, 128, y + 66, 31, CHERRY_RED)
+        txt(root, 128, y + 74, num, 22, WARM_CREAM, 700, "middle")
+        title_node = add(root, "text", x=182, y=y + 56, fill=BLACK_CHERRY, font_family="Space Grotesk, sans-serif", font_size=23, font_weight=700)
         split = [("Understand before you ", "label"), ("Describe, don’t ", "diagnose"), ("Learn, don’t ", "self-diagnose")][i]
-        for value, color in [(split[0], PLUM), (split[1], TERRACOTTA)]:
+        for value, color in [(split[0], BLACK_CHERRY), (split[1], CHERRY_RED)]:
             span = add(title_node, "tspan", fill=color)
             span.text = value
-        txt(root, 182, y + 98, desc, 16, ESPRESSO, 400)
+        txt(root, 182, y + 98, desc, 16, BLACK_CHERRY, 400)
         # Small, editable line icons: learn, describe, and know the limit.
         if i == 0:
-            circle(root, 940, y + 65, 21, "none", stroke=SAGE, sw=4)
-            line(root, 955, y + 80, 971, y + 96, SAGE, 5)
+            circle(root, 940, y + 65, 21, "none", stroke=MUTED_SAGE, sw=4)
+            line(root, 955, y + 80, 971, y + 96, MUTED_SAGE, 5)
         elif i == 1:
-            rect(root, 900, y + 38, 78, 52, PEACH, rx=11, stroke=SAGE, sw=3)
-            path(root, f"M917,{y+64} L929,{y+76} L959,{y+51}", stroke=SAGE, sw=4)
+            rect(root, 900, y + 38, 78, 52, POWDER_BLUE, rx=11, stroke=MUTED_SAGE, sw=3)
+            path(root, f"M917,{y+64} L929,{y+76} L959,{y+51}", stroke=MUTED_SAGE, sw=4)
         else:
-            circle(root, 940, y + 66, 23, CREAM, stroke=SAGE, sw=3)
-            path(root, f"M927,{y+66} L937,{y+77} L955,{y+55}", stroke=SAGE, sw=4)
-    pill(root, 56, 1105, 968, 112, "Allow normal human emotions.", SAGE, ESPRESSO, 26)
+            circle(root, 940, y + 66, 23, WARM_CREAM, stroke=MUTED_SAGE, sw=3)
+            path(root, f"M927,{y+66} L937,{y+77} L955,{y+55}", stroke=MUTED_SAGE, sw=4)
+    pill(root, 56, 1105, 968, 112, "Allow normal human emotions.", MUTED_SAGE, BLACK_CHERRY, 26)
     return root
 
 
@@ -1528,11 +1565,18 @@ def build_scene_7(scene):
         rect(root, x, y, 460, 96, ESPRESSO, rx=20, stroke=PLUM, sw=2)
         face(root, x + 72, y + 48, kind, color)
         txt(root, x + 138, y + 58, label, 22, CREAM, 700)
-    txt(root, 540, 1052, "THINK BEFORE YOU", 43, CREAM, 700, "middle", letter=0.6)
+    headline_font = ImageFont.truetype(str(ASSETS_DIR / "SpaceGrotesk-Variable.ttf"), 43)
+    think_width = headline_font.getlength("THINK")
+    before_width = headline_font.getlength("BEFORE YOU")
+    headline_gap = 9
+    headline_start = 540 - (think_width + headline_gap + before_width) / 2
+    txt(root, headline_start + think_width / 2, 1052, "THINK", 43, POWDER_BLUE, 700, "middle")
+    txt(root, headline_start + think_width + headline_gap + before_width / 2, 1052,
+        "BEFORE YOU", 43, WARM_CREAM, 700, "middle")
     txt(root, 540, 1106, "LABEL.", 54, MUSTARD, 700, "middle", letter=0.6)
     txt(root, 540, 1144, "Understand psychology. Use it responsibly.", 15, CREAM, 400, "middle")
-    rect(root, 130, 1170, 820, 64, MUSTARD, rx=22)
-    txt(root, 540, 1211, "Stay curious. Stay kind.", 24, ESPRESSO, 700, "middle")
+    rect(root, 100, 1170, 880, 64, MUTED_SAGE, rx=22)
+    txt(root, 540, 1211, "Psychology should help us understand people, not reduce them to labels.", 20, BLACK_CHERRY, 700, "middle")
     return root
 
 
@@ -1612,6 +1656,18 @@ def fit_scene_to_ui_safe_area(root):
 
 
 DRAW = [build_scene_1, build_scene_2, build_scene_3, build_scene_4, build_scene_5, build_scene_6, build_scene_7]
+
+
+def attach_editorial_fonts(root):
+    defs = root.find(tag("defs"))
+    if defs is None:
+        defs = ET.Element(tag("defs"))
+        root.insert(0, defs)
+    style = ET.SubElement(defs, tag("style"), {"type": "text/css"})
+    style.text = """@font-face{font-family:'Space Grotesk';src:url('../assets/SpaceGrotesk-Variable.ttf') format('truetype');font-weight:300 700}
+@font-face{font-family:'DM Sans';src:url('../assets/DMSans-Variable.ttf') format('truetype');font-weight:300 700}
+@font-face{font-family:'IBM Plex Mono';src:url('../assets/IBMPlexMono-Regular.ttf') format('truetype');font-weight:400}"""
+    return root
 
 
 def create_previews():
@@ -1708,7 +1764,7 @@ def create_previews():
             frames = [(f"{scene['no']:02d}", f"{scene['no']:02d}-{scene['slug']}", scene["title"], scene["time"], draw_scene)]
         for code, slug, title, time, renderer in frames:
             frame_scene = dict(scene, title=title, time=time)
-            root = fit_scene_to_ui_safe_area(renderer(frame_scene))
+            root = attach_editorial_fonts(fit_scene_to_ui_safe_area(renderer(frame_scene)))
             ET.indent(root, space="  ")
             svg_path = SCENES_DIR / f"scene-{slug}.svg"
             svg_path.write_bytes(ET.tostring(root, encoding="utf-8", xml_declaration=True))
@@ -1726,6 +1782,7 @@ def create_previews():
                 cairosvg.svg2png(url=str(svg_path), write_to=str(png_path), output_width=540, output_height=960)
             thumbs.append((code, title, png_path))
     components = build_scene_2_components()
+    attach_editorial_fonts(components)
     ET.indent(components, space="  ")
     component_svg = SCENES_DIR / "scene-02-komponen.svg"
     component_svg.write_bytes(ET.tostring(components, encoding="utf-8", xml_declaration=True))
@@ -1766,6 +1823,7 @@ def create_previews():
 def shade(cell, fill):
     props = cell._tc.get_or_add_tcPr()
     node = OxmlElement("w:shd")
+    fill = EDITORIAL_COLOR_MAP.get(str(fill).lower(), fill)
     node.set(qn("w:fill"), fill.lstrip("#"))
     props.append(node)
 
@@ -1790,7 +1848,7 @@ def add_hyperlink(paragraph, label, url):
     run = OxmlElement("w:r")
     rpr = OxmlElement("w:rPr")
     color = OxmlElement("w:color")
-    color.set(qn("w:val"), PLUM.lstrip("#"))
+    color.set(qn("w:val"), BLACK_CHERRY.lstrip("#"))
     rpr.append(color)
     underline = OxmlElement("w:u")
     underline.set(qn("w:val"), "single")
@@ -1805,10 +1863,12 @@ def add_hyperlink(paragraph, label, url):
 
 
 def set_run(run, size=10, color=INK, bold=False):
-    run.font.name = "Arial"
+    color = EDITORIAL_COLOR_MAP.get(str(color).lower(), color)
+    run.font.name = "Space Grotesk" if size >= 15 else "IBM Plex Mono" if size <= 7 else "DM Sans"
     run.font.size = Pt(size)
     run.font.bold = bold
     run.font.color.rgb = RGBColor.from_string(color.lstrip("#"))
+    run._element.get_or_add_rPr().rFonts.set(qn("w:eastAsia"), run.font.name)
 
 
 def add_field(cell, label, content, size=10):
@@ -1831,9 +1891,10 @@ def make_docx(contact):
     sec.left_margin = Inches(0.40)
     sec.right_margin = Inches(0.40)
     normal = doc.styles["Normal"]
-    normal.font.name = "Arial"
+    normal.font.name = "DM Sans"
+    normal._element.rPr.rFonts.set(qn("w:eastAsia"), "DM Sans")
     normal.font.size = Pt(10)
-    normal.font.color.rgb = RGBColor.from_string(ESPRESSO.lstrip("#"))
+    normal.font.color.rgb = RGBColor.from_string(BLACK_CHERRY.lstrip("#"))
     normal.paragraph_format.space_after = Pt(4)
 
     p = doc.add_paragraph()
@@ -1844,7 +1905,7 @@ def make_docx(contact):
     p.paragraph_format.space_after = Pt(7)
     r = p.add_run("Storyboard produksi · A4 portrait · satu scene per halaman · video Instagram 9:16 · 16 keyframe")
     set_run(r, 15, PLUM, True)
-    p = doc.add_paragraph("Setiap frame memakai kanvas 9:16 berukuran 1080 × 1920 dan tersedia sebagai SVG mandiri yang editable. Scene 1 adalah satu scene presenter dengan empat komentar publik anonim. Scene 3 tetap tiga contoh terpisah sesuai naskah. Scene 4 adalah satu cerita sebab-akibat lima beat sepanjang 40 detik dengan VO asli: salah memahami emosi → konflik → label narsistik → stigma → Dina sendirian. Semua frame adalah komposisi animasi; tidak ada judul produksi di dalam artwork dan tidak ada gambar generatif.")
+    p = doc.add_paragraph("Arah visual Cherry Cola Editorial: Black Cherry untuk identitas, Cherry Red untuk label keliru/konflik, Butter Yellow untuk insight, Powder Blue untuk ketenangan, Warm Cream untuk ruang baca, dan Muted Sage untuk koreksi. Tipografi: Space Grotesk untuk headline, DM Sans untuk dialog/isi, IBM Plex Mono untuk label kecil. Setiap frame tetap portrait 9:16 (1080 × 1920) dan tersedia sebagai SVG editable. Scene 1 tetap satu presenter dengan empat komentar publik; Scene 3 tetap tiga contoh terpisah; Scene 4 menjadi satu cerita lima beat dengan VO asli. Tidak ada gambar generatif.")
     p.paragraph_format.space_after = Pt(10)
     for r in p.runs:
         set_run(r, 10, MUTED)
@@ -1856,7 +1917,7 @@ def make_docx(contact):
     audit = [
         "Scene 1 memakai objek Character dari People Creating Robot · Rafiki dalam crop setengah badan di tengah. Robot, dekorasi, panel, dan latar dihilangkan; tablet kecil yang menjadi bagian pose perempuan dipertahankan. Tidak ada pointer atau bingkai presenter. Audit per objek: dari 41 drawable Character, enam terpotong crop dan enam path pakaian biru diwarnai Cream; 29/41 (70,7%) tetap utuh. Kartu komentar memakai nama samaran Naya, Bagas, Rani, dan Dito; tiga kutipan bersumber publik dan satu bertanda tiruan.",
         "Scene 2B kini berupa word cloud Caveat 56 hashtag: enam istilah naskah dan lima puluh pemicu, dengan ukuran 26–208 px, rotasi acak, tumpang tindih, dan tiga hero term di tengah.",
-        "Scene 3 memisahkan case avoidant, depresi, dan gaslighting. Label terracotta muncul lebih dulu; koreksi sage dikelompokkan terpisah untuk animasi saat VO mengatakan ‘Padahal...’. Latar case memakai peach, sage, dan mustard muda sesuai naskah.",
+        "Scene 3 memisahkan case avoidant, depresi, dan gaslighting. Label Cherry Red muncul lebih dulu; koreksi Muted Sage dikelompokkan terpisah untuk animasi saat VO mengatakan ‘Padahal...’. Ketiga case memakai latar Powder Blue dan kartu Warm Cream.",
         "Scene 4 memakai urutan 4A, 4B, 4B2, 4C, 4D; VO tetap naskah. 4A memakai Raka sendiri; 4B dan 4B2 menampilkan Raka bersama Dina; 4C hanya Raka saat membuat post; 4D hanya Dina. Objek genggam Raka dihilangkan dari semua frame Scene 4. Dialog 4B tetap berupa dua kutipan tanpa panah. Di 4C post peringatan menyebar sebagai notifikasi grup; 4D berakhir dengan teks ‘Don't reduce people to labels.’ Tidak ada objek domino.",
         "Semua frame mandiri memuat hanya komposisi animasi, latar, source illustration, overlay, properti, dan teks layar. Judul board, waktu, footer, legenda, kredit aset, dan catatan produksi ditempatkan di luar artwork.",
         "Frame portrait berukuran 1080 × 1920 (9:16); preview Word dan contact sheet hanya mengecilkan tampilan, tidak memotong komposisi. 4A memakai ilustrasi kantor Co-workers · Rafiki dengan Dina dihilangkan. Kartu target dan gelembung pikiran terpisah. 4B dan 4B2 menampilkan keduanya; 4C hanya Raka; 4D hanya Dina. Objek genggam Raka dihilangkan dari semua frame Scene 4. Semua frame Scene 4 bebas objek domino.",
@@ -1878,11 +1939,17 @@ def make_docx(contact):
         set_run(r, 8, ESPRESSO, True)
     p = doc.add_paragraph()
     p.paragraph_format.space_before = Pt(4)
-    r = p.add_run("Objek Character dari People Creating Robot · Rafiki dipakai dengan atribusi Storyset. Pada objek Character, enam path bawah terpotong oleh framing setengah badan dan enam path pakaian diwarnai ulang; 29/41 elemen tetap utuh. Tablet yang terhubung dengan pose tangan dipertahankan. Caveat menggunakan SIL Open Font License 1.1; salinan lisensi ikut dalam source bundle. Aset Storyset gratis dengan atribusi; tautan sumber per ilustrasi dicantumkan pada scene terkait. Periksa ketentuan Storyset sebelum penggunaan final.")
+    r = p.add_run("Objek Character dari People Creating Robot · Rafiki dipakai dengan atribusi Storyset. Pada objek Character, enam path bawah terpotong dan enam path pakaian disesuaikan; 29/41 elemen tetap utuh. Tablet yang terhubung dengan pose tangan dipertahankan. Caveat, Space Grotesk, DM Sans, dan IBM Plex Mono memakai SIL Open Font License 1.1; file font dan lisensi disertakan dalam source bundle. Aset Storyset gratis dengan atribusi; tautan sumber per ilustrasi dicantumkan pada scene terkait. Periksa ketentuan Storyset sebelum penggunaan final.")
     set_run(r, 9, MUTED)
     add_hyperlink(p, "People Creating Robot · Rafiki", "https://storyset.com/illustration/people-creating-robot/rafiki")
     p.add_run("  ·  ")
     add_hyperlink(p, "Caveat · SIL OFL", "https://github.com/google/fonts/blob/main/ofl/caveat/OFL.txt")
+    p.add_run("  ·  ")
+    add_hyperlink(p, "Space Grotesk", "https://github.com/google/fonts/tree/main/ofl/spacegrotesk")
+    p.add_run("  ·  ")
+    add_hyperlink(p, "DM Sans", "https://github.com/google/fonts/tree/main/ofl/dmsans")
+    p.add_run("  ·  ")
+    add_hyperlink(p, "IBM Plex Mono", "https://github.com/google/fonts/tree/main/ofl/ibmplexmono")
     p.add_run("  ·  ")
     add_hyperlink(p, "Storyset terms", "https://storyset.com/terms")
     p = doc.add_paragraph()
@@ -1896,7 +1963,7 @@ def make_docx(contact):
     r = p.add_run("CONTACT SHEET · AUDIT 7 SCENE / 16 FRAME")
     set_run(r, 20, INK, True)
     doc.add_picture(str(contact), width=Inches(7.40))
-    p = doc.add_paragraph("Ritme visual bergerak dari presenter dan komentar publik → feed → tiga case terpisah pada Scene 3 → cerita sebab-akibat Raka dan Dina dalam lima beat → etika → checklist → closing. Scene 4 berakhir dengan Dina sendiri dan teks layar; seluruh frame mengikuti palet Opsi B.")
+    p = doc.add_paragraph("Ritme visual bergerak dari presenter dan komentar publik → feed → tiga case terpisah pada Scene 3 → cerita sebab-akibat Raka dan Dina dalam lima beat → etika → checklist → closing. Scene 4 berakhir dengan Dina sendiri dan teks layar; semua frame menggunakan sistem Cherry Cola Editorial.")
     for r in p.runs:
         set_run(r, 9, MUTED)
 
@@ -2094,9 +2161,9 @@ def make_website():
             comment_source_markup = '<div><dt>Public comment source audit</dt><dd><ul class="comment-source-list">' + "".join(audit_items) + '</ul></dd></div>'
         if scene["no"] == 2:
             frame_markup = '''<div class="frame-stack">
-              <section class="frame-card"><div class="frame-label"><b>02A · PHONE + COMMENT SCROLL</b><span>00:30–00:45</span></div><a href="scenes/scene-02a-comment-scroll.svg" target="_blank" aria-label="Open editable SVG for Scene 2A"><img src="scenes/scene-02a-comment-scroll.svg" alt="Enlarged espresso comment phone centered in a cream room, with a reclining man and sage sofa at lower left"></a><div class="file-links"><a href="scenes/scene-02a-comment-scroll.svg" download>Download editable SVG</a><a href="previews/scene-02a-comment-scroll.png" download>Download PNG preview</a></div></section>
-              <section class="frame-card"><div class="frame-label"><b>02B · HASHTAG CLOUD</b><span>00:45–00:55</span></div><a href="scenes/scene-02b-hashtag-cloud.svg" target="_blank" aria-label="Open editable SVG for Scene 2B"><img src="scenes/scene-02b-hashtag-cloud.svg" alt="Dense cream handwritten hashtags overlap across a deep plum frame"></a><div class="file-links"><a href="scenes/scene-02b-hashtag-cloud.svg" download>Download editable SVG</a><a href="previews/scene-02b-hashtag-cloud.png" download>Download PNG preview</a></div></section>
-              <section class="frame-card"><div class="frame-label"><b>02C · ON-SCREEN TEXT</b><span>00:55–01:05</span></div><a href="scenes/scene-02c-on-screen-text.svg" target="_blank" aria-label="Open editable SVG for Scene 2C"><img src="scenes/scene-02c-on-screen-text.svg" alt="Centered sage and terracotta statements on a cream background"></a><div class="file-links"><a href="scenes/scene-02c-on-screen-text.svg" download>Download editable SVG</a><a href="previews/scene-02c-on-screen-text.png" download>Download PNG preview</a></div></section>
+              <section class="frame-card"><div class="frame-label"><b>02A · PHONE + COMMENT SCROLL</b><span>00:30–00:45</span></div><a href="scenes/scene-02a-comment-scroll.svg" target="_blank" aria-label="Open editable SVG for Scene 2A"><img src="scenes/scene-02a-comment-scroll.svg" alt="Black Cherry comment phone centered in a Warm Cream room, with a reclining man and soft blue-green furniture"></a><div class="file-links"><a href="scenes/scene-02a-comment-scroll.svg" download>Download editable SVG</a><a href="previews/scene-02a-comment-scroll.png" download>Download PNG preview</a></div></section>
+              <section class="frame-card"><div class="frame-label"><b>02B · HASHTAG CLOUD</b><span>00:45–00:55</span></div><a href="scenes/scene-02b-hashtag-cloud.svg" target="_blank" aria-label="Open editable SVG for Scene 2B"><img src="scenes/scene-02b-hashtag-cloud.svg" alt="Dense Warm Cream handwritten hashtags overlap across a Black Cherry frame"></a><div class="file-links"><a href="scenes/scene-02b-hashtag-cloud.svg" download>Download editable SVG</a><a href="previews/scene-02b-hashtag-cloud.png" download>Download PNG preview</a></div></section>
+              <section class="frame-card"><div class="frame-label"><b>02C · ON-SCREEN TEXT</b><span>00:55–01:05</span></div><a href="scenes/scene-02c-on-screen-text.svg" target="_blank" aria-label="Open editable SVG for Scene 2C"><img src="scenes/scene-02c-on-screen-text.svg" alt="Centered Muted Sage and Cherry Red statements on a Warm Cream background"></a><div class="file-links"><a href="scenes/scene-02c-on-screen-text.svg" download>Download editable SVG</a><a href="previews/scene-02c-on-screen-text.png" download>Download PNG preview</a></div></section>
               <section class="frame-card"><div class="frame-label"><b>02 · SCROLL COMPONENTS</b><span>6 extra comments</span></div><p class="component-copy">The six separate SVG groups use IDs comment-05 through comment-10, ready to animate inside the phone feed.</p><div class="file-links"><a href="scenes/scene-02-komponen.svg" target="_blank">Open SVG components</a><a href="scenes/scene-02-komponen.svg" download>Download SVG</a><a href="previews/scene-02-komponen.png" target="_blank">Preview sheet</a></div></section>
             </div>'''
         elif scene["no"] in (1, 3, 4):
@@ -2129,19 +2196,22 @@ def make_website():
 <meta name="description" content="Editable Instagram portrait storyboard with sixteen 9:16 SVG animation frames for Therapy Speak Gone Wrong.">
 <title>Therapy Speak Gone Wrong · Production Board</title>
 <style>
-:root{--ink:#2a1f2d;--plum:#3d2645;--sage:#7fb89a;--terracotta:#e4572e;--mustard:#f2b134;--peach:#ffc4a3;--cream:#fff6ec;--blue:#3d2645;--blue-dark:#3d2645;--paper:#fff6ec;--line:#e8dacf;--muted:#665967;--coral:#e4572e;--white:#fff;--shadow:0 12px 30px rgba(42,31,45,.09)}
-*{box-sizing:border-box}html{background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}body{margin:0;padding:42px 28px 92px}.shell{max-width:1560px;margin:0 auto}.hero{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end;margin:8px 0 32px}.eyebrow{color:var(--blue-dark);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.hero h1{max-width:920px;margin:12px 0 12px;font-size:clamp(38px,5.5vw,76px);line-height:.98;letter-spacing:-.055em}.hero p{max-width:760px;margin:0;color:var(--muted);font-size:16px;line-height:1.55}.hero-actions{display:flex;flex-direction:column;gap:9px;align-items:stretch}.action{display:inline-block;padding:12px 16px;border:1px solid var(--line);border-radius:999px;background:var(--white);color:var(--ink);font-size:13px;font-weight:700;text-align:center;text-decoration:none}.action.primary{border-color:var(--blue);background:var(--blue);color:var(--white)}.style-strip{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:28px 0 18px;padding:15px 18px;border:1px solid var(--line);border-radius:14px;background:var(--white);color:var(--muted);font-size:12px}.swatch{display:inline-flex;align-items:center;gap:6px}.swatch i{width:15px;height:15px;border:1px solid #d5dce2;border-radius:50%}.safe-guide{margin:12px 0 22px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:#fff0e6}.safe-guide h2{margin:0 0 6px;font-size:15px}.safe-guide p{margin:0;color:var(--muted);font-size:12px;line-height:1.5}.safe-guide a{color:var(--blue-dark);font-weight:700}.board{display:grid;gap:13px}.board-row{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:stretch;padding:15px;border:1px solid var(--line);border-radius:17px;background:var(--white);box-shadow:var(--shadow)}.row-meta{display:flex;flex-direction:column;align-items:flex-start;padding:5px 0}.scene-number{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:white;font-size:12px;font-weight:700}.time{margin:12px 0 9px;color:var(--blue-dark);font-size:11px;font-weight:700;letter-spacing:.08em}.row-meta h2{margin:0;font-size:19px;line-height:1.12;letter-spacing:-.02em}.row-meta p{margin:12px 0 0;color:var(--muted);font-size:12px;line-height:1.45}.row-frame{min-width:0;display:flex;flex-direction:column;justify-content:center}.row-frame img{display:block;width:min(100%,380px);aspect-ratio:9/16;height:auto;object-fit:contain;object-position:center;margin:0 auto;border-radius:10px;background:#fff6ec}.frame-stack,.case-frame-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),380px));justify-content:center;gap:18px}.frame-card{padding:9px;border:1px solid var(--line);border-radius:12px;background:#fffaf5}.frame-label{display:flex;justify-content:space-between;gap:8px;margin-bottom:7px;color:var(--blue-dark);font-size:10px;letter-spacing:.04em}.frame-label span{color:var(--muted);font-weight:400}.component-copy{margin:0;color:var(--muted);font-size:11px;line-height:1.45}.file-links{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:9px 2px 0}.file-links a,.asset-sources a{color:var(--blue-dark);font-size:11px;font-weight:700;text-decoration:none}.file-links a:hover,.asset-sources a:hover{text-decoration:underline}.row-notes{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;align-content:center;margin:0;padding:2px 4px}.row-notes div{min-width:0}.row-notes dt{margin-bottom:4px;color:var(--blue-dark);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.row-notes dd{margin:0;color:#50616d;font-size:11px;line-height:1.4}.asset-sources{margin:7px 0 0}.asset-sources a{margin-right:6px}.comment-source-list{margin:4px 0 0;padding-left:17px}.comment-source-list li{margin:0 0 8px;color:#50616d;font-size:10px;line-height:1.45;overflow-wrap:anywhere}.comment-source-list a{color:var(--blue-dark);font-weight:700}.audit{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0;padding:20px;border:1px solid var(--line);border-radius:16px;background:#fff0e6}.audit h2{margin:0 0 8px;font-size:16px}.audit p{margin:0;color:#566974;font-size:12px;line-height:1.5}.footer{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:11px;line-height:1.5}.footer a{color:var(--blue-dark)}
+@font-face{font-family:'Space Grotesk';src:url('assets/SpaceGrotesk-Variable.ttf') format('truetype');font-weight:300 700;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('assets/DMSans-Variable.ttf') format('truetype');font-weight:300 700;font-display:swap}
+@font-face{font-family:'IBM Plex Mono';src:url('assets/IBMPlexMono-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+:root{--ink:#351e2a;--plum:#351e2a;--sage:#a8b5a0;--terracotta:#a83f55;--mustard:#f2d98d;--peach:#c7dce8;--cream:#f8f3ea;--blue:#351e2a;--blue-dark:#351e2a;--paper:#f8f3ea;--line:#dfd2d1;--muted:#66535d;--coral:#a83f55;--white:#fffdf8;--shadow:0 12px 30px rgba(53,30,42,.09)}
+*{box-sizing:border-box}html{background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}h1,h2,.scene-number{font-family:'Space Grotesk','DM Sans',sans-serif}.eyebrow,.scene-number,.time,.frame-label,dt{font-family:'IBM Plex Mono',monospace}body{margin:0;padding:42px 28px 92px}.shell{max-width:1560px;margin:0 auto}.hero{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end;margin:8px 0 32px}.eyebrow{color:var(--blue-dark);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.hero h1{max-width:920px;margin:12px 0 12px;font-size:clamp(38px,5.5vw,76px);line-height:.98;letter-spacing:-.055em}.hero p{max-width:760px;margin:0;color:var(--muted);font-size:16px;line-height:1.55}.hero-actions{display:flex;flex-direction:column;gap:9px;align-items:stretch}.action{display:inline-block;padding:12px 16px;border:1px solid var(--line);border-radius:999px;background:var(--white);color:var(--ink);font-size:13px;font-weight:700;text-align:center;text-decoration:none}.action.primary{border-color:var(--plum);background:var(--plum);color:var(--cream)}.style-strip{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:28px 0 18px;padding:15px 18px;border:1px solid var(--line);border-radius:14px;background:var(--white);color:var(--muted);font-size:12px}.swatch{display:inline-flex;align-items:center;gap:6px}.swatch i{width:15px;height:15px;border:1px solid #d5c9c9;border-radius:50%}.safe-guide{margin:12px 0 22px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--peach)}.safe-guide h2{margin:0 0 6px;font-size:15px}.safe-guide p{margin:0;color:var(--ink);font-size:12px;line-height:1.5}.safe-guide a{color:var(--blue-dark);font-weight:700}.board{display:grid;gap:13px}.board-row{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:stretch;padding:15px;border:1px solid var(--line);border-radius:17px;background:var(--white);box-shadow:var(--shadow)}.row-meta{display:flex;flex-direction:column;align-items:flex-start;padding:5px 0}.scene-number{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--plum);color:var(--cream);font-size:12px;font-weight:700}.time{margin:12px 0 9px;color:var(--blue-dark);font-size:11px;font-weight:700;letter-spacing:.08em}.row-meta h2{margin:0;font-size:19px;line-height:1.12;letter-spacing:-.02em}.row-meta p{margin:12px 0 0;color:var(--muted);font-size:12px;line-height:1.45}.row-frame{min-width:0;display:flex;flex-direction:column;justify-content:center}.row-frame img{display:block;width:min(100%,380px);aspect-ratio:9/16;height:auto;object-fit:contain;object-position:center;margin:0 auto;border-radius:10px;background:var(--cream)}.frame-stack,.case-frame-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),380px));justify-content:center;gap:18px}.frame-card{padding:9px;border:1px solid var(--line);border-radius:12px;background:var(--cream)}.frame-label{display:flex;justify-content:space-between;gap:8px;margin-bottom:7px;color:var(--blue-dark);font-size:10px;letter-spacing:.04em}.frame-label span{color:var(--muted);font-weight:400}.component-copy{margin:0;color:var(--muted);font-size:11px;line-height:1.45}.file-links{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:9px 2px 0}.file-links a,.asset-sources a{color:var(--blue-dark);font-size:11px;font-weight:700;text-decoration:none}.file-links a:hover,.asset-sources a:hover{text-decoration:underline}.row-notes{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;align-content:center;margin:0;padding:2px 4px}.row-notes div{min-width:0}.row-notes dt{margin-bottom:4px;color:var(--blue-dark);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.row-notes dd{margin:0;color:#50616d;font-size:11px;line-height:1.4}.asset-sources{margin:7px 0 0}.asset-sources a{margin-right:6px}.comment-source-list{margin:4px 0 0;padding-left:17px}.comment-source-list li{margin:0 0 8px;color:#50616d;font-size:10px;line-height:1.45;overflow-wrap:anywhere}.comment-source-list a{color:var(--blue-dark);font-weight:700}.audit{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--peach)}.audit h2{margin:0 0 8px;font-size:16px}.audit p{margin:0;color:var(--ink);font-size:12px;line-height:1.5}.footer{margin-top:24px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:11px;line-height:1.5}.footer a{color:var(--blue-dark)}
 @media(max-width:1100px){.board-row{grid-template-columns:minmax(0,1fr)}.row-notes{grid-column:auto;grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr}.hero-actions{flex-direction:row;justify-content:flex-start}.action{min-width:180px}}
 @media(max-width:700px){body{padding:24px 12px 60px}.hero h1{font-size:42px}.board-row{grid-template-columns:1fr;gap:12px;padding:13px}.row-meta{display:grid;grid-template-columns:40px 1fr;column-gap:8px;align-items:center}.scene-number{grid-row:span 2}.time{margin:0 0 4px}.row-meta h2{grid-column:2}.row-meta p{grid-column:1/-1;margin-top:10px}.row-notes{grid-column:auto;grid-template-columns:1fr}.hero-actions{flex-wrap:wrap}.action{min-width:0}.audit{grid-template-columns:1fr}}
 </style>
 </head>
 <body><main class="shell">
-<header class="hero"><div><div class="eyebrow">Editable production board · Instagram portrait · 9:16 · 1080 × 1920</div><h1>Therapy Speak Gone Wrong</h1><p>Tujuh scene, enam belas keyframe, semua memakai kanvas portrait 9:16 berukuran 1080 × 1920 untuk Instagram Reels. Scene 1 adalah satu scene presenter dengan empat komentar publik tersamarkan. Scene 3 tetap tiga contoh terpisah. Scene 4 mengikuti satu cerita sebab-akibat lima beat. VO tetap mengikuti naskah, dan setiap frame adalah SVG yang bisa diedit. Dokumen Word memakai halaman A4 portrait, satu scene utuh per halaman.</p></div><div class="hero-actions"><a class="action primary" href="Storyboard_Therapy_Speak_Gone_Wrong.docx" download>Download Word · A4 portrait · 1 scene/page</a><a class="action" href="motion.html">Open Scene 2 motion study</a><a class="action" href="Storyboard_Editable_Source.zip" download>Download editable source bundle</a></div></header>
-<div class="style-strip"><strong>Opsi B · Warm Peach &amp; Mustard</strong><span class="swatch"><i style="background:#3d2645"></i>deep plum</span><span class="swatch"><i style="background:#7fb89a"></i>sage</span><span class="swatch"><i style="background:#e4572e"></i>terracotta</span><span class="swatch"><i style="background:#f2b134"></i>mustard</span><span class="swatch"><i style="background:#ffc4a3"></i>peach</span><span class="swatch"><i style="background:#fff6ec"></i>cream</span><span class="swatch"><i style="background:#2a1f2d"></i>espresso</span><span>· terracotta for mistaken labels; sage for corrections</span></div>
+<header class="hero"><div><div class="eyebrow">Editable production board · Instagram portrait · 9:16 · 1080 × 1920</div><h1>Therapy Speak Gone Wrong</h1><p>Cherry Cola Editorial: identitas Black Cherry, label keliru Cherry Red, insight Butter Yellow, koreksi Muted Sage, dan bidang Powder Blue serta Warm Cream. Tujuh scene dan enam belas keyframe tetap portrait 9:16; frame SVG, dokumen Word A4 portrait, dan naskah tidak berubah. Headline memakai Space Grotesk, isi DM Sans, label teknis IBM Plex Mono.</p></div><div class="hero-actions"><a class="action primary" href="Storyboard_Therapy_Speak_Gone_Wrong.docx" download>Download Word · A4 portrait · 1 scene/page</a><a class="action" href="motion.html">Open Scene 2 motion study</a><a class="action" href="Storyboard_Editable_Source.zip" download>Download editable source bundle</a></div></header>
+<div class="style-strip"><strong>Cherry Cola Editorial</strong><span class="swatch"><i style="background:#351e2a"></i>Black Cherry</span><span class="swatch"><i style="background:#a83f55"></i>Cherry Red</span><span class="swatch"><i style="background:#f2d98d"></i>Butter Yellow</span><span class="swatch"><i style="background:#c7dce8"></i>Powder Blue</span><span class="swatch"><i style="background:#f8f3ea"></i>Warm Cream</span><span class="swatch"><i style="background:#a8b5a0"></i>Muted Sage</span><span>· Cherry Red untuk asumsi keliru/konflik · Muted Sage untuk koreksi/refleksi</span></div>
 <section class="safe-guide"><h2>UI-safe composition · short video</h2><p>Important text stays in x=65–1015, y=269–1248. The next 15% (y=1248–1536) may contain secondary illustration or props, without text or key messages. Keep the top 14% and bottom 20% background-only; reserve 6% on the sides. The 20% bottom reserve is this storyboard's layout choice; Meta's Reels ad guide recommends 35%, and organic UI can vary. <a href="../docs/research/short-video-portrait-safe-zones.md">Read platform-source research</a>.</p></section><section class="board" aria-label="Seven scene production board">
 ''' + "\n".join(rows) + '''
 </section>
-<section class="audit"><div><h2>Visual audit</h2><p>Seluruh frame memakai kanvas 1080 × 1920. Teks penting berada di x=65–1015 dan y=269–1248; y=1248–1536 hanya untuk ilustrasi sekunder tanpa teks; top 14% dan bottom 20% hanya berisi latar. Acuan 20% bawah adalah pilihan komposisi board ini; panduan iklan Reels Meta menyarankan 35%, dan UI post organik dapat berubah. Scene 3 tetap tiga case mandiri. Scene 4 berurutan 4A, 4B, 4B2, 4C, 4D; 4C hanya menampilkan Raka saat membuat post, sedangkan 4D hanya Dina. Objek genggam Raka dihilangkan dari semua frame Scene 4. Scene 1 memakai objek Character dari People Creating Robot · Rafiki; 29/41 drawable (70,7%) tetap utuh setelah crop dan recolor. Empat komentar memakai nama samaran. Scene 2B memuat 56 hashtag editable. Contact sheet memperlihatkan semua 16 frame portrait.</p></div><div><h2>Editing &amp; attribution</h2><p>Open or download each SVG to edit its vector layers and text. The source bundle contains the HTML board, all SVG frames, source illustration assets, and the Caveat font/license. The <a href="https://storyset.com/illustration/people-creating-robot/rafiki" target="_blank" rel="noreferrer">People Creating Robot · Rafiki</a> presenter and <a href="https://storyset.com/illustration/co-workers/rafiki" target="_blank" rel="noreferrer">Co-workers · Rafiki</a> and <a href="https://storyset.com/illustration/student-stress/rafiki" target="_blank" rel="noreferrer">Student Stress · Rafiki</a> are free with attribution. <a href="https://github.com/google/fonts/tree/main/ofl/caveat" target="_blank" rel="noreferrer">Caveat</a> is distributed under SIL OFL 1.1; cite Storyset when publishing and review the <a href="https://storyset.com/terms" target="_blank" rel="noreferrer">Storyset terms</a>.</p></div></section>
+<section class="audit"><div><h2>Visual audit</h2><p>Seluruh frame memakai kanvas portrait 1080 × 1920. Komposisi mengikuti identitas Cherry Cola Editorial dengan semantik konsisten: Cherry Red untuk asumsi keliru/konflik, Muted Sage untuk koreksi/refleksi, Butter Yellow untuk insight. Ilustrasi Storyset yang sudah ada dipertahankan; perubahan warna hanya berlaku pada latar, kartu, UI, teks, dan elemen komposisi. Scene 3 tetap tiga case mandiri. Scene 4 berurutan 4A, 4B, 4B2, 4C, 4D; 4C hanya Raka saat membuat post, sedangkan 4D hanya Dina. Scene 1 memakai presenter Storyset dan empat komentar dengan nama samaran. Scene 2B memuat 56 hashtag editable. Contact sheet memperlihatkan semua 16 frame portrait.</p></div><div><h2>Editing &amp; attribution</h2><p>Open or download each SVG to edit its vector layers and text. The source bundle includes all scene SVGs, source illustration assets, and Caveat, Space Grotesk, DM Sans, and IBM Plex Mono font files with SIL Open Font License notices. The <a href="https://storyset.com/illustration/people-creating-robot/rafiki" target="_blank" rel="noreferrer">People Creating Robot · Rafiki</a> presenter and <a href="https://storyset.com/illustration/co-workers/rafiki" target="_blank" rel="noreferrer">Co-workers · Rafiki</a> and <a href="https://storyset.com/illustration/student-stress/rafiki" target="_blank" rel="noreferrer">Student Stress · Rafiki</a> are free with attribution. <a href="https://github.com/google/fonts" target="_blank" rel="noreferrer">Google Fonts source and licenses</a>; cite Storyset when publishing and review the <a href="https://storyset.com/terms" target="_blank" rel="noreferrer">Storyset terms</a>.</p></div></section>
 <footer class="footer">Semua SVG scene menggunakan viewBox portrait 1080 × 1920, siap disusun sebagai video Instagram Reels 9:16. Scene 1 memakai objek Character dari ilustrasi Storyset yang dikreditkan, tanpa robot, properti luar, pointer, atau bingkai presenter. Tablet kecil yang menyatu dengan pose sumber dipertahankan. Latar, kartu komentar, word cloud, label, kartu, notifikasi, dan teks adalah layer SVG editable. Tidak ada gambar generatif.</footer>
 </main></body></html>'''
     output = ROOT / "index.html"

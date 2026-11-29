@@ -1,9 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="frame-title frame-desc" data-format="portrait-9x16" data-frame="03C">
+  <defs>
+    <style type="text/css">@font-face{font-family:'Space Grotesk';src:url('../assets/SpaceGrotesk-Variable.ttf') format('truetype');font-weight:300 700}
+@font-face{font-family:'DM Sans';src:url('../assets/DMSans-Variable.ttf') format('truetype');font-weight:300 700}
+@font-face{font-family:'IBM Plex Mono';src:url('../assets/IBMPlexMono-Regular.ttf') format('truetype');font-weight:400}</style>
+  </defs>
   <title id="frame-title">Scene 3 case 3: You're gaslighting me!</title>
   <desc id="frame-desc">You're gaslighting me! A terracotta assumption appears beside the illustration, then a sage correction reads: Beda pendapat belum tentu gaslighting.</desc>
   <metadata>Editable 9:16 animation frame. Keep important text and props inside x=65–1015, y=269–1248. Keep y=1248–1536 free of text and important messages; this band may contain secondary illustration only. The top 14% and bottom 20% contain only background. Characters use credited downloadable source SVGs; labels and text are separate layers.</metadata>
-  <rect x="0" y="0" width="1080" height="1920" fill="#FCE9C2" rx="0" id="scene-background" />
+  <rect x="0" y="0" width="1080" height="1920" fill="#C7DCE8" rx="0" id="scene-background" />
   <g id="short-video-safe-composition" transform="translate(0.00 10.50) scale(1.00000)">
     <svg x="150" y="395" width="780" height="700" viewBox="0 0 500 500" preserveAspectRatio="xMidYMid meet" overflow="hidden" aria-label="Couple Stress illustration, Storyset Rafiki">
       <g id="scouple-freepik--Shadow--inject-2">
@@ -150,20 +155,20 @@
       </g>
     </svg>
     <g id="wrong-label-bubble">
-      <rect x="68" y="282" width="944" height="112" fill="#E4572E" rx="28" />
-      <text x="540" y="352" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="0">
+      <rect x="68" y="282" width="944" height="112" fill="#A83F55" rx="28" />
+      <text x="540" y="352" fill="#F8F3EA" font-family="Space Grotesk, sans-serif" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="0">
         <tspan x="540" dy="0">You're gaslighting me!</tspan>
       </text>
     </g>
     <g id="sage-correction-card">
-      <rect x="68" y="1035" width="944" height="178" fill="#7FB89A" rx="30" />
-      <text x="108" y="1080" fill="#2A1F2D" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="1.4">
+      <rect x="68" y="1035" width="944" height="178" fill="#A8B5A0" rx="30" />
+      <text x="108" y="1080" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="17" font-weight="700" text-anchor="start" letter-spacing="1.4">
         <tspan x="108" dy="0">REALITANYA</tspan>
       </text>
-      <text x="540" y="1141" fill="#2A1F2D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="600" text-anchor="middle" letter-spacing="0">
+      <text x="540" y="1141" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" letter-spacing="0">
         <tspan x="540" dy="0">Beda pendapat belum tentu</tspan>
       </text>
-      <text x="540" y="1182" fill="#2A1F2D" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="600" text-anchor="middle" letter-spacing="0">
+      <text x="540" y="1182" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" letter-spacing="0">
         <tspan x="540" dy="0">gaslighting.</tspan>
       </text>
     </g>

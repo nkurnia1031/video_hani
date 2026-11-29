@@ -1,9 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="frame-title frame-desc" data-format="portrait-9x16" data-frame="01">
+  <defs>
+    <style type="text/css">@font-face{font-family:'Space Grotesk';src:url('../assets/SpaceGrotesk-Variable.ttf') format('truetype');font-weight:300 700}
+@font-face{font-family:'DM Sans';src:url('../assets/DMSans-Variable.ttf') format('truetype');font-weight:300 700}
+@font-face{font-family:'IBM Plex Mono';src:url('../assets/IBMPlexMono-Regular.ttf') format('truetype');font-weight:400}</style>
+  </defs>
   <title id="frame-title">Scene 1 · The Hook</title>
   <desc id="frame-desc">One continuous plum-background scene. The woman from the Character object in People Creating Robot · Rafiki is isolated in a centered half-body crop; its robot, props, panels, and background are omitted. Four public-comment cards with pseudonyms appear at the sides.</desc>
   <metadata>Scene 1 is one continuous editable composition. Presenter: the Character object from People Creating Robot · Rafiki (Storyset, free with attribution). Within that 41-drawable object, six lower-body paths are cropped and six outfit paths recolored; 29/41 (70.7%) remain unchanged. All other source objects are omitted. There is no presenter frame or pointer; comment cards use pseudonyms and generic avatars. Important text stays inside x=65–1015 and y=269–1248. The top 14% and bottom 20% are background-only; y=1248–1536 may contain secondary non-text illustration only. Public quote sources, access dates, and Storyset attribution are recorded outside this artwork in the storyboard source audit.</metadata>
-  <rect x="0" y="0" width="1080" height="1920" fill="#3D2645" rx="0" id="scene-background" />
+  <rect x="0" y="0" width="1080" height="1920" fill="#351E2A" rx="0" id="scene-background" />
   <g id="short-video-safe-composition" transform="translate(9.24 47.56) scale(0.97925)">
     <svg x="260" y="390" width="560" height="500" viewBox="285 130 190 170" preserveAspectRatio="xMidYMid meet" overflow="hidden" aria-label="People Creating Robot · Rafiki illustration, Storyset Rafiki · attribution required">
       <g id="spresenter-Character">
@@ -67,74 +72,77 @@
       </g>
     </svg>
     <g id="public-comment-avoidant" role="group" data-sequence="1" data-source-type="ASLI" opacity="0">
-      <rect x="72" y="299" width="390" height="170" fill="#2A1F2D" rx="20" opacity="0.32" />
-      <rect x="65" y="290" width="390" height="170" fill="#FFF6EC" rx="20" stroke="#FFC4A3" stroke-width="3" />
-      <circle cx="96" cy="322" r="18" fill="#3D2645" />
-      <circle cx="96" cy="315" r="6" fill="#FFC4A3" />
-      <path d="M84,331 Q96,317 108,331 Z" fill="#FFC4A3" />
-      <text x="128" y="328" fill="#3D2645" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
+      <rect x="72" y="299" width="390" height="170" fill="#351E2A" rx="20" opacity="0.32" />
+      <rect x="65" y="290" width="390" height="170" fill="#F8F3EA" rx="20" stroke="#C7DCE8" stroke-width="3" />
+      <circle cx="96" cy="322" r="18" fill="#351E2A" />
+      <circle cx="96" cy="315" r="6" fill="#C7DCE8" />
+      <path d="M84,331 Q96,317 108,331 Z" fill="#C7DCE8" />
+      <text x="128" y="328" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
         <tspan x="128" dy="0">NAYA</tspan>
       </text>
-      <line x1="87" y1="350" x2="433" y2="350" stroke="#FFC4A3" stroke-width="2" stroke-linecap="round" />
-      <text x="260.0" y="400" fill="#2A1F2D" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
+      <line x1="87" y1="350" x2="433" y2="350" stroke="#C7DCE8" stroke-width="2" stroke-linecap="round" />
+      <text x="260.0" y="400" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
         <tspan x="260.0" dy="0">pengalaman gue pacaran</tspan>
       </text>
-      <text x="260.0" y="436" fill="#2A1F2D" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
+      <text x="260.0" y="436" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
         <tspan x="260.0" dy="0">sama orang avoidant sih</tspan>
       </text>
       <animate attributeName="opacity" values="0;1" begin="3.0s" dur="0.25s" fill="freeze" />
     </g>
     <g id="public-comment-toxic" role="group" data-sequence="2" data-source-type="ASLI" opacity="0">
-      <rect x="632" y="299" width="390" height="170" fill="#2A1F2D" rx="20" opacity="0.32" />
-      <rect x="625" y="290" width="390" height="170" fill="#FFF6EC" rx="20" stroke="#FFC4A3" stroke-width="3" />
-      <circle cx="656" cy="322" r="18" fill="#3D2645" />
-      <circle cx="656" cy="315" r="6" fill="#FFC4A3" />
-      <path d="M644,331 Q656,317 668,331 Z" fill="#FFC4A3" />
-      <text x="688" y="328" fill="#3D2645" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
+      <rect x="632" y="299" width="390" height="170" fill="#351E2A" rx="20" opacity="0.32" />
+      <rect x="625" y="290" width="390" height="170" fill="#F8F3EA" rx="20" stroke="#C7DCE8" stroke-width="3" />
+      <circle cx="656" cy="322" r="18" fill="#351E2A" />
+      <circle cx="656" cy="315" r="6" fill="#C7DCE8" />
+      <path d="M644,331 Q656,317 668,331 Z" fill="#C7DCE8" />
+      <text x="688" y="328" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
         <tspan x="688" dy="0">BAGAS</tspan>
       </text>
-      <line x1="647" y1="350" x2="993" y2="350" stroke="#FFC4A3" stroke-width="2" stroke-linecap="round" />
-      <text x="820.0" y="415" fill="#2A1F2D" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
+      <line x1="647" y1="350" x2="993" y2="350" stroke="#C7DCE8" stroke-width="2" stroke-linecap="round" />
+      <text x="820.0" y="415" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
         <tspan x="820.0" dy="0">gua ngerasa lg “toxic” bgt.</tspan>
       </text>
       <animate attributeName="opacity" values="0;1" begin="8.0s" dur="0.25s" fill="freeze" />
     </g>
     <g id="public-comment-depresi" role="group" data-sequence="3" data-source-type="ASLI" opacity="0">
-      <rect x="72" y="879" width="390" height="170" fill="#2A1F2D" rx="20" opacity="0.32" />
-      <rect x="65" y="870" width="390" height="170" fill="#FFF6EC" rx="20" stroke="#FFC4A3" stroke-width="3" />
-      <circle cx="96" cy="902" r="18" fill="#3D2645" />
-      <circle cx="96" cy="895" r="6" fill="#FFC4A3" />
-      <path d="M84,911 Q96,897 108,911 Z" fill="#FFC4A3" />
-      <text x="128" y="908" fill="#3D2645" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
+      <rect x="72" y="879" width="390" height="170" fill="#351E2A" rx="20" opacity="0.32" />
+      <rect x="65" y="870" width="390" height="170" fill="#F8F3EA" rx="20" stroke="#C7DCE8" stroke-width="3" />
+      <circle cx="96" cy="902" r="18" fill="#351E2A" />
+      <circle cx="96" cy="895" r="6" fill="#C7DCE8" />
+      <path d="M84,911 Q96,897 108,911 Z" fill="#C7DCE8" />
+      <text x="128" y="908" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
         <tspan x="128" dy="0">RANI</tspan>
       </text>
-      <line x1="87" y1="930" x2="433" y2="930" stroke="#FFC4A3" stroke-width="2" stroke-linecap="round" />
-      <text x="260.0" y="995" fill="#2A1F2D" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
+      <line x1="87" y1="930" x2="433" y2="930" stroke="#C7DCE8" stroke-width="2" stroke-linecap="round" />
+      <text x="260.0" y="995" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
         <tspan x="260.0" dy="0">depresi dikira sedih dll</tspan>
       </text>
       <animate attributeName="opacity" values="0;1" begin="13.0s" dur="0.25s" fill="freeze" />
     </g>
     <g id="public-comment-narcissistic" role="group" data-sequence="4" data-source-type="TIRUAN (bukan komentar asli)" opacity="0">
-      <rect x="632" y="879" width="390" height="170" fill="#2A1F2D" rx="20" opacity="0.32" />
-      <rect x="625" y="870" width="390" height="170" fill="#FFF6EC" rx="20" stroke="#FFC4A3" stroke-width="3" />
-      <circle cx="656" cy="902" r="18" fill="#3D2645" />
-      <circle cx="656" cy="895" r="6" fill="#FFC4A3" />
-      <path d="M644,911 Q656,897 668,911 Z" fill="#FFC4A3" />
-      <text x="688" y="908" fill="#3D2645" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
+      <rect x="632" y="879" width="390" height="170" fill="#351E2A" rx="20" opacity="0.32" />
+      <rect x="625" y="870" width="390" height="170" fill="#F8F3EA" rx="20" stroke="#C7DCE8" stroke-width="3" />
+      <circle cx="656" cy="902" r="18" fill="#351E2A" />
+      <circle cx="656" cy="895" r="6" fill="#C7DCE8" />
+      <path d="M644,911 Q656,897 668,911 Z" fill="#C7DCE8" />
+      <text x="688" y="908" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
         <tspan x="688" dy="0">DITO</tspan>
       </text>
-      <line x1="647" y1="930" x2="993" y2="930" stroke="#FFC4A3" stroke-width="2" stroke-linecap="round" />
-      <text x="820.0" y="980" fill="#2A1F2D" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
-        <tspan x="820.0" dy="0">Nggak sesuai ekspektasi dikit,</tspan>
+      <line x1="647" y1="930" x2="993" y2="930" stroke="#C7DCE8" stroke-width="2" stroke-linecap="round" />
+      <text x="820.0" y="966" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0">
+        <tspan x="820.0" dy="0">Nggak sesuai ekspektasi</tspan>
       </text>
-      <text x="820.0" y="1016" fill="#2A1F2D" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
-        <tspan x="820.0" dy="0">langsung dibilang narcissistic.</tspan>
+      <text x="820.0" y="993" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0">
+        <tspan x="820.0" dy="0">dikit, langsung dibilang</tspan>
+      </text>
+      <text x="820.0" y="1020" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0">
+        <tspan x="820.0" dy="0">narcissistic.</tspan>
       </text>
       <animate attributeName="opacity" values="0;1" begin="18.0s" dur="0.25s" fill="freeze" />
     </g>
     <g id="closing-onscreen-question" data-motion="appears-before-phone-zoom" opacity="0">
-      <rect x="106" y="1090" width="868" height="72" fill="#FFF6EC" rx="22" />
-      <text x="540" y="1137" fill="#3D2645" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0">
+      <rect x="106" y="1090" width="868" height="72" fill="#F8F3EA" rx="22" />
+      <text x="540" y="1137" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0">
         <tspan x="540" dy="0">Are we using psychology terms correctly?</tspan>
       </text>
       <animate attributeName="opacity" values="0;1" begin="22.5s" dur="0.6s" fill="freeze" />

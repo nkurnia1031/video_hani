@@ -1,28 +1,33 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="frame-title frame-desc" data-format="portrait-9x16" data-frame="02C">
+  <defs>
+    <style type="text/css">@font-face{font-family:'Space Grotesk';src:url('../assets/SpaceGrotesk-Variable.ttf') format('truetype');font-weight:300 700}
+@font-face{font-family:'DM Sans';src:url('../assets/DMSans-Variable.ttf') format('truetype');font-weight:300 700}
+@font-face{font-family:'IBM Plex Mono';src:url('../assets/IBMPlexMono-Regular.ttf') format('truetype');font-weight:400}</style>
+  </defs>
   <title id="frame-title">Scene 2C: understanding psychology and misusing terms</title>
   <desc id="frame-desc">Centered sage pill: Understanding psychology = Good! Centered terracotta pill: Misusing psychological terms = Problematic.</desc>
   <metadata>Editable animation frame. Existing Storyset vector groups are recolored in SVG; all added elements are hand-edited vector shapes. No generated imagery.</metadata>
-  <rect x="0" y="0" width="1080" height="1920" fill="#FFF6EC" rx="0" id="scene-background" />
+  <rect x="0" y="0" width="1080" height="1920" fill="#F8F3EA" rx="0" id="scene-background" />
   <g id="short-video-safe-composition" transform="translate(17.70 67.91) scale(0.96721)">
     <g id="understanding-statement">
-      <rect x="54" y="330" width="972" height="225" fill="#7FB89A" rx="40" />
-      <text x="540" y="420" fill="#2A1F2D" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="middle" letter-spacing="0">
+      <rect x="54" y="330" width="972" height="225" fill="#A8B5A0" rx="40" />
+      <text x="540" y="420" fill="#351E2A" font-family="Space Grotesk, sans-serif" font-size="40" font-weight="700" text-anchor="middle" letter-spacing="0">
         <tspan x="540" dy="0">Understanding psychology</tspan>
       </text>
-      <text x="540" y="488" fill="#2A1F2D" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" text-anchor="middle" letter-spacing="0">
+      <text x="540" y="488" fill="#351E2A" font-family="Space Grotesk, sans-serif" font-size="46" font-weight="700" text-anchor="middle" letter-spacing="0">
         <tspan x="540" dy="0">= Good!</tspan>
       </text>
     </g>
     <g id="misuse-statement">
-      <rect x="54" y="760" width="972" height="340" fill="#E4572E" rx="40" />
-      <text x="540" y="855" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" text-anchor="middle" letter-spacing="0">
+      <rect x="54" y="760" width="972" height="340" fill="#A83F55" rx="40" />
+      <text x="540" y="855" fill="#F8F3EA" font-family="Space Grotesk, sans-serif" font-size="40" font-weight="700" text-anchor="middle" letter-spacing="0">
         <tspan x="540" dy="0">Misusing psychological</tspan>
       </text>
-      <text x="540" y="925" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="0">
+      <text x="540" y="925" fill="#F8F3EA" font-family="Space Grotesk, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="0">
         <tspan x="540" dy="0">terms =</tspan>
       </text>
-      <text x="540" y="995" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" text-anchor="middle" letter-spacing="0">
+      <text x="540" y="995" fill="#F8F3EA" font-family="Space Grotesk, sans-serif" font-size="48" font-weight="700" text-anchor="middle" letter-spacing="0">
         <tspan x="540" dy="0">Problematic.</tspan>
       </text>
     </g>
