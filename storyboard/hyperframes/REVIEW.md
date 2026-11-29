@@ -1,23 +1,22 @@
-# Review · Scene 2 audio pass · 2026-11-27
+# Motion review · Scene 2–3 · 2026-11-29
 
-## Creative calls
+## Design and timing
 
-- Replaced the upbeat bed with “Cylinder Five” by Chris Zabriskie, a minimal ambient track. It runs as a quiet bed under the continuous narration, with a 1.3-second source offset and fades at both ends.
-- Kept the short drop on the comment pop-out and the recorded wind-and-thunder excerpt under the hashtag hero words. Removed the feed-scroll shuffle because its texture did not match the motion. Both closing statements now use the same gentle landing sound at the same level.
-- Kept the short transition impacts. The storm excerpt fades out exactly as the cloud exits, so it does not overlap the transition hit. The existing GSAP tweens are unchanged; cue peaks land on or one frame after their visible beat.
-- Scene 2 remains 35 seconds with the same 02A / 02B / 02C cut points. No voice-over is embedded in the player.
+- Both player sequences use a 1080×1920 portrait frame, Cherry Cola Editorial colors, and local Space Grotesk, DM Sans, and IBM Plex Mono fonts. The player keeps each scene at 9:16 on narrow and wide viewports.
+- Scene 02A stays a single room composition. Social comments scroll through the feed, then the selected gaslighting comment enlarges on the left so it does not cover the character. Comment spacing is compact and the phone movement stays limited to a small, natural angle change; the head does not move independently.
+- Scene 02B builds 50 supporting hashtags and the six script terms through staggered scale and rotation tweens. The full portrait fills with a deliberately chaotic word cloud. The six hero words use Warm Cream lettering with Cherry Red outlines to preserve legibility on Black Cherry. A recorded storm excerpt accompanies the build.
+- Scene 02C retains both closing statements and gives each the same soft landing cue. No separate scroll sound is used.
+- Scene 3 remains three independent cases and its original 50-second duration. Its simulated captions use the exact PDF VO, animate word by word, and sit below the sage correction card, clear of the characters and social UI edges. The voice recording is not embedded.
+- “Cylinder Five” by Chris Zabriskie is the subdued reflective music bed under the future VO. Comment, transition, storm, and closing cues keep distinct roles and levels as listed in [`AUDIO_CREDITS.md`](AUDIO_CREDITS.md).
 
-## What I checked
+## Verification
 
-- HyperFrames `check --json`: `ok: true`; zero errors and zero audio, runtime, layout, or motion warnings. One existing lint warning remains for the size of the 02A composition. Five contrast and six craft warnings remain in the existing dense hashtag artwork and end hold.
-- HyperFrames audio analysis found no clipping or missing media. Cue peaks: comment 5.043 s, recorded storm rumble 18.463 s, transitions 14.554 / 24.554 s, and closing statements 26.003 / 27.699 s. Both closing cues use the same file, volume, and landing offset after their text tweens.
-- Visually inspected snapshots at the comment, scroll, cloud build, hero-word, and closing-text cues. The cloud begins with a sparse reveal after its iris transition, then fills into the dense hero state; the thunder peak lands as the largest terms fill.
-- Audio was measured, not listened to. No rendered video file was produced in this pass.
+- HyperFrames 0.9.106 snapshots were rendered and visually inspected for Scene 2 comment emphasis and final cloud build, and for Scene 3 cases 03A–03C, word captions, correction cards, and end card.
+- Scene 2 browser check sampled 5.4, 18.5, 23.5, and 27 seconds: no runtime errors, contrast, motion, or audio findings. Two composition-size lint warnings remain. Ten safe-zone warnings mark the mock phone header and comments inside the deliberately edge-to-edge phone feed.
+- Scene 3 browser check sampled 8, 23, 38, and 47 seconds: zero lint, runtime, layout, contrast, and audio errors or warnings after the caption and read-receipt adjustments. The voice-over caption text remains unchanged.
+- Audio analysis reports no missing media or clipping. The mix and cue levels were measured, not listened to. No final video render was produced.
+- The latest checks used representative timestamps and skipped the craft pass; earlier full craft analysis reported only small-text warnings on supporting UI labels. The word-by-word caption copy and the final cards were visually inspected in the latest snapshots.
 
-## Weakest beat
+## Review notes
 
-The first visible hashtag state is sparse for a brief moment. It works as the start of the build, though a tighter first stagger would make the transition feel more immediate if the 02B pacing is revised later.
-
-## Warnings kept
-
-The dense word cloud intentionally prioritizes the requested overlap and handwritten texture; its small, fast supporting tags are not intended as sustained reading copy. The final statements intentionally hold through the tail of the 35-second excerpt. The composition-size warning is unrelated to this audio pass.
+Scene 2’s screen-filling cloud intentionally overlaps supporting tags. The hero terms remain legible, while the smaller tags work as fast editorial texture rather than sustained reading copy. Scene 3’s caption pacing is an editable VO timing simulation and should be retimed to a recorded performance before export.

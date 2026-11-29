@@ -6,7 +6,7 @@
 - **Artist:** Chris Zabriskie
 - **Source:** [Artist's album page](https://chriszabriskie.com/cylinders/) · [downloaded audio file](https://commons.wikimedia.org/wiki/File:Chris_Zabriskie_-_05_-_Cylinder_Five.ogg)
 - **License:** [Creative Commons Attribution 4.0](https://chriszabriskie.com/use/). Credit: “Cylinder Five” by Chris Zabriskie, from *Cylinders*, licensed under CC BY 4.0.
-- **Use:** 35-second underscore, starting 1.3 seconds into the source and fading at the beginning and end. The slow, minimal ambient bed replaces the upbeat track. Volume is 0.14 beneath the continuous Scene 2 narration; the voice recording itself is not embedded in this composition.
+- **Use:** 35-second subdued ambient underscore, starting 1.3 seconds into the source with a 0.7-second fade-in and 1.2-second fade-out. The bed is mixed at 0.095 to leave room for the continuous narration. The voice recording itself is not embedded in this composition.
 
 ## Sound effects
 
@@ -34,9 +34,9 @@ The `/brag` skill's `chaotic` tone and cue-planning guidance informed the rapid 
 
 ## Scene 3 reuse
 
-Scene 3 reuses “Cylinder Five” by Chris Zabriskie for a 50-second reflective underscore. The same CC0 Kenney interface and impact cues from the table above are used for label pops, sage-card landings, color wipes, and the final on-screen statement. No voice recording is embedded.
+Scene 3 reuses “Cylinder Five” by Chris Zabriskie for a 50-second reflective underscore at 0.09, starting 1.3 seconds into the source with a 0.8-second fade-in and 1.15-second fade-out. The same CC0 Kenney interface and impact cues from the table above are used for label pops, sage-card landings, color wipes, and the final on-screen statement. No voice recording is embedded. The ambient bed remains intentionally restrained for a future VO mix.
 
-The animated word-by-word captions reproduce the voice-over exactly as written in `Script Video Kode Etik.pdf`. Their simulated reading pace is an editable timing guide, not a recorded performance.
+The animated word-by-word captions reproduce the voice-over exactly as written in `Script Video Kode Etik.pdf`. Their simulated reading pace is an editable timing guide, not a recorded performance. Active words use Butter Yellow from the Cherry Cola Editorial palette.
 
 - **03A · 01:05–01:20:** unanswered message, assumption label, and the “Padahal…” correction.
 - **03B · 01:20–01:35:** sadness after a missed target, assumption label, and normal-emotion correction.
