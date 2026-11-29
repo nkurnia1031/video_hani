@@ -3,7 +3,7 @@
 This folder contains the editable 35-second Scene 2 project for Therapy Speak Gone Wrong. The nested `scene-03/` folder is a separate 50-second HyperFrames project, loaded by the same web page. Both compositions use the storyboard's 9:16 portrait frame (1080×1920) and Cherry Cola Editorial system.
 
 - `index.html` is the 1080×1920 root timeline. It sequences three portrait compositions.
-- compositions/scene-02a.html animates the existing room SVG, props, person, phone, and ten comments. The shot opens close on the man's face and handset, then eases out as that handset grows into a centered feed that is 20% larger. The character baseline sits about 5% above the bottom edge.
+- compositions/scene-02a.html animates the existing room SVG, props, person, phone, and ten comments. The opening crop keeps the full seated person and chair visible, shifts them slightly right, and holds a closer view before a measured 3.2-second camera pullback. The handset grows into a centered feed that is 20% larger while its screen content fades in during the tween. A small linked forearm-and-phone motion keeps the character engaged with the phone; the character baseline sits about 5% above the bottom edge.
 - compositions/scene-02b.html animates the existing layered hashtag cloud.
 - compositions/scene-02c.html reveals the two existing closing statements.
 - ../motion.html embeds the root composition with the HyperFrames web player, provides scene jump buttons, and has fullscreen controls for both portrait players.
