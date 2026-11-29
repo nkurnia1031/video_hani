@@ -4,6 +4,10 @@ This board contains seven scenes and 16 standalone, editable **9:16 portrait ani
 
 ## Cherry Cola Editorial design system
 
+This Cherry Cola system replaces the older `Opsi_B_Color_Palette_Per_Scene.pdf` direction for the current storyboard. It changes the palette, typography, and styling while keeping the script and 9:16 portrait format as the production authority.
+
+Download the current [Cherry Cola Editorial style guide (PDF)](Cherry_Cola_Editorial_Style_Guide.pdf) or its [editable Word source](Cherry_Cola_Editorial_Style_Guide.docx). The previous Opsi B PDF remains in the repository as an archived reference.
+
 | Color | Hex | Use |
 |---|---|---|
 | Black Cherry | `#351E2A` | Identity, grounding backgrounds, primary text |
@@ -33,7 +37,7 @@ The presenter source is [People Creating Robot · Storyset / Rafiki](https://sto
 
 ### Scene 2B · Hashtag cloud
 
-Fifty-six independently editable Caveat hashtags overlap and rotate across a Black Cherry frame. The six script terms are joined by fifty related terms. Three hero terms dominate the center; tags range from small supporting text to type eight times larger. The individual SVG groups appear in accelerating intervals and accumulate into the full-screen cloud. The bundled [Caveat font](https://github.com/google/fonts/tree/main/ofl/caveat) uses SIL Open Font License 1.1; its license is included with the editable source bundle.
+Fifty-six independently editable hashtags overlap and rotate across a Black Cherry frame. The six script terms are joined by fifty related terms. Three hero terms dominate the center; tags range from small supporting text to type eight times larger. Space Grotesk sets the six script terms, DM Sans carries medium tags, and IBM Plex Mono sets micro tags. The SVG groups keep their staggered entrances and build into the full-screen cloud. All three families use SIL Open Font License 1.1; their font files and notices are included with the editable source bundle.
 
 ### Scene 3 · When Normal Emotions Become Labels · 01:05–01:55
 
@@ -73,7 +77,11 @@ Scene 4A reuses the Co-workers · Rafiki base with Dina omitted. Frames 4B–4C 
 | 6 · How to Use Therapy Speak Wisely | 03:20–03:50 | 06 |
 | 7 · Closing | 03:50–04:00 | 07 |
 
-Scene 5 uses a Black Cherry background with Warm Cream article cards and Cherry Red article numbers. Scene 6 uses a Butter Yellow background with Warm Cream checklist cards and Muted Sage checks. Scene 7 uses Black Cherry with Powder Blue `THINK`, Butter Yellow `LABEL`, and a Muted Sage closing card with: “Psychology should help us understand people, not reduce them to labels.”
+Scene 5 turns the canvas into a Warm Cream digital document page with a credited Storyset document illustration and four independently editable article cards. Their on-screen headlines match the script: `Pasal 9: Scientific knowledge`, `Pasal 15: Avoid harmful impacts`, `Pasal 28: Responsible public statements`, and `Pasal 31: Responsible communication through media`. Cherry Red marks article numbers; Powder Blue and Butter Yellow carry page details and icons.
+
+Scene 6 uses a Butter Yellow field and three Warm Cream editorial cards. Each card pairs one exact script checklist line with a separate existing Storyset illustration: Research Paper, Social Interaction, or To-do List. Cherry Red marks the step numbers; Powder Blue frames the artwork; Muted Sage provides small supporting labels. The script's closing sentence about normal emotions stays in the voice-over and is not added as a fourth on-screen step.
+
+Scene 7 pairs the existing Storyset Feeling Blue and Social Interaction illustrations to show sadness and social interaction before the closing type. The exact on-screen lines are `THINK BEFORE YOU LABEL.` and `Understand psychology. Use it responsibly.` The end screen includes the video title and an editable `CREATOR / CHANNEL` identity slot; the creator identity is not specified in the script or repository.
 
 ## Assets, attribution, and visual audit
 
@@ -82,7 +90,7 @@ Scene 5 uses a Black Cherry background with Warm Cream article cards and Cherry 
 - [Co-workers · Storyset / Rafiki](https://storyset.com/illustration/co-workers/rafiki) supplies the Raka character used in 03B; the missed-target marker and correction are separate overlays.
 - Scene 3 illustration sources are credited in the scene artwork and on the web and Word boards. Storyset assets are free with attribution; review the [Storyset terms](https://storyset.com/terms) for publishing.
 - Scene 1 comment excerpts and their public URLs, platform, and access date appear in the web and Word source audit. Cards show pseudonyms rather than source account names; profile photos and platform brands do not appear. The fourth comment is explicitly marked as a synthetic example in the audit.
-- Space Grotesk, DM Sans, and IBM Plex Mono fonts are included with their SIL Open Font License notices in `assets/`; Caveat remains the handwritten typeface for Scene 2B.
+- Space Grotesk, DM Sans, and IBM Plex Mono fonts are included with their SIL Open Font License notices in `assets/` and are used in the editable storyboard. Caveat remains bundled for the existing HyperFrames Scene 2 motion study.
 - Each standalone scene frame contains only the animation composition, source illustration, props, overlays, and on-screen text. Board titles, timecodes, footers, legends, credits, and production notes stay outside scene artwork.
 - The updated 03B and Scene 4 SVG/PNG frames were rendered and visually inspected for character continuity and composition.
 
