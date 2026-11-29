@@ -5,6 +5,7 @@ from __future__ import annotations
 from copy import deepcopy
 from pathlib import Path
 from io import BytesIO
+import base64
 import re
 from html import escape
 from xml.etree import ElementTree as ET
@@ -100,6 +101,7 @@ ASSETS = {
     "todo": {"file": ASSETS_DIR / "To-do-list-rafiki.svg", "title": "To do list", "url": "https://storyset.com/illustration/to-do-list/rafiki"},
     "social": {"file": REPO / "Social interaction-rafiki.svg", "title": "Social Interaction", "url": "https://storyset.com/illustration/social-interaction/rafiki"},
     "coworkers": {"file": ASSETS_DIR / "Co-workers_Rafiki.svg", "title": "Co-workers · Rafiki", "url": "https://storyset.com/illustration/co-workers/rafiki"},
+    "himpsi_cover": {"file": REPO / "Cover Kode Etik HIMPSI.pdf", "title": "Cover Kode Etik HIMPSI.pdf · supplied source", "url": "../Cover%20Kode%20Etik%20HIMPSI.pdf", "credit": "Provided source PDF · original cover artwork"},
 }
 
 SCENE1_COMMENT_SOURCES = [
@@ -270,12 +272,12 @@ SCENES = [
     },
     {
         "no": 5, "slug": "ethics", "time": "02:35–03:20", "title": "The Ethical Side of Psychology",
-        "visual": "Sampul buku kode etik tampil lebih dulu. Buku terbuka menjadi bidang dua halaman; empat prinsip masuk berurutan pada halaman yang sama, mengikuti VO.",
+        "visual": "Sampul asli Kode Etik Psikologi Indonesia dari Cover Kode Etik HIMPSI.pdf tampil sebagai muka buku. Buku terbuka menjadi bidang dua halaman; empat prinsip masuk berurutan pada halaman yang sama, mengikuti VO.",
         "screen": "Pasal 9: Scientific knowledge · Pasal 15: Avoid harmful impacts · Pasal 28: Responsible public statements · Pasal 31: Responsible communication through media",
         "motion": "Sampul buku masuk sebagai hero shot, kamera mendekat, lalu cover membuka dari spine untuk reveal halaman. Setiap pasal muncul pada saat disebut VO; akhir VO menarik kamera keluar untuk memperlihatkan buku terbuka dengan keempat prinsip.",
         "voice": "That's also why ethical responsibility matters when we talk about psychology. Dalam Kode Etik Psikologi Indonesia, ada beberapa prinsip yang relevan dengan fenomena ini. Pasal 9 menekankan bahwa keputusan psikolog dan ilmuwan psikologi harus didasarkan pada pengetahuan ilmiah dan sikap profesional yang telah teruji. Artinya, psychological claims should not be based on assumptions or viral trends alone. Pasal 15 membahas penghindaran dampak buruk. Jadi, informasi psikologi perlu disampaikan dengan mempertimbangkan kemungkinan dampaknya terhadap orang lain. Pasal 28 mengingatkan bahwa pernyataan publik harus disampaikan secara bijaksana, jujur, teliti, dan hati-hati, serta berpedoman pada dasar ilmiah. Sementara itu, Pasal 31 menekankan bahwa pernyataan melalui media harus konsisten dengan kode etik dan didasarkan pada pengetahuan serta praktik psikologi yang tepat. So, sharing psychology is not just about being relatable. It's also about being responsible.",
-        "assets": [], "roles": ["Sampul, halaman, spine, bayangan, dan empat kartu pasal adalah layer vektor editable yang disusun sebagai buku terbuka; tidak ada karakter baru.", "Pasal 9, 15, 28, dan 31 tampil sebagai butir halaman, sesuai urutan VO."],
-        "credits": [], "background": "Black Cherry field; Warm Cream paper; Cherry Red article markers; Butter Yellow key accents; Powder Blue page edges.",
+        "assets": ["himpsi_cover"], "roles": ["Cover Kode Etik HIMPSI.pdf · halaman 1 dipakai utuh sebagai artwork muka buku pada 05A; warna grayscale asli dipertahankan.", "Spine, ketebalan halaman, bayangan, dan spread buku terbuka adalah layer komposisi editable; tidak ada karakter baru.", "Pasal 9, 15, 28, dan 31 tampil sebagai butir halaman, sesuai urutan VO."],
+        "credits": ["himpsi_cover"], "background": "Black Cherry field; Warm Cream paper; Cherry Red article markers; Butter Yellow key accents; Powder Blue page edges.",
         "frames": [
             {"code": "05A", "slug": "05a-ethics-book-cover", "title": "Ethics Code · Book Cover", "time": "02:35–02:41", "voice": "That's also why ethical responsibility matters when we talk about psychology."},
             {"code": "05B", "slug": "05b-ethics-book-open", "title": "Open Book · Four Principles", "time": "02:41–03:20", "voice": "Dalam Kode Etik Psikologi Indonesia, ada beberapa prinsip yang relevan dengan fenomena ini. Pasal 9 menekankan bahwa keputusan psikolog dan ilmuwan psikologi harus didasarkan pada pengetahuan ilmiah dan sikap profesional yang telah teruji. Artinya, psychological claims should not be based on assumptions or viral trends alone. Pasal 15 membahas penghindaran dampak buruk. Jadi, informasi psikologi perlu disampaikan dengan mempertimbangkan kemungkinan dampaknya terhadap orang lain. Pasal 28 mengingatkan bahwa pernyataan publik harus disampaikan secara bijaksana, jujur, teliti, dan hati-hati, serta berpedoman pada dasar ilmiah. Sementara itu, Pasal 31 menekankan bahwa pernyataan melalui media harus konsisten dengan kode etik dan didasarkan pada pengetahuan serta praktik psikologi yang tepat. So, sharing psychology is not just about being relatable. It's also about being responsible."},
@@ -1533,27 +1535,22 @@ def build_story_04b(scene):
 
 def build_scene_5_cover(scene):
     root = portrait_frame(scene["title"], scene["visual"], BLACK_CHERRY, "05A")
-    # Editorial cover constructed from book-shaped vector layers; no character art.
+    root.find(tag("metadata")).text = (
+        "05A uses page 1 of the supplied Cover Kode Etik HIMPSI.pdf as the exact front-cover artwork. "
+        "Editable Cherry Cola book spine, page edges, shadow, and outline remain separate composition layers."
+    )
     cover = add(root, "g", id="ethics-book-cover", role="book-cover")
-    rect(cover, 142, 296, 826, 878, ESPRESSO, rx=28, opacity=0.5)
-    rect(cover, 116, 270, 826, 878, CHERRY_RED, rx=28)
-    rect(cover, 96, 250, 826, 878, BLACK_CHERRY, rx=24, stroke=BUTTER_YELLOW, sw=3)
-    rect(cover, 96, 250, 68, 878, CHERRY_RED, rx=18)
-    line(cover, 166, 282, 166, 1092, POWDER_BLUE, 2, opacity=0.38)
-    txt(cover, 216, 364, "PEDOMAN", 17, POWDER_BLUE, 700, letter=2.2)
-    txt(cover, 216, 464, "KODE ETIK", 53, WARM_CREAM, 700)
-    txt(cover, 216, 540, "PSIKOLOGI", 53, WARM_CREAM, 700)
-    txt(cover, 216, 616, "INDONESIA", 53, WARM_CREAM, 700)
-    rect(cover, 216, 656, 238, 10, BUTTER_YELLOW, rx=5)
-    # Open-book mark on cover, kept as simple typographic-supporting geometry.
-    path(cover, "M226,776 Q315,744 405,779 L405,947 Q316,912 226,948 Z", fill=WARM_CREAM, stroke=POWDER_BLUE, sw=3)
-    path(cover, "M405,779 Q495,744 585,776 L585,948 Q496,912 405,947 Z", fill=POWDER_BLUE, stroke=POWDER_BLUE, sw=3)
-    line(cover, 405, 779, 405, 948, CHERRY_RED, 5)
-    line(cover, 268, 824, 365, 824, MUTED_SAGE, 5)
-    line(cover, 268, 850, 365, 850, MUTED_SAGE, 5)
-    line(cover, 447, 824, 544, 824, MUTED_SAGE, 5)
-    line(cover, 447, 850, 544, 850, MUTED_SAGE, 5)
-    txt(cover, 216, 1034, "CONTEXT · EVIDENCE · RESPONSIBILITY", 15, BUTTER_YELLOW, 700, letter=1.1)
+    rect(cover, 174, 230, 792, 1170, ESPRESSO, rx=18, opacity=0.58)
+    rect(cover, 145, 190, 800, 1164, WARM_CREAM, rx=12)
+    rect(cover, 126, 173, 800, 1149, CHERRY_RED, rx=10)
+    rect(cover, 126, 173, 34, 1149, BLACK_CHERRY, rx=8)
+    line(cover, 158, 194, 158, 1304, BUTTER_YELLOW, 2, opacity=0.82)
+    cover_png = base64.b64encode((ASSETS_DIR / "kode-etik-himpsi-cover.png").read_bytes()).decode("ascii")
+    add(cover, "image", id="himpsi-cover-artwork",
+        href=f"data:image/png;base64,{cover_png}", x=160, y=173,
+        width=766, height=1149, preserve_aspect_ratio="none",
+        data_source_document="Cover Kode Etik HIMPSI.pdf", data_source_page="1")
+    rect(cover, 160, 173, 766, 1149, "none", stroke=BLACK_CHERRY, sw=2)
     return root
 
 
@@ -2201,7 +2198,7 @@ def make_docx(contact):
             info = ASSETS[asset_key]
             p = right.add_paragraph()
             p.paragraph_format.space_after = Pt(0)
-            add_hyperlink(p, "Sumber " + info["title"] + " · Storyset · free with attribution", info["url"])
+            add_hyperlink(p, "Sumber " + info["title"] + " · " + info.get("credit", "Storyset · free with attribution"), info["url"])
             for run in p.runs:
                 set_run(run, 6.5, PLUM)
 
@@ -2255,7 +2252,7 @@ def make_website():
         asset_links = []
         for key in scene["credits"]:
             info = ASSETS[key]
-            asset_links.append(f'<a href="{info["url"]}" target="_blank" rel="noreferrer">{info["title"]} ↗</a>')
+            asset_links.append(f'<a href="{escape(info["url"])}" target="_blank" rel="noreferrer">{escape(info["title"])} ↗</a>')
         role_text = "<br>".join(scene["roles"])
         comment_source_markup = ""
         if scene["no"] == 1:
