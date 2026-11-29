@@ -177,7 +177,9 @@ def composition_art(frame_svg: Path, comp_id: str, frame_code: str, voice: str, 
             camera.append(child)
     ET.SubElement(artwork, svg_tag("rect"), {
         "id": "entry-wipe", "x": "0", "y": "0", "width": "1080", "height": "1920",
-        "fill": "#F8F3EA" if index % 2 == 0 else "#351E2A",
+        # Scene 1 opens on Black Cherry; matching the wipe to its backdrop avoids
+        # a one-frame cream flash when the composition is first seeked to t=0.
+        "fill": "#351E2A" if scene_kind == "scene-01" else ("#F8F3EA" if index % 2 == 0 else "#351E2A"),
     })
     ET.indent(artwork, space="  ")
     artwork_html = ET.tostring(artwork, encoding="unicode")
