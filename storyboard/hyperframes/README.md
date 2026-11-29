@@ -3,10 +3,10 @@
 This folder contains the editable 35-second Scene 2 project for Therapy Speak Gone Wrong. The nested `scene-03/` folder is a separate 50-second HyperFrames project, loaded by the same web page. Both compositions use the storyboard's 9:16 portrait frame (1080×1920) and Cherry Cola Editorial system.
 
 - `index.html` is the 1080×1920 root timeline. It sequences three portrait compositions.
-- compositions/scene-02a.html animates the existing room SVG, props, person, phone, and ten comments.
+- compositions/scene-02a.html animates the existing room SVG, props, person, phone, and ten comments. The shot opens close on the man's face and handset, then eases out as that handset grows into a centered feed that is 20% larger. The character baseline sits about 5% above the bottom edge.
 - compositions/scene-02b.html animates the existing layered hashtag cloud.
 - compositions/scene-02c.html reveals the two existing closing statements.
-- ../motion.html embeds the root composition with the HyperFrames web player and provides scene jump buttons.
+- ../motion.html embeds the root composition with the HyperFrames web player, provides scene jump buttons, and has fullscreen controls for both portrait players.
 - scene-03/index.html is the 50-second Scene 3 root timeline. It sequences three separate 15-second cases and the 5-second closing frame.
 - scene-03/compositions/scene-03a.html through scene-03d.html animate the four existing Scene 3 SVG frames. Their source SVGs are copied unchanged into scene-03/assets/scenes/ for local composition loading.
 - Scene 3 captions reproduce the PDF voice-over verbatim and reveal word by word with a Butter Yellow active-word tween. Timing is an editable simulation; no voice recording is embedded.

@@ -41,6 +41,15 @@
     .poster{position:absolute;z-index:2;inset:0;width:100%;height:100%;object-fit:contain;background:var(--warm-cream)}
     hyperframes-player{position:absolute;z-index:1;inset:0;display:block;width:100%;height:100%;aspect-ratio:9 / 16}
     .stage[data-live="true"] .poster{display:none}
+    .fullscreen-toggle{position:absolute;z-index:4;top:12px;right:12px;display:grid;width:46px;height:46px;place-items:center;border:1px solid rgb(248 243 234 / 42%);border-radius:12px;background:rgb(53 30 42 / 86%);color:var(--warm-cream);cursor:pointer;backdrop-filter:blur(8px)}
+    .fullscreen-toggle:hover{background:var(--cherry-red)}
+    .fullscreen-toggle svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .fullscreen-toggle .icon-exit{display:none}
+    .fullscreen-toggle[aria-pressed="true"] .icon-enter{display:none}
+    .fullscreen-toggle[aria-pressed="true"] .icon-exit{display:block}
+    .stage:fullscreen,.stage:-webkit-full-screen{display:block;width:100vw;height:100vh;max-width:100vw;margin:0;aspect-ratio:auto;border-radius:0;background:var(--black-cherry)}
+    .stage:fullscreen > hyperframes-player,.stage:fullscreen > .poster,.stage:-webkit-full-screen > hyperframes-player,.stage:-webkit-full-screen > .poster{position:absolute;inset:auto;left:50%;top:50%;width:min(100vw,56.25vh);height:min(100vh,177.7778vw);margin:0;transform:translate(-50%,-50%);aspect-ratio:9 / 16}
+    .stage:fullscreen > .fullscreen-toggle,.stage:-webkit-full-screen > .fullscreen-toggle{top:max(14px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right))}
     .status-row{display:flex;min-height:42px;align-items:center;justify-content:space-between;gap:12px;padding:0 18px;color:var(--warm-cream);font:500 12px/1.4 "DM Sans",sans-serif;background:var(--black-cherry)}
     .transport{display:grid;grid-template-columns:auto auto minmax(120px,1fr) auto;align-items:center;gap:10px;padding:12px 16px 8px;background:var(--black-cherry)}
     .control{display:inline-flex;min-height:40px;align-items:center;justify-content:center;padding:0 14px;border:1px solid rgb(248 243 234 / 28%);border-radius:9px;background:transparent;color:var(--warm-cream);cursor:pointer;font:700 12px/1 "DM Sans",sans-serif}
@@ -95,12 +104,15 @@
     <main>
       <section class="intro" aria-labelledby="page-title">
         <div><p class="eyebrow">Motion graphic · Scene 02 · 00:30—01:05</p><h1 id="page-title">Dari scroll<br>ke label.</h1></div>
-        <p class="lede">Komentar gaslighting membesar di sisi kiri saat disebut VO. Hashtag kemudian memenuhi layar, lalu dua kalimat penutup mengikuti alur VO dalam rangkaian tween 35 detik.</p>
+        <p class="lede">Kamera membuka dekat pada pria, menarik keluar, lalu ponsel di tangannya tumbuh menjadi feed komentar di tengah. Hashtag memenuhi layar dan dua kalimat penutup mengikuti VO dalam tween 35 detik.</p>
       </section>
       <section class="player-shell" id="scene-02" aria-label="Pemutar animasi Scene 2">
         <div class="stage">
-          <img class="poster" src="previews/scene-02a-comment-scroll.png" alt="">
-          <hyperframes-player id="motion-player" src="hyperframes/index.html?v=cherry-cola-portrait-v2-20261129" width="1080" height="1920" aria-label="Animasi Scene 2: ruang dengan guliran komentar, cloud words, dan dua pesan penutup"></hyperframes-player>
+          <img class="poster" src="previews/scene-02a-motion-open.png" alt="">
+          <hyperframes-player id="motion-player" src="hyperframes/index.html?v=scene2-close-phone-20261129" width="1080" height="1920" aria-label="Animasi Scene 2: ruang dengan guliran komentar, cloud words, dan dua pesan penutup"></hyperframes-player>
+          <button class="fullscreen-toggle" type="button" aria-label="Masuk layar penuh" aria-pressed="false" title="Layar penuh">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-enter" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="icon-exit" d="M9 4v5H4M15 4v5h5M20 15h-5v5M9 20v-5H4"/></svg><span class="sr-only">Layar penuh</span>
+          </button>
         </div>
         <div class="status-row">
           <span class="status" id="player-status" data-state="loading" role="status" aria-live="polite">Memuat pemutar HyperFrames…</span>
@@ -119,7 +131,7 @@
         </nav>
       </section>
       <div class="notes">
-        <p>Ilustrasi ruang, sofa, dan karakter berasal dari aset SVG Storyset Feed · Rafiki. Animasi dibangun dari layer SVG yang bisa diedit; tidak ada gambar baru yang dihasilkan.<br>Musik “Cylinder Five” oleh Chris Zabriskie menjadi lapisan ambient reflektif yang halus di bawah VO. Pop komentar, badai yang membangun cloud hashtag, dan landing lembut untuk teks akhir memakai cue berbeda.</p>
+        <p>Ilustrasi ruang, sofa, dan karakter berasal dari aset SVG Storyset Feed · Rafiki. Animasi dibangun dari layer SVG yang bisa diedit; tidak ada gambar baru yang dihasilkan.<br>Musik “Cylinder Five” oleh Chris Zabriskie menjadi lapisan ambient reflektif yang halus di bawah VO. Pop komentar, badai yang membangun cloud hashtag, dan landing lembut untuk teks akhir memakai cue berbeda. Tombol di pojok frame membuka player portrait dalam layar penuh.</p>
         <a class="source-link" href="https://github.com/nkurnia1031/video_hani/tree/main/storyboard/hyperframes">Buka source HyperFrames ↗</a>
       </div>
       <section class="intro" id="scene-03" aria-labelledby="scene-03-title" style="margin-top:clamp(54px,8vw,100px)">
@@ -130,6 +142,9 @@
         <div class="stage" id="scene-03-stage">
           <img class="poster" src="previews/scene-03a-case-01-avoidant.png" alt="">
           <hyperframes-player id="motion-player-scene-03" src="hyperframes/scene-03/index.html?v=cherry-cola-portrait-v2-20261129" width="1080" height="1920" aria-label="Animasi Scene 3 dengan tiga case terpisah dan caption simulasi VO kata demi kata"></hyperframes-player>
+          <button class="fullscreen-toggle" type="button" aria-label="Masuk layar penuh" aria-pressed="false" title="Layar penuh">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-enter" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="icon-exit" d="M9 4v5H4M15 4v5h5M20 15h-5v5M9 20v-5H4"/></svg><span class="sr-only">Layar penuh</span>
+          </button>
         </div>
         <div class="status-row">
           <span class="status" id="player-status-scene-03" data-state="loading" role="status" aria-live="polite">Memuat pemutar HyperFrames…</span>
@@ -164,6 +179,7 @@
       {
         player: document.querySelector("#motion-player"),
         stage: document.querySelector("#scene-02 .stage"),
+        fullscreenButton: document.querySelector("#scene-02 .fullscreen-toggle"),
         poster: document.querySelector("#scene-02 .poster"),
         status: document.querySelector("#player-status"),
         error: document.querySelector("#player-error"),
@@ -178,6 +194,7 @@
       {
         player: document.querySelector("#motion-player-scene-03"),
         stage: document.querySelector("#scene-03-stage"),
+        fullscreenButton: document.querySelector("#scene-03-stage .fullscreen-toggle"),
         poster: document.querySelector("#scene-03-stage .poster"),
         status: document.querySelector("#player-status-scene-03"),
         error: document.querySelector("#player-error-scene-03"),
@@ -191,14 +208,46 @@
       },
     ];
 
+    function connectFullscreen(stage, button) {
+      const getFullscreenElement = () => document.fullscreenElement || document.webkitFullscreenElement;
+      const requestFullscreen = () => {
+        if (stage.requestFullscreen) return stage.requestFullscreen({ navigationUI: "hide" });
+        if (stage.webkitRequestFullscreen) return stage.webkitRequestFullscreen();
+        throw new Error("Browser ini belum mendukung layar penuh pada player.");
+      };
+      const exitFullscreen = () => {
+        if (document.exitFullscreen) return document.exitFullscreen();
+        if (document.webkitExitFullscreen) return document.webkitExitFullscreen();
+        throw new Error("Browser ini belum mendukung keluar dari layar penuh.");
+      };
+      const syncState = () => {
+        const active = getFullscreenElement() === stage;
+        button.setAttribute("aria-pressed", String(active));
+        button.setAttribute("aria-label", active ? "Keluar dari layar penuh" : "Masuk layar penuh");
+        button.title = active ? "Keluar dari layar penuh" : "Layar penuh";
+      };
+      button.addEventListener("click", async () => {
+        try {
+          if (getFullscreenElement() === stage) await exitFullscreen();
+          else await requestFullscreen();
+        } catch (error) {
+          button.title = error && error.message ? error.message : "Layar penuh gagal dibuka";
+        }
+      });
+      document.addEventListener("fullscreenchange", syncState);
+      document.addEventListener("webkitfullscreenchange", syncState);
+      syncState();
+    }
+
     function formatTime(value) {
       const seconds = Math.max(0, Math.floor(value));
       return String(Math.floor(seconds / 60)).padStart(2, "0") + ":" + String(seconds % 60).padStart(2, "0");
     }
 
     function connectPlayer(config) {
-      const { player, stage, poster, status, error, beats, starts, playButton, restartButton, scrubber, timeReadout } = config;
+      const { player, stage, fullscreenButton, poster, status, error, beats, starts, playButton, restartButton, scrubber, timeReadout } = config;
       let activeBeat = -1;
+      connectFullscreen(stage, fullscreenButton);
 
       function setStatus(state, message) { status.dataset.state = state; status.textContent = message; }
       function updateBeat(time) {
