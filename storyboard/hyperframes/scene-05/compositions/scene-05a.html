@@ -49,7 +49,8 @@ tl.fromTo('#art-camera',{opacity:0},{opacity:1,duration:.25,ease:'power1.out'},0
   .to(camera,{scale:1,x:0,y:0,duration:.7,ease:'power3.out',onUpdate:updateCamera},.05)
   .fromTo('#entry-wipe',{attr:{width:1080}},{attr:{width:0},duration:.56,ease:'power3.inOut'},0);
 tl.to(camera,{scale:1.07,x:0,y:-20,duration:2.4,ease:'sine.inOut',onUpdate:updateCamera},.7)
-          .fromTo('#ethics-book-cover',{y:55,rotation:1.2,opacity:0},{y:0,rotation:0,opacity:1,duration:.82,ease:'back.out(1.18)'},.25);
+          .fromTo('#ethics-book-cover',{y:55,rotation:1.2,opacity:0},{y:0,rotation:0,opacity:1,duration:.82,ease:'back.out(1.18)'},.25)
+          .to('#ethics-book-cover',{y:-2.6,duration:1.45,ease:'sine.inOut',yoyo:true,repeat:1},1.25);
 
 const captionGroups=Array.from(document.querySelectorAll('#caption-box .caption-group'));
 tl.fromTo('#caption-box',{opacity:0,y:18},{opacity:1,y:0,duration:.35,ease:'power3.out'},.12);

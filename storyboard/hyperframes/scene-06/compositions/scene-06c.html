@@ -439,6 +439,8 @@ tl.fromTo('#art-camera',{opacity:0},{opacity:1,duration:.25,ease:'power1.out'},0
   .fromTo('#entry-wipe',{attr:{width:1080}},{attr:{width:0},duration:.56,ease:'power3.inOut'},0);
 tl.to(camera,{scale:1.035,x:0,y:-10,duration:1.2,ease:'power2.out',onUpdate:updateCamera},.5)
           .fromTo('#scene06-step-06C',{y:34,opacity:0},{y:0,opacity:1,duration:.58,ease:'back.out(1.25)'},.22)
+          .to('#stodo-Character',{y:-2.8,duration:1.18,ease:'sine.inOut',yoyo:true,repeat:3},.38)
+              .to('#sfeelingblue-freepik--Character--inject-2',{y:-2.2,duration:.52,ease:'sine.inOut',yoyo:true,repeat:1},7.8)
           .fromTo('#normal-emotions-coda',{y:34,opacity:0},{y:0,opacity:1,duration:.6,ease:'back.out(1.2)'},7.7);
 
 const captionGroups=Array.from(document.querySelectorAll('#caption-box .caption-group'));

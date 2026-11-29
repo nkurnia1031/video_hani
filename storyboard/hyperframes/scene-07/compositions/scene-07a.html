@@ -652,6 +652,9 @@ tl.fromTo('#art-camera',{opacity:0},{opacity:1,duration:.25,ease:'power1.out'},0
 const tags=Array.from(document.querySelectorAll('[id^=word-cloud-tag-]'));
           tl.to(tags,{opacity:0,scale:.72,rotation:0,transformOrigin:'50% 50%',duration:.78,ease:'power3.in',stagger:{each:.045,from:'center'}},1.35)
             .fromTo('#people-reveal-layer',{opacity:0,scale:.78,transformOrigin:'50% 50%'},{opacity:1,scale:1,duration:1.05,ease:'power3.out'},3.85)
+            .to('#ssocial-freepik--character-1--inject-2',{y:-2.35,duration:.52,ease:'sine.inOut',yoyo:true,repeat:1},4.2)
+            .to('#ssocial-freepik--character-2--inject-2',{y:-2.7,duration:.55,ease:'sine.inOut',yoyo:true,repeat:1},4.35)
+            .to('#ssocial-freepik--character-3--inject-2',{y:-2.1,duration:.5,ease:'sine.inOut',yoyo:true,repeat:1},4.5)
             .to(camera,{scale:1.065,x:0,y:-34,duration:1.15,ease:'power2.inOut',onUpdate:updateCamera},4.3)
             .to(camera,{scale:1,x:0,y:0,duration:1.1,ease:'power2.inOut',onUpdate:updateCamera},5.4);
 

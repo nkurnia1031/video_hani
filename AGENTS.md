@@ -29,3 +29,4 @@ This is a single-context repo. See `docs/agents/domain.md`.
 ### Storyboard animation
 
 - For any storyboard animation, read `docs/agents/story-animation.md` before planning transitions, object entrances, secondary object or body motion, music, or sound effects.
+- When planning or editing motion or a virtual camera move, also use `.agents/skills/storyboard-motion-camera/SKILL.md`.

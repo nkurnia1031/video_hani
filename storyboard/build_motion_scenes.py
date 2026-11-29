@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build seekable HyperFrames players for Scenes 4–7 and exact-VO captions in Scene 2."""
+"""Build seekable HyperFrames players for Scenes 1 and 4–7 and exact-VO captions in Scenes 2 and 4–7."""
 from __future__ import annotations
 
 from copy import deepcopy
@@ -133,6 +133,11 @@ def composition_art(frame_svg: Path, comp_id: str, frame_code: str, voice: str, 
         for node in child.iter():
             if node.text and "../assets/" in node.text:
                 node.text = node.text.replace("../assets/", "assets/fonts/")
+            if scene_kind == "scene-01" and node.tag == svg_tag("animate"):
+                parent_map = {c: p for p in child.iter() for c in list(p)}
+                parent = parent_map.get(node)
+                if parent is not None:
+                    parent.remove(node)
 
     artwork = ET.Element(svg_tag("svg"), {
         "width": "1080", "height": "1920", "viewBox": "0 0 1080 1920",
@@ -211,35 +216,52 @@ window.__timelines['{comp_id}']=tl;
 
 
 def scene_motion_js(comp_id: str, scene_kind: str, duration: int, index: int) -> str:
+    if scene_kind == "scene-01":
+        return """const cards=['#public-comment-avoidant','#public-comment-toxic','#public-comment-depresi','#public-comment-narcissistic'];
+          const cardStarts=[2.8,7.9,12.7,17.7];
+          cards.forEach((card,i)=>tl.fromTo(card,{x:i%2===0?-34:34,y:16,scale:.965,opacity:0,transformOrigin:'50% 50%'},{x:0,y:0,scale:1,opacity:1,duration:.58,ease:'back.out(1.18)'},cardStarts[i]));
+          tl.to('#spresenter-Character',{y:-3,duration:1.35,ease:'sine.inOut',yoyo:true,repeat:9},.75)
+            .fromTo('#closing-onscreen-question',{y:20,scale:.96,opacity:0},{y:0,scale:1,opacity:1,duration:.55,ease:'back.out(1.16)'},22.5)
+            .to('#closing-onscreen-question',{opacity:0,y:-9,duration:.32,ease:'power2.in'},26.4)
+            .to(camera,{scale:1.14,x:-6,y:-12,duration:2.7,ease:'power2.inOut',onUpdate:updateCamera},27.0);"""
     if scene_kind == "scene-04a":
         return """tl.to(camera,{scale:1.075,x:-12,y:-28,duration:2.1,ease:'sine.inOut',onUpdate:updateCamera},2.0)
+          .to('#scoworkers-character-2',{y:-3,duration:1.35,ease:'sine.inOut',yoyo:true,repeat:3},.35)
           .fromTo('#missed-target-card',{y:20,opacity:0},{y:0,opacity:1,duration:.55,ease:'back.out(1.3)'},.55)
           .fromTo('#raka-small-thought-cloud',{scale:.72,opacity:0},{scale:1,opacity:1,duration:.72,ease:'back.out(1.45)',transformOrigin:'82% 90%'},3.0)
           .to('#raka-small-thought-cloud',{y:-8,duration:1.1,ease:'sine.inOut',yoyo:true,repeat:1},6.5);"""
     if scene_kind == "scene-04b":
         return """tl.to(camera,{scale:1.05,x:8,y:-12,duration:1.25,ease:'power2.inOut',onUpdate:updateCamera},1.1)
+          .to('#scoworkers-character-2',{x:-2.4,y:-2.1,duration:1.12,ease:'sine.inOut',yoyo:true,repeat:1},.25)
+          .to('#scoworkers-character-1',{x:2.1,y:-2,duration:1.18,ease:'sine.inOut',yoyo:true,repeat:1},.48)
           .fromTo('#raka-quote',{x:-72,opacity:0,scale:.96},{x:0,opacity:1,scale:1,duration:.58,ease:'power3.out'},.35)
           .fromTo('#dina-quote',{x:72,opacity:0,scale:.96},{x:0,opacity:1,scale:1,duration:.6,ease:'power3.out'},1.55)
           .to('#raka-quote',{x:-4,duration:.22,ease:'sine.inOut',yoyo:true,repeat:1},3.1);"""
     if scene_kind == "scene-04b2":
         return """tl.to(camera,{scale:1.065,x:0,y:-16,duration:1.1,ease:'power2.out',onUpdate:updateCamera},.9)
+          .to('#scoworkers-character-2',{y:-2.7,duration:1.1,ease:'sine.inOut',yoyo:true,repeat:1},.2)
+          .to('#scoworkers-character-1',{y:-2.4,duration:1.15,ease:'sine.inOut',yoyo:true,repeat:1},.42)
           .fromTo('#narcissistic-stamp',{opacity:0,scale:.9},{opacity:1,scale:1,duration:.62,ease:'back.out(1.3)',transformOrigin:'50% 50%'},.45);"""
     if scene_kind == "scene-04c":
         return """tl.fromTo('#stigma-warning-post',{y:-55,scale:.94,opacity:0},{y:0,scale:1,opacity:1,duration:.64,ease:'back.out(1.25)'},.42)
+          .to('#scoworkers-character-2',{y:-2.8,duration:1.18,ease:'sine.inOut',yoyo:true,repeat:3},.35)
           .fromTo('#notification-1',{x:130,y:-16,opacity:0},{x:0,y:0,opacity:1,duration:.48,ease:'back.out(1.35)'},2.7)
           .fromTo('#notification-2',{x:142,y:-16,opacity:0},{x:0,y:0,opacity:1,duration:.5,ease:'back.out(1.35)'},4.65)
           .fromTo('#notification-3',{x:154,y:-16,opacity:0},{x:0,y:0,opacity:1,duration:.52,ease:'back.out(1.35)'},6.6)
           .to(camera,{scale:1.04,x:6,y:-10,duration:2.2,ease:'sine.inOut',onUpdate:updateCamera},5.8);"""
     if scene_kind == "scene-04d":
         return """tl.fromTo('#unanswered-group-notifications',{x:60,opacity:0},{x:0,opacity:1,duration:.7,ease:'power2.out'},.3)
+          .to('#scoworkers-character-1',{y:-2.7,duration:1.22,ease:'sine.inOut',yoyo:true,repeat:2},.55)
           .fromTo('#dina-empty-speech-bubble',{scale:.84,opacity:0},{scale:1,opacity:1,duration:.55,ease:'back.out(1.25)',transformOrigin:'70% 100%'},1.6)
           .fromTo('#final-onscreen-text',{y:32,scale:.92,opacity:0},{y:0,scale:1,opacity:1,duration:.6,ease:'back.out(1.2)'},4.2)
           .to(camera,{scale:1.015,x:0,y:-2,duration:2,ease:'sine.inOut',onUpdate:updateCamera},5.2);"""
     if scene_kind == "scene-05a":
         return """tl.to(camera,{scale:1.07,x:0,y:-20,duration:2.4,ease:'sine.inOut',onUpdate:updateCamera},.7)
-          .fromTo('#ethics-book-cover',{y:55,rotation:1.2,opacity:0},{y:0,rotation:0,opacity:1,duration:.82,ease:'back.out(1.18)'},.25);"""
+          .fromTo('#ethics-book-cover',{y:55,rotation:1.2,opacity:0},{y:0,rotation:0,opacity:1,duration:.82,ease:'back.out(1.18)'},.25)
+          .to('#ethics-book-cover',{y:-2.6,duration:1.45,ease:'sine.inOut',yoyo:true,repeat:1},1.25);"""
     if scene_kind == "scene-05b":
         return """tl.fromTo('#open-ethics-book',{scale:.92,opacity:0,y:42},{scale:1,opacity:1,y:0,duration:.72,ease:'power3.out',transformOrigin:'50% 50%'},.15)
+          .to('#open-ethics-book',{y:-2.5,duration:2.6,ease:'sine.inOut',yoyo:true,repeat:6},1.0)
           .fromTo('#scene05-article-card-09',{x:-52,opacity:0},{x:0,opacity:1,duration:.58,ease:'power3.out'},3.5)
           .fromTo('#scene05-article-card-15',{x:-62,opacity:0},{x:0,opacity:1,duration:.58,ease:'power3.out'},10.8)
           .fromTo('#scene05-article-card-28',{x:62,opacity:0},{x:0,opacity:1,duration:.58,ease:'power3.out'},19.0)
@@ -247,17 +269,32 @@ def scene_motion_js(comp_id: str, scene_kind: str, duration: int, index: int) ->
           .to(camera,{scale:1.035,x:0,y:-5,duration:4,ease:'sine.inOut',onUpdate:updateCamera},31.5);"""
     if scene_kind.startswith("scene-06"):
         step = {"scene-06a": 0, "scene-06b": 1, "scene-06c": 2}[scene_kind]
+        life_motion = {
+            "scene-06a": """.to('#sresearch-freepik--Character--inject-2',{y:-2.8,duration:1.15,ease:'sine.inOut',yoyo:true,repeat:3},.35)""",
+            "scene-06b": """.to('#ssocial-freepik--character-1--inject-2',{y:-2.5,duration:1.05,ease:'sine.inOut',yoyo:true,repeat:3},.45)
+              .to('#ssocial-freepik--character-2--inject-2',{y:-2.9,duration:1.1,ease:'sine.inOut',yoyo:true,repeat:3},.62)
+              .to('#ssocial-freepik--character-3--inject-2',{y:-2.25,duration:1.12,ease:'sine.inOut',yoyo:true,repeat:3},.82)""",
+            "scene-06c": """.to('#stodo-Character',{y:-2.8,duration:1.18,ease:'sine.inOut',yoyo:true,repeat:3},.38)
+              .to('#sfeelingblue-freepik--Character--inject-2',{y:-2.2,duration:.52,ease:'sine.inOut',yoyo:true,repeat:1},7.8)""",
+        }[scene_kind]
         return f"""tl.to(camera,{{scale:1.035,x:0,y:-10,duration:1.2,ease:'power2.out',onUpdate:updateCamera}},.5)
           .fromTo('#scene06-step-{['06A','06B','06C'][step]}',{{y:34,opacity:0}},{{y:0,opacity:1,duration:.58,ease:'back.out(1.25)'}},.22)
+          {life_motion}
           .fromTo('#normal-emotions-coda',{{y:34,opacity:0}},{{y:0,opacity:1,duration:.6,ease:'back.out(1.2)'}},7.7);"""
     if scene_kind == "scene-07a":
         return """const tags=Array.from(document.querySelectorAll('[id^=word-cloud-tag-]'));
           tl.to(tags,{opacity:0,scale:.72,rotation:0,transformOrigin:'50% 50%',duration:.78,ease:'power3.in',stagger:{each:.045,from:'center'}},1.35)
             .fromTo('#people-reveal-layer',{opacity:0,scale:.78,transformOrigin:'50% 50%'},{opacity:1,scale:1,duration:1.05,ease:'power3.out'},3.85)
+            .to('#ssocial-freepik--character-1--inject-2',{y:-2.35,duration:.52,ease:'sine.inOut',yoyo:true,repeat:1},4.2)
+            .to('#ssocial-freepik--character-2--inject-2',{y:-2.7,duration:.55,ease:'sine.inOut',yoyo:true,repeat:1},4.35)
+            .to('#ssocial-freepik--character-3--inject-2',{y:-2.1,duration:.5,ease:'sine.inOut',yoyo:true,repeat:1},4.5)
             .to(camera,{scale:1.065,x:0,y:-34,duration:1.15,ease:'power2.inOut',onUpdate:updateCamera},4.3)
             .to(camera,{scale:1,x:0,y:0,duration:1.1,ease:'power2.inOut',onUpdate:updateCamera},5.4);"""
     if scene_kind == "scene-07b":
         return """tl.fromTo('#scene07-people-reveal',{opacity:0,y:22},{opacity:1,y:0,duration:.7,ease:'power3.out'},.2)
+          .to('#ssocial-freepik--character-1--inject-2',{y:-2.35,duration:.6,ease:'sine.inOut',yoyo:true,repeat:2},.6)
+          .to('#ssocial-freepik--character-2--inject-2',{y:-2.7,duration:.64,ease:'sine.inOut',yoyo:true,repeat:2},.72)
+          .to('#ssocial-freepik--character-3--inject-2',{y:-2.1,duration:.58,ease:'sine.inOut',yoyo:true,repeat:2},.84)
           .fromTo('#final-onscreen-text',{scale:.88,opacity:0,y:30},{scale:1,opacity:1,y:0,duration:.55,ease:'back.out(1.3)'},.9)
           .to(camera,{scale:1.01,x:0,y:0,duration:1.6,ease:'sine.inOut',onUpdate:updateCamera},1.6);"""
     return ""
@@ -292,7 +329,8 @@ def make_project(scene_number: int, project_id: str, label: str, frames: list[di
         duration = duration_from_frame(frame)
         kind = comp_id
         reveal_svg = ROOT / "scenes" / f"scene-07b-think-before-you-label.svg" if kind == "scene-07a" else None
-        html = composition_art(source_svg, comp_id, frame["code"], frame.get("voice", ""), duration,
+        frame_voice = board.SCENES[0]["voice"] if scene_number == 1 else frame.get("voice", "")
+        html = composition_art(source_svg, comp_id, frame["code"], frame_voice, duration,
                                kind, index, reveal_svg)
         (comp_dir / f"{comp_id}.html").write_text(html, encoding="utf-8")
         # A short overlap allows the entering composition's motivated wipe to reveal over its predecessor.
@@ -345,7 +383,7 @@ def make_project(scene_number: int, project_id: str, label: str, frames: list[di
     project_title = f"Therapy Speak Gone Wrong · Scene {scene_number}"
     html = f'''<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=1080,height=1920,initial-scale=1"><title>{project_title}</title><script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script><style>*{{box-sizing:border-box}}html,body{{margin:0;width:1080px;height:1920px;overflow:hidden;background:#F8F3EA}}#root{{position:relative;width:100%;height:100%;overflow:hidden;background:#F8F3EA}}.clip{{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}}</style></head><body><div id="root" data-composition-id="{project_id}-motion" data-start="0" data-duration="{total}" data-width="1080" data-height="1920">{''.join(clip_nodes)}{''.join(tracks)}</div><script>window.__timelines=window.__timelines||{{}};window.__timelines['{project_id}-motion']=gsap.timeline({{paused:true}});</script></body></html>'''
     (folder / "index.html").write_text(html, encoding="utf-8")
-    (folder / "transcript.json").write_text(json.dumps({"language": "id-en", "captions": [{"code": f["code"], "text": f.get("voice", ""), "estimatedStart": starts[i], "duration": duration_from_frame(f)} for i, f in enumerate(frames)]}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (folder / "transcript.json").write_text(json.dumps({"language": "id-en", "captions": [{"code": f["code"], "text": board.SCENES[0]["voice"] if scene_number == 1 else f.get("voice", ""), "estimatedStart": starts[i], "duration": duration_from_frame(f)} for i, f in enumerate(frames)]}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return folder
 
 
@@ -431,15 +469,17 @@ def copy_project_assets(folder: Path) -> None:
 
 def main() -> None:
     add_scene2_captions()
+    frames1 = board.SCENES[0]["frames"]
     frames4 = board.SCENES[3]["frames"]
     frames5 = board.SCENES[4]["frames"]
     frames6 = board.SCENES[5]["frames"]
     frames7 = board.SCENES[6]["frames"]
+    make_project(1, "scene-01", "One continuous presenter scene with four staggered public-comment entrances, subtle presenter idle motion, and a final push into her tablet.", frames1, 30, [0], "scene-01")
     make_project(4, "scene-04", "Five linked Raka and Dina story beats with motivated camera pushes, match cuts, and verbatim simulated captions.", frames4, 40, [0, 12, 17, 22, 32], "scene-04")
     make_project(5, "scene-05", "A code-of-ethics book cover opens into the four principles as the script names them.", frames5, 45, [0, 6], "scene-05")
     make_project(6, "scene-06", "Three full-frame checklist actions, one source illustration and one VO caption track per step.", frames6, 30, [0, 10, 20], "scene-06")
     make_project(7, "scene-07", "The Scene 2 hashtag cloud thins into human faces and bodies, then the closing headline lands.", frames7, 10, [0, 6], "scene-07")
-    print("Built Scene 2 VO captions and HyperFrames projects for Scenes 4–7.")
+    print("Built Scene 1 and Scenes 4–7 HyperFrames projects plus VO captions for Scenes 2 and 4–7.")
 
 
 if __name__ == "__main__":

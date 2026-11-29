@@ -34,18 +34,27 @@ jobs:
       max-parallel: 2
       matrix:
         include:
+          - scene: 01
+            project: storyboard/hyperframes/scene-01
+            snapshots: "0,3,8,13,18,23,28.5"
           - scene: 02
             project: storyboard/hyperframes
+            snapshots: "0,4,9,15,19,25,29.5,34.5"
           - scene: 03
             project: storyboard/hyperframes/scene-03
+            snapshots: "0,7,14,15,22,29,30,37,44,45,48,49.5"
           - scene: 04
             project: storyboard/hyperframes/scene-04
+            snapshots: "0,6,11.5,12,14.5,16.5,17,19,21.5,22,27,31.5,32,36,39.5"
           - scene: 05
             project: storyboard/hyperframes/scene-05
+            snapshots: "0,1.5,5.8,6.2,14,25,38,44.5"
           - scene: 06
             project: storyboard/hyperframes/scene-06
+            snapshots: "0,4,9.5,10.5,14.5,19.8,20.5,25,29.5"
           - scene: 07
             project: storyboard/hyperframes/scene-07
+            snapshots: "0,1.5,4.5,5.8,6.2,9.5"
     defaults:
       run:
         working-directory: ${{ matrix.project }}
@@ -69,10 +78,13 @@ jobs:
       - name: Check composition in Chromium
         run: npx --yes hyperframes@0.9.106 check --json
 
+      - name: Capture motion samples in Chromium
+        run: npx --yes hyperframes@0.9.106 snapshot --at ${{ matrix.snapshots }}
+
       - name: Upload browser audit report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: hyperframes-scene-${{ matrix.scene }}
-          path: ${{ matrix.project }}/.hyperframes/artifacts/checks/
+          path: ${{ matrix.project }}/.hyperframes/artifacts/
           if-no-files-found: warn
