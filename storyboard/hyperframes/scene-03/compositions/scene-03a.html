@@ -96,8 +96,8 @@ svg{display:block;width:100%;height:100%;overflow:hidden}
         <g id="scene03a-phone-hold-rig" transform="rotate(0 231 320)" data-motion-part="independent-foliage"><path d="M233.9,321.08a.82.82,0,0,1-.83.92h-9.14a1.05,1.05,0,0,1-1-.92l-2.05-18a.93.93,0,0,1,.83-1h9.14a1.18,1.18,0,0,1,1,1Z" style="fill:#351E2A" />
         <path d="M230.84,302.92l2.07,18.22a.69.69,0,0,1-.72.86h-7.75c-.52,0-1.47-.29-1.53-.8l-2.07-18.28c-.06-.51.83-.92,1.35-.92h7.75A.94.94,0,0,1,230.84,302.92Z" style="fill:#F8F3EA;opacity:0.5" />
         <path d="M242.25,328.88l-4.71-5.21s-1.54-8.42-2-9.29-7.37,0-8.12,0,0,8.46.83,9.29,3.67,1.33,3.67,1.33l5.66,7.88Z" style="fill:#F8F3EA" />
-        </g><path d="M285.94,317.57c5.06,14.68-16.69,39.78-27.19,40s-25.5-27.8-25.5-27.8l6.87-4.25s17.45,16,19.79,16.25c1.32.14,14-19.95,20.72-24.31C284.38,315,285.94,317.57,285.94,317.57Z" style="fill:#C7DCE8" />
-        <path d="M285.94,317.57c5.06,14.68-16.69,39.78-27.19,40s-25.5-27.8-25.5-27.8l6.87-4.25s17.45,16,19.79,16.25c1.32.14,14-19.95,20.72-24.31C284.38,315,285.94,317.57,285.94,317.57Z" style="opacity:0.1;isolation:isolate" />
+        </g><path id="scene03a-phone-arm" d="M285.94,317.57c5.06,14.68-16.69,39.78-27.19,40s-25.5-27.8-25.5-27.8l6.87-4.25s17.45,16,19.79,16.25c1.32.14,14-19.95,20.72-24.31C284.38,315,285.94,317.57,285.94,317.57Z" style="fill:#C7DCE8" />
+        <path id="scene03a-phone-arm-shade" d="M285.94,317.57c5.06,14.68-16.69,39.78-27.19,40s-25.5-27.8-25.5-27.8l6.87-4.25s17.45,16,19.79,16.25c1.32.14,14-19.95,20.72-24.31C284.38,315,285.94,317.57,285.94,317.57Z" style="opacity:0.1;isolation:isolate" />
       </g>
       <g id="stexting-freepik--Jar--inject-2">
         <rect x="269.01" y="391.75" width="21.38" height="25.34" style="fill:#C7DCE8" />
@@ -189,7 +189,10 @@ svg{display:block;width:100%;height:100%;overflow:hidden}
   tl.to("#scene03a-phone-hold-rig",{rotation:-2.2,svgOrigin:"231 320",duration:.38,ease:"sine.inOut"},2.4)
     .to("#scene03a-phone-hold-rig",{rotation:1.4,svgOrigin:"231 320",duration:.54,ease:"sine.inOut"},2.78)
     .to("#scene03a-phone-hold-rig",{rotation:0,svgOrigin:"231 320",duration:.38,ease:"sine.inOut"},3.32)
-    .to("#scene03a-flower-leaves",{rotation:5,svgOrigin:"339 332",duration:1.05,ease:"sine.inOut",repeat:7,yoyo:true},2.0);
+    .to("#scene03a-flower-leaves",{rotation:5.5,svgOrigin:"339 332",duration:1,ease:"sine.inOut",repeat:12,yoyo:true},2.0)
+    .to("#scene03a-phone-arm, #scene03a-phone-arm-shade",{rotation:-3,svgOrigin:"285 319",duration:.42,ease:"power2.out"},2.3)
+    .to("#scene03a-phone-arm, #scene03a-phone-arm-shade",{rotation:2.3,svgOrigin:"285 319",duration:.55,ease:"sine.inOut"},2.72)
+    .to("#scene03a-phone-arm, #scene03a-phone-arm-shade",{rotation:0,svgOrigin:"285 319",duration:.4,ease:"power2.out"},3.27);
 
       tl.fromTo("#scene-03a-caption-box", {opacity:0,y:24}, {opacity:1,y:0,duration:0.42,ease:"power3.out"}, 0.22);
       const captionGroups = Array.from(document.querySelectorAll("#scene-03a-caption-box .caption-group"));

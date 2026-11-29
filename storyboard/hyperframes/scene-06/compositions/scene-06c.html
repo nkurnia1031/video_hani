@@ -115,13 +115,19 @@ svg{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:hidd
             <path d="M218.6,182.9l-.18,1.76a3.36,3.36,0,0,1-1.14,2.18l-1.23,1-2.32-8.36.71-.18A3.34,3.34,0,0,1,218.6,182.9Z" style="fill:#ffc3bd" />
           </g>
         </svg>
-        <rect x="76" y="1100" width="928" height="152" fill="#351E2A" rx="22" />
-        <text x="540" y="1154" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0">
-          <tspan x="540" dy="0">Know your limits.</tspan>
-        </text>
-        <text x="540" y="1207" fill="#F2D98D" font-family="DM Sans, sans-serif" font-size="19" font-weight="600" text-anchor="middle" letter-spacing="0">
-          <tspan x="540" dy="0">Edukasi awal tidak menggantikan asesmen profesional.</tspan>
-        </text>
+        <g id="scene06-checklist-card-06C" role="single-checklist-point">
+          <rect x="76" y="1100" width="928" height="152" fill="#351E2A" rx="22" />
+          <rect id="scene06-checkbox-06C" x="126" y="1130" width="58" height="58" rx="12" fill="#F8F3EA" stroke="#A8B5A0" stroke-width="4" />
+          <path id="scene06-check-tick-06C" d="M139 1159l13 13 25-28" fill="none" stroke="#A8B5A0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="58" stroke-dashoffset="58" opacity="0" />
+          <g id="scene06-checkpoint-text-06C">
+            <text x="216" y="1154" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0">
+              <tspan x="216" dy="0">Know your limits.</tspan>
+            </text>
+            <text x="216" y="1207" fill="#F2D98D" font-family="DM Sans, sans-serif" font-size="19" font-weight="600" text-anchor="start" letter-spacing="0">
+              <tspan x="216" dy="0">Edukasi awal tidak menggantikan asesmen profesional.</tspan>
+            </text>
+          </g>
+        </g>
       </g>
       <g id="normal-emotions-coda" role="normal-human-emotions">
         <rect x="88" y="1280" width="904" height="150" fill="#F8F3EA" rx="20" stroke="#351E2A" stroke-width="2" />
@@ -439,8 +445,14 @@ tl.fromTo('#art-camera',{opacity:0},{opacity:1,duration:.25,ease:'power1.out'},0
   .fromTo('#entry-wipe',{attr:{width:1080}},{attr:{width:0},duration:.56,ease:'power3.inOut'},0);
 tl.to(camera,{scale:1.035,x:0,y:-10,duration:1.2,ease:'power2.out',onUpdate:updateCamera},.5)
           .fromTo('#scene06-step-06C',{y:34,opacity:0},{y:0,opacity:1,duration:.58,ease:'back.out(1.25)'},.22)
-          .to('#stodo-Character',{y:-2.8,duration:1.18,ease:'sine.inOut',yoyo:true,repeat:3},.38)
-              .to('#sfeelingblue-freepik--Character--inject-2',{y:-2.2,duration:.52,ease:'sine.inOut',yoyo:true,repeat:1},7.8)
+          .to('#stodo-Character',{rotation:.48,svgOrigin:'225 320',duration:1.35,ease:'sine.inOut',yoyo:true,repeat:4},.38)
+          .to('#stodo-to-do-list',{rotation:-1.1,svgOrigin:'314 131',duration:.48,ease:'power2.out'},.95)
+          .to('#stodo-to-do-list',{rotation:.55,svgOrigin:'314 131',duration:.75,ease:'sine.inOut'},1.43)
+          .to('#stodo-to-do-list',{rotation:0,svgOrigin:'314 131',duration:.52,ease:'power2.out'},2.18)
+          .fromTo('#scene06-checklist-card-06C',{y:30,opacity:0},{y:0,opacity:1,duration:.58,ease:'back.out(1.2)'},4.75)
+          .fromTo('#scene06-checkpoint-text-06C',{x:16,opacity:0},{x:0,opacity:1,duration:.52,ease:'power3.out'},5.25)
+          .fromTo('#scene06-check-tick-06C',{attr:{'stroke-dashoffset':58,opacity:0},scale:.75,transformOrigin:'50% 50%'},{attr:{'stroke-dashoffset':0,opacity:1},scale:1,duration:.62,ease:'back.out(1.2)'},7.25)
+          .to('#sfeelingblue-freepik--Character--inject-2',{rotation:-.5,transformOrigin:'50% 92%',transformBox:'fill-box',duration:.9,ease:'sine.inOut',yoyo:true,repeat:2},7.6)
           .fromTo('#normal-emotions-coda',{y:34,opacity:0},{y:0,opacity:1,duration:.6,ease:'back.out(1.2)'},7.7);
 
 const captionGroups=Array.from(document.querySelectorAll('#caption-box .caption-group'));
