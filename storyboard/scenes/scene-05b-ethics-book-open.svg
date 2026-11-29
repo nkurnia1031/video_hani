@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="frame-title frame-desc" data-format="portrait-9x16" data-frame="05B">
+  <defs>
+    <style type="text/css">@font-face{font-family:'Space Grotesk';src:url('../assets/SpaceGrotesk-Variable.ttf') format('truetype');font-weight:300 700}
+@font-face{font-family:'DM Sans';src:url('../assets/DMSans-Variable.ttf') format('truetype');font-weight:300 700}
+@font-face{font-family:'IBM Plex Mono';src:url('../assets/IBMPlexMono-Regular.ttf') format('truetype');font-weight:400}</style>
+  </defs>
+  <title id="frame-title">Open Book · Four Principles</title>
+  <desc id="frame-desc">Sampul buku kode etik tampil lebih dulu. Buku terbuka menjadi bidang dua halaman; empat prinsip masuk berurutan pada halaman yang sama, mengikuti VO.</desc>
+  <metadata>Editable 9:16 animation frame. Keep important text and props inside x=65–1015, y=269–1248. Keep y=1248–1536 free of text and important messages; this band may contain secondary illustration only. The top 14% and bottom 20% contain only background. Characters use credited downloadable source SVGs; labels and text are separate layers.</metadata>
+  <rect x="0" y="0" width="1080" height="1920" fill="#F8F3EA" rx="0" id="scene-background" />
+  <g id="short-video-safe-composition" transform="translate(34.29 -1.94) scale(0.93651)">
+    <g id="open-ethics-book" role="open-book">
+      <path d="M40,462 Q275,420 535,470 L535,1152 Q285,1102 40,1152 Z" fill="#C7DCE8" stroke="#351E2A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M540,470 Q800,420 1040,462 L1040,1152 Q795,1102 540,1152 Z" fill="#C7DCE8" stroke="#351E2A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M54,440 Q284,400 535,450 L535,1128 Q292,1084 54,1128 Z" fill="#F8F3EA" stroke="#351E2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M540,450 Q793,400 1026,440 L1026,1128 Q782,1084 540,1128 Z" fill="#F8F3EA" stroke="#351E2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M535,450 Q540,440 545,450 L545,1128 Q540,1136 535,1128 Z" fill="#A83F55" />
+      <text x="106" y="520" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.1">
+        <tspan x="106" dy="0">KODE ETIK PSIKOLOGI INDONESIA</tspan>
+      </text>
+      <text x="570" y="520" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.1">
+        <tspan x="570" dy="0">PRINSIP UNTUK BERBAGI</tspan>
+      </text>
+      <g id="scene05-article-card-09" data-sequence="1" role="book-principle">
+        <rect x="102" y="597" width="420" height="204" fill="#351E2A" rx="16" opacity="0.12" />
+        <rect x="92" y="588" width="420" height="204" fill="#F8F3EA" rx="16" stroke="#C7DCE8" stroke-width="2" />
+        <rect x="92" y="588" width="10" height="204" fill="#A83F55" rx="5" />
+        <text x="120" y="624" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700" text-anchor="start" letter-spacing="1.1">
+          <tspan x="120" dy="0">PASAL 09</tspan>
+        </text>
+        <text x="120" y="670" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0">
+          <tspan x="120" dy="0">Scientific knowledge</tspan>
+        </text>
+        <text x="120" y="715" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="15" font-weight="500" text-anchor="start" letter-spacing="0">
+          <tspan x="120" dy="0">Keputusan berlandaskan pengetahuan ilmiah</tspan>
+          <tspan x="120" dy="18.75">dan sikap profesional yang teruji.</tspan>
+        </text>
+      </g>
+      <g id="scene05-article-card-15" data-sequence="2" role="book-principle">
+        <rect x="102" y="841" width="420" height="204" fill="#351E2A" rx="16" opacity="0.12" />
+        <rect x="92" y="832" width="420" height="204" fill="#F8F3EA" rx="16" stroke="#C7DCE8" stroke-width="2" />
+        <rect x="92" y="832" width="10" height="204" fill="#A83F55" rx="5" />
+        <text x="120" y="868" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700" text-anchor="start" letter-spacing="1.1">
+          <tspan x="120" dy="0">PASAL 15</tspan>
+        </text>
+        <text x="120" y="914" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0">
+          <tspan x="120" dy="0">Avoid harmful impacts</tspan>
+        </text>
+        <text x="120" y="959" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="15" font-weight="500" text-anchor="start" letter-spacing="0">
+          <tspan x="120" dy="0">Sampaikan informasi dengan mempertimbangkan</tspan>
+          <tspan x="120" dy="18.75">dampak bagi orang lain.</tspan>
+        </text>
+      </g>
+      <g id="scene05-article-card-28" data-sequence="3" role="book-principle">
+        <rect x="584" y="597" width="420" height="204" fill="#351E2A" rx="16" opacity="0.12" />
+        <rect x="574" y="588" width="420" height="204" fill="#F8F3EA" rx="16" stroke="#C7DCE8" stroke-width="2" />
+        <rect x="574" y="588" width="10" height="204" fill="#A83F55" rx="5" />
+        <text x="602" y="624" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700" text-anchor="start" letter-spacing="1.1">
+          <tspan x="602" dy="0">PASAL 28</tspan>
+        </text>
+        <text x="602" y="670" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0">
+          <tspan x="602" dy="0">Responsible public statements</tspan>
+        </text>
+        <text x="602" y="715" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="15" font-weight="500" text-anchor="start" letter-spacing="0">
+          <tspan x="602" dy="0">Bijaksana, jujur, teliti, hati-hati,</tspan>
+          <tspan x="602" dy="18.75">berpedoman pada dasar ilmiah.</tspan>
+        </text>
+      </g>
+      <g id="scene05-article-card-31" data-sequence="4" role="book-principle">
+        <rect x="584" y="841" width="420" height="204" fill="#351E2A" rx="16" opacity="0.12" />
+        <rect x="574" y="832" width="420" height="204" fill="#F8F3EA" rx="16" stroke="#C7DCE8" stroke-width="2" />
+        <rect x="574" y="832" width="10" height="204" fill="#A83F55" rx="5" />
+        <text x="602" y="868" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700" text-anchor="start" letter-spacing="1.1">
+          <tspan x="602" dy="0">PASAL 31</tspan>
+        </text>
+        <text x="602" y="914" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start" letter-spacing="0">
+          <tspan x="602" dy="0">Responsible media communication</tspan>
+        </text>
+        <text x="602" y="959" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="15" font-weight="500" text-anchor="start" letter-spacing="0">
+          <tspan x="602" dy="0">Selaras dengan kode etik, pengetahuan,</tspan>
+          <tspan x="602" dy="18.75">dan praktik psikologi yang tepat.</tspan>
+        </text>
+      </g>
+      <text x="540" y="1200" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="1.5">
+        <tspan x="540" dy="0">PASAL 9  ·  15  ·  28  ·  31</tspan>
+      </text>
+    </g>
+  </g>
+</svg>

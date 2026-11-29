@@ -1,17 +1,24 @@
-# Scene 2–3 · HyperFrames source
+# HyperFrames animation sources
 
-This folder contains the editable 35-second Scene 2 project for Therapy Speak Gone Wrong. The nested `scene-03/` folder is a separate 50-second HyperFrames project, loaded by the same web page. Both compositions use the storyboard's 9:16 portrait frame (1080×1920) and Cherry Cola Editorial system.
+These 9:16 compositions use 1080×1920 frames and the Cherry Cola Editorial palette. The web players are collected on `../motion.html`.
 
-- `index.html` is the 1080×1920 root timeline. It sequences three portrait compositions.
-- compositions/scene-02a.html animates the existing room SVG, props, person, phone, and ten comments. The character and chair are composed in the lower-right from the beginning, about 5% above the bottom edge; the opening camera centers the full seated figure, then pulls back over 3.2 seconds to reveal the room with the pair still there. The handset grows into a centered feed that is 20% larger while its screen content fades in during the tween. A 555 px gaslighting-comment card pops out below the phone on the left with clear spacing from both the phone and character. A small linked forearm-and-phone motion keeps the character engaged with the phone.
-- compositions/scene-02b.html animates the existing layered hashtag cloud.
-- compositions/scene-02c.html reveals the two existing closing statements.
-- ../motion.html embeds the root composition with the HyperFrames web player, provides scene jump buttons, and has fullscreen controls for both portrait players.
-- scene-03/index.html is the 50-second Scene 3 root timeline. It sequences three separate 15-second cases and the 5-second closing frame.
-- scene-03/compositions/scene-03a.html through scene-03d.html animate the four existing Scene 3 SVG frames. Their source SVGs are copied unchanged into scene-03/assets/scenes/ for local composition loading.
-- Scene 3 captions reproduce the PDF voice-over verbatim and reveal word by word with a Butter Yellow active-word tween. Timing is an editable simulation; no voice recording is embedded.
-- Both players share ../motion.html and provide separate seek, play, and section controls. Scene 3 has its own root project so each sequence can play without overlapping timelines or audio.
+## Projects
 
-Edit the SVG layer markup and paused GSAP timelines inside each composition's template. The character and room illustration comes from the existing, credited Storyset Feed · Rafiki asset; no character art was generated. Scene 3 uses the existing Texting, Student Stress, and Couple Stress Storyset SVGs without redrawing their characters. Added comments were brought over from the editable Scene 2 source SVG. Local fonts are Space Grotesk for headlines, DM Sans for captions and body copy, and IBM Plex Mono for supporting labels; their OFL files are in each project's `assets/fonts/` folder.
+- The root project is Scene 2 (35 seconds). `compositions/scene-02a.html` animates the existing room illustration, props, seated person, phone, and ten comments. The person and chair are composed in the lower-right from the opening; the opening camera centers the full seated figure, then pulls out to reveal the room. The person and handheld phone scale together to 120%, while the central feed phone is about 32% larger than its original scale. A 555 px gaslighting comment card appears below-left of the feed phone without covering the seated person.
+- `scene-03/` is the 50-second Scene 3 timeline with three separate 15-second cases and a 5-second closing frame.
+- `scene-04/` is the 40-second Scene 4 timeline, linking five Raka and Dina beats with motivated camera pushes and shape/action match cuts.
+- `scene-05/` is the 45-second Scene 5 timeline. A closed book cover opens into the four code-of-ethics principles, revealed in VO order.
+- `scene-06/` is the 30-second Scene 6 timeline. Each of the three checklist actions has its own full-frame illustration and voice-over segment.
+- `scene-07/` is the 10-second Scene 7 timeline. The Scene 2 hashtag cloud dissolves into people before the closing headline lands.
 
-For a local HyperFrames Studio preview, use the installed HyperFrames CLI. The project pins CLI 0.9.99 for reproducibility. The static web player loads GSAP and @hyperframes/player from jsDelivr.
+## Captions and audio
+
+Every animated scene composition carries a word-by-word caption overlay copied verbatim from `Script Video Kode Etik.pdf`. Its timing is a first-pass simulation distributed across each VO segment; there is no recorded voice-over in these projects. The motion page labels this clearly so captions can be retimed when the final VO recording exists.
+
+All scene artwork reuses the storyboard's credited Storyset SVGs. Character art is not generated. Fonts are Space Grotesk, DM Sans, and IBM Plex Mono; their OFL licenses are in each project's `assets/fonts/` folder. Music and sound-effect licenses and links are listed in `AUDIO_CREDITS.md` and the nested scene READMEs.
+
+## Editing and validation
+
+Edit the SVG layer markup and seekable GSAP timelines inside each composition template. Each independent scene project has its own pinned HyperFrames CLI check script; `.github/workflows/hyperframes-check.yml` runs the browser checks for Scenes 2–7 in GitHub Actions.
+
+The static player loads GSAP and `@hyperframes/player` from jsDelivr. Local fonts, music, SFX, and Storyset scene SVGs are included in their project folders.

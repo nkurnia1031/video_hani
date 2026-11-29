@@ -34,7 +34,7 @@ PORTRAIT_W, PORTRAIT_H = 1080, 1920
 SAFE_LEFT, SAFE_RIGHT = 65, 1015
 SAFE_TOP, SAFE_BOTTOM = 269, 1248
 DECORATIVE_BOTTOM = 1536  # y=1536–1920 (bottom 20%) stays background-only.
-LOWER_ILLUSTRATION_SHIFT = 370
+LOWER_ILLUSTRATION_SHIFT = 470
 LOWER_ILLUSTRATION_SHIFT_X = 35
 
 INK = "#263238"
@@ -270,30 +270,43 @@ SCENES = [
     },
     {
         "no": 5, "slug": "ethics", "time": "02:35–03:20", "title": "The Ethical Side of Psychology",
-        "visual": "Satu halaman digital editorial menjadi bidang utama. Ilustrasi Storyset tentang dokumen memberi konteks, sementara empat kartu pasal memakai ikon sederhana dan ringkasan yang mengikuti naskah.",
+        "visual": "Sampul buku kode etik tampil lebih dulu. Buku terbuka menjadi bidang dua halaman; empat prinsip masuk berurutan pada halaman yang sama, mengikuti VO.",
         "screen": "Pasal 9: Scientific knowledge · Pasal 15: Avoid harmful impacts · Pasal 28: Responsible public statements · Pasal 31: Responsible communication through media",
-        "motion": "Halaman digital terbuka; empat kartu pasal dikelompokkan sebagai layer berurutan agar masing-masing dapat muncul saat VO menyebut pasalnya. Ikon vektor sederhana membantu membedakan pengetahuan ilmiah, dampak, pernyataan publik, dan komunikasi media. Tidak ada judul produksi, timestamp, atau footer di dalam artwork.",
+        "motion": "Sampul buku masuk sebagai hero shot, kamera mendekat, lalu cover membuka dari spine untuk reveal halaman. Setiap pasal muncul pada saat disebut VO; akhir VO menarik kamera keluar untuk memperlihatkan buku terbuka dengan keempat prinsip.",
         "voice": "That's also why ethical responsibility matters when we talk about psychology. Dalam Kode Etik Psikologi Indonesia, ada beberapa prinsip yang relevan dengan fenomena ini. Pasal 9 menekankan bahwa keputusan psikolog dan ilmuwan psikologi harus didasarkan pada pengetahuan ilmiah dan sikap profesional yang telah teruji. Artinya, psychological claims should not be based on assumptions or viral trends alone. Pasal 15 membahas penghindaran dampak buruk. Jadi, informasi psikologi perlu disampaikan dengan mempertimbangkan kemungkinan dampaknya terhadap orang lain. Pasal 28 mengingatkan bahwa pernyataan publik harus disampaikan secara bijaksana, jujur, teliti, dan hati-hati, serta berpedoman pada dasar ilmiah. Sementara itu, Pasal 31 menekankan bahwa pernyataan melalui media harus konsisten dengan kode etik dan didasarkan pada pengetahuan serta praktik psikologi yang tepat. So, sharing psychology is not just about being relatable. It's also about being responsible.",
-        "assets": ["document"], "roles": ["Online Document · Rafiki: ilustrasi sumber pada kepala halaman digital, dipertahankan sebagai SVG terpisah.", "Empat kartu pasal, angka, dan ikon buku, perisai, kutipan, serta halaman media adalah layer vektor editable."],
-        "credits": ["document"], "background": "Black Cherry field; Warm Cream digital page; Cherry Red pasal markers; Butter Yellow key accents; Powder Blue article-card details.",
+        "assets": [], "roles": ["Sampul, halaman, spine, bayangan, dan empat kartu pasal adalah layer vektor editable yang disusun sebagai buku terbuka; tidak ada karakter baru.", "Pasal 9, 15, 28, dan 31 tampil sebagai butir halaman, sesuai urutan VO."],
+        "credits": [], "background": "Black Cherry field; Warm Cream paper; Cherry Red article markers; Butter Yellow key accents; Powder Blue page edges.",
+        "frames": [
+            {"code": "05A", "slug": "05a-ethics-book-cover", "title": "Ethics Code · Book Cover", "time": "02:35–02:41", "voice": "That's also why ethical responsibility matters when we talk about psychology."},
+            {"code": "05B", "slug": "05b-ethics-book-open", "title": "Open Book · Four Principles", "time": "02:41–03:20", "voice": "Dalam Kode Etik Psikologi Indonesia, ada beberapa prinsip yang relevan dengan fenomena ini. Pasal 9 menekankan bahwa keputusan psikolog dan ilmuwan psikologi harus didasarkan pada pengetahuan ilmiah dan sikap profesional yang telah teruji. Artinya, psychological claims should not be based on assumptions or viral trends alone. Pasal 15 membahas penghindaran dampak buruk. Jadi, informasi psikologi perlu disampaikan dengan mempertimbangkan kemungkinan dampaknya terhadap orang lain. Pasal 28 mengingatkan bahwa pernyataan publik harus disampaikan secara bijaksana, jujur, teliti, dan hati-hati, serta berpedoman pada dasar ilmiah. Sementara itu, Pasal 31 menekankan bahwa pernyataan melalui media harus konsisten dengan kode etik dan didasarkan pada pengetahuan serta praktik psikologi yang tepat. So, sharing psychology is not just about being relatable. It's also about being responsible."},
+        ],
     },
     {
         "no": 6, "slug": "use-therapy-speak-wisely", "time": "03:20–03:50", "title": "How to Use Therapy Speak Wisely",
-        "visual": "Tiga kartu editorial tersusun vertikal dan masing-masing membawa satu ilustrasi Storyset yang sesuai: mencari pengetahuan, berinteraksi, dan memakai checklist. Kartu menyisakan fokus pada tiga pengingat naskah.",
+        "visual": "Tiga adegan berdiri sendiri, satu per langkah: mencari makna istilah, menjelaskan perilaku spesifik dalam interaksi, lalu mengenali batas konten media sosial dan asesmen profesional.",
         "screen": "1. Understand before you label. · 2. Describe, don't diagnose. · 3. Learn, don't self-diagnose.",
-        "motion": "Tiga kartu dan ilustrasi pendamping dikelompokkan terpisah untuk kemunculan berurutan sesuai hitungan satu sampai tiga pada VO. Teks on-screen mengikuti persis naskah; kalimat VO terakhir tentang emosi normal tidak ditambahkan sebagai kartu keempat.",
+        "motion": "Setiap nomor membuka frame penuh dengan ilustrasi dan tindakan berbeda. Match-cut lingkaran penanda mengantar ke langkah berikutnya. Pada langkah ketiga, batas antara edukasi awal dan penilaian profesional terbentuk jelas; tiga emosi normal muncul sebagai coda saat VO terakhir.",
         "voice": "So, how can we use psychological terms more wisely? Here's your three-step reminder. Number one, understand before you label. Cari tahu makna suatu istilah sebelum menggunakannya. Number two, describe behavior, not diagnose people. Daripada langsung menyebut seseorang narcissist, lebih baik jelaskan perilaku spesifik yang membuat kita merasa tidak nyaman. Number three, know your limits. Konten media sosial bisa menjadi sumber edukasi awal, but it cannot replace professional assessment. And most importantly, allow yourself and others to experience normal human emotions without immediately turning them into disorders.",
-        "assets": ["research", "social", "todo"], "roles": ["Research Paper · Rafiki mendampingi langkah memahami istilah.", "Social Interaction · Rafiki mendampingi langkah menjelaskan perilaku dalam konteks interaksi.", "To-do List · Rafiki mendampingi langkah belajar dan mengenali batas asesmen mandiri. Ketiganya ditempatkan pada kartu editorial terpisah; teks dan tata letak tetap editable."],
-        "credits": ["research", "social", "todo"], "background": "Butter Yellow field; Warm Cream cards; Cherry Red step numbers; Powder Blue illustration panels; a Muted Sage divider.",
+        "assets": ["research", "social", "todo", "feeling_blue"], "roles": ["Research Paper · Rafiki mendampingi pencarian arti istilah pada 06A.", "Social Interaction · Rafiki menjadi konteks adegan menjelaskan perilaku pada 06B.", "To-do List · Rafiki membantu menggambarkan batas edukasi awal dan asesmen profesional pada 06C.", "Feeling Blue · Rafiki dipakai untuk coda emosi normal pada akhir 06C."],
+        "credits": ["research", "social", "todo", "feeling_blue"], "background": "Butter Yellow, Powder Blue, and Muted Sage fields; Warm Cream cards; Cherry Red step numbers.",
+        "frames": [
+            {"code": "06A", "slug": "06a-understand-before-label", "title": "Understand Before You Label", "time": "03:20–03:30", "voice": "So, how can we use psychological terms more wisely? Here's your three-step reminder. Number one, understand before you label. Cari tahu makna suatu istilah sebelum menggunakannya."},
+            {"code": "06B", "slug": "06b-describe-not-diagnose", "title": "Describe, Don't Diagnose", "time": "03:30–03:40", "voice": "Number two, describe behavior, not diagnose people. Daripada langsung menyebut seseorang narcissist, lebih baik jelaskan perilaku spesifik yang membuat kita merasa tidak nyaman."},
+            {"code": "06C", "slug": "06c-know-your-limits", "title": "Know Your Limits", "time": "03:40–03:50", "voice": "Number three, know your limits. Konten media sosial bisa menjadi sumber edukasi awal, but it cannot replace professional assessment. And most importantly, allow yourself and others to experience normal human emotions without immediately turning them into disorders."},
+        ],
     },
     {
         "no": 7, "slug": "closing", "time": "03:50–04:00", "title": "Closing",
-        "visual": "Scene penutup mempertemukan ilustrasi Storyset orang yang sedang bersedih dengan kelompok yang berinteraksi, lalu menutupnya dengan tipografi editorial. Sisa istilah psikologi dibuat pudar; judul video hadir pada end screen.",
+        "visual": "Word cloud Scene 2 kembali menutup layar, lalu kata-katanya menghilang untuk mengungkap wajah dan tubuh orang dengan ekspresi berbeda. Headline penutup baru muncul setelah orang terlihat.",
         "screen": "THINK BEFORE YOU LABEL.\nUnderstand psychology. Use it responsibly.\nTHERAPY SPEAK GONE WRONG · CREATOR / CHANNEL",
-        "motion": "Sisa istilah psikologi memudar; ilustrasi manusia dengan ekspresi dan situasi emosi yang berbeda tampil berikutnya. Headline dan kalimat on-screen muncul mengikuti urutan naskah, lalu end screen memuat judul video dan slot identitas pembuat yang dapat diedit.",
+        "motion": "Hashtag dari Scene 2 bergetar kecil lalu lenyap satu per satu dari pusat ke tepi. Match-cut bentuk huruf menjadi crop wajah, kamera menarik keluar untuk mengungkap orang-orang sepenuhnya. THINK BEFORE YOU LABEL mendarat mengikuti VO terakhir.",
         "voice": "Psychology should help us understand people, not reduce them to labels. So, before you say it, make sure you understand it. Because not every emotion is a disorder, and not every behavior needs a psychological label. Think before you label. Stay curious, stay kind!",
-        "assets": ["feeling_blue", "social"], "roles": ["Feeling Blue · Rafiki: satu tokoh dalam suasana sedih.", "Social Interaction · Rafiki: kelompok dengan ekspresi dan interaksi berbeda. Dua ilustrasi sumber tetap terpisah dari layer tipografi/end screen."],
-        "credits": ["feeling_blue", "social"], "background": "Black Cherry field; Warm Cream title; Powder Blue THINK; Butter Yellow LABEL; Muted Sage responsible-use statement; Cherry Red fading term remnants.",
+        "assets": ["feeling_blue", "social"], "roles": ["Scene 02B · hashtag cloud yang sama dipakai ulang sebagai opening penutup.", "Feeling Blue dan Social Interaction · Rafiki: sumber ilustrasi wajah, ekspresi, dan tubuh manusia; reveal bertahap mengarah ke pesan VO."],
+        "credits": ["feeling_blue", "social"], "background": "Black Cherry word-cloud opening transitions into Warm Cream human-reveal panels; Powder Blue and Muted Sage carry people; Cherry Red term remnants fade before Butter Yellow closing headline.",
+        "frames": [
+            {"code": "07A", "slug": "07a-hashtags-fade-to-people", "title": "Hashtags Fade · People Emerge", "time": "03:50–03:56", "voice": "Psychology should help us understand people, not reduce them to labels. So, before you say it, make sure you understand it."},
+            {"code": "07B", "slug": "07b-think-before-you-label", "title": "Think Before You Label", "time": "03:56–04:00", "voice": "Because not every emotion is a disorder, and not every behavior needs a psychological label. Think before you label. Stay curious, stay kind!"},
+        ],
     },
 ]
 
@@ -726,7 +739,8 @@ def build_scene_2(scene):
     path(lower_flower, "M1739,336 C1729,316 1730,299 1740,282 C1756,304 1754,322 1739,336 Z", fill=SAGE)
     path(lower_flower, "M1741,335 C1753,316 1770,310 1781,316 C1771,332 1759,338 1741,335 Z", fill=SAGE)
 
-    # Keep the Storyset man and sofa at the same display size; widen the room around them.
+    # Enlarge only the character group: preserve his pose and relative anatomy,
+    # while leaving the source sofa at its existing scale.
     sofa_shadow = add(root, "g", id="sofa-shadow")
     add(sofa_shadow, "ellipse", cx=1630, cy=866, rx=346, ry=47, fill=ESPRESSO, opacity=0.15)
     shared_map = {"#263238": ESPRESSO, "#B97964": PEACH, "#A24E3F": TERRACOTTA,
@@ -751,6 +765,11 @@ def build_scene_2(scene):
                 hand_group.append(source_part)
             else:
                 source_pose.append(source_part)
+        user_scale = add(source_pose, "g", id="phone-user-scale", transform="translate(-60 -60) scale(1.2)")
+        for part in list(source_pose):
+            if part is not user_scale:
+                source_pose.remove(part)
+                user_scale.append(part)
 
     # The centered phone is the only place where the scrollable social feed appears.
     phone = add(root, "g", id="phone-shell")
@@ -805,11 +824,12 @@ def build_scene_2(scene):
         "reclining-sofa": "translate(-340 948) scale(0.74)",
         "phone-scroller": "translate(-340 948) scale(0.74)",
         # Match the enlarged phone's final animation position and scale.
-        "phone-shell": "translate(-517 217) scale(1.104)",
+        "phone-shell": "translate(-727 -6) scale(1.325)",
     }
     for layer_id, transform in transforms.items():
         root.find(f".//*[@id='{layer_id}']").set("transform", transform)
     root.find(".//*[@id='phone-shell']").set("data-safe-shift-y", "-40")
+    root.find(".//*[@id='phone-shell']").set("data-enlarged", "32-percent")
     for layer_id in ("sofa-shadow", "reclining-sofa", "phone-scroller"):
         root.find(f".//*[@id='{layer_id}']").set("data-safe-zone", "lower-illustration")
     root.find(tag("metadata")).text += " The person and chair remain in the lower-right about 5% above the bottom; the left-lower comment card is separate from the phone and character."
@@ -1496,109 +1516,96 @@ def build_story_04b(scene):
     )
     ending = add(root, "g", id="final-onscreen-text")
     rect(ending, 540, 1082, 472, 126, PLUM, rx=24)
-    txt(ending, 776, 1133, "Don't reduce people", 22, CREAM, 700, "middle")
-    txt(ending, 776, 1168, "to labels.", 22, CREAM, 700, "middle")
+    txt(ending, 776, 1133, "Don't reduce people", 28, CREAM, 700, "middle")
+    txt(ending, 776, 1168, "to labels.", 28, CREAM, 700, "middle")
     return root
 
-def build_scene_5(scene):
-    root = portrait_frame(scene["title"], scene["visual"], BLACK_CHERRY, "05")
-    page = add(root, "g", id="scene05-digital-code-page", role="group", aria_label="Digital editorial page with four code articles")
-    rect(page, 66, 292, 948, 886, BLACK_CHERRY, rx=28, opacity=0.30)
-    rect(page, 56, 280, 948, 886, WARM_CREAM, rx=28, stroke=POWDER_BLUE, sw=2)
-    # A Storyset document illustration gives the page a human editorial anchor;
-    # the surrounding page, text, and article cards remain independent layers.
-    embed_asset(page, "document", 64, 292, 330, 190)
-    txt(page, 418, 334, "KODE ETIK", 14, CHERRY_RED, 700, letter=1.6)
-    txt(page, 418, 378, "PSIKOLOGI", 34, BLACK_CHERRY, 700)
-    txt(page, 418, 418, "INDONESIA", 34, BLACK_CHERRY, 700)
-    rect(page, 418, 438, 93, 7, BUTTER_YELLOW, rx=4)
-    articles = [
-        ("9", "Scientific knowledge", "Keputusan berlandaskan pengetahuan ilmiah dan sikap profesional\nyang telah teruji.", 68, 474, 908, 204, "hero"),
-        ("15", "Avoid harmful impacts", "Pertimbangkan dampak informasi\nterhadap orang lain.", 68, 696, 440, 180, "compact"),
-        ("28", "Responsible public statements", "Bijaksana, jujur, teliti, dan hati-hati;\nberpedoman pada dasar ilmiah.", 526, 696, 450, 180, "compact"),
-        ("31", "Responsible communication through media", "Selaras dengan kode etik dan\npraktik psikologi yang tepat.", 68, 894, 908, 204, "wide"),
-    ]
-    for i, (num, title, desc, x, y, width, height, style) in enumerate(articles):
-        article = add(page, "g", id=f"scene05-article-card-{num}", role="group",
-                      data_sequence=i + 1, aria_label=f"Pasal {num}: {title}")
-        is_hero = style == "hero"
-        fill = BLACK_CHERRY if is_hero else WARM_CREAM
-        text_color = WARM_CREAM if is_hero else BLACK_CHERRY
-        accent = BUTTER_YELLOW if is_hero else CHERRY_RED
-        icon_stroke = WARM_CREAM if is_hero else BLACK_CHERRY
-        rect(article, x + 8, y + 7, width - 8, height - 8, POWDER_BLUE, rx=18, opacity=0.65)
-        rect(article, x, y, width - 8, height - 8, fill, rx=18,
-             stroke=POWDER_BLUE, sw=2)
-        rect(article, x, y, 10, height - 8, CHERRY_RED, rx=5)
-        if is_hero:
-            txt(article, x + 38, y + 49, "PASAL 9", 12, BUTTER_YELLOW, 700, letter=1.2)
-            txt(article, x + 40, y + 130, "09", 69, BUTTER_YELLOW, 700)
-            title_node = add(article, "text", x=x + 178, y=y + 83, fill=text_color,
-                             font_family="Space Grotesk, sans-serif", font_size=32, font_weight=700)
-            title_node.text = title
-            txt(article, x + 178, y + 125, desc, 15, text_color, 400)
-            ix, iy = x + width - 82, y + 101
-        else:
-            txt(article, x + 28, y + 35, "PASAL " + num, 11, accent, 700, letter=1.3)
-            title_size = 20 if style == "compact" else 24
-            title_node = add(article, "text", x=x + 28, y=y + 73, fill=text_color,
-                             font_family="Space Grotesk, sans-serif", font_size=title_size, font_weight=700)
-            title_node.text = title
-            txt(article, x + 28, y + 111, desc, 13 if style == "compact" else 15, text_color, 400)
-            ix, iy = x + width - 58, y + 86
-        # Article-specific pictograms are editable vector shapes, not extra text.
-        if num == "9":  # open book: evidence and knowledge
-            path(article, f"M{ix-28},{iy-22} Q{ix-8},{iy-31} {ix},{iy-18} L{ix},{iy+24} Q{ix-10},{iy+12} {ix-28},{iy+19} Z", fill=POWDER_BLUE, stroke=icon_stroke, sw=3)
-            path(article, f"M{ix+28},{iy-22} Q{ix+8},{iy-31} {ix},{iy-18} L{ix},{iy+24} Q{ix+10},{iy+12} {ix+28},{iy+19} Z", fill=WARM_CREAM, stroke=icon_stroke, sw=3)
-            line(article, ix, iy - 18, ix, iy + 24, CHERRY_RED, 3)
-        elif num == "15":  # shield: care for impact
-            path(article, f"M{ix},{iy-30} L{ix+27},{iy-19} L{ix+23},{iy+8} Q{ix+16},{iy+25} {ix},{iy+33} Q{ix-16},{iy+25} {ix-23},{iy+8} L{ix-27},{iy-19} Z", fill=MUTED_SAGE, stroke=icon_stroke, sw=3)
-            path(article, f"M{ix-12},{iy+1} L{ix-3},{iy+10} L{ix+14},{iy-9}", stroke=icon_stroke, sw=4)
-        elif num == "28":  # quote card: public statements
-            rect(article, ix - 30, iy - 25, 60, 47, POWDER_BLUE, rx=8, stroke=icon_stroke, sw=3)
-            circle(article, ix - 14, iy - 2, 3, CHERRY_RED)
-            circle(article, ix, iy - 2, 3, CHERRY_RED)
-            circle(article, ix + 14, iy - 2, 3, CHERRY_RED)
-            path(article, f"M{ix+12},{iy+22} L{ix+4},{iy+32} L{ix+2},{iy+22}", fill=POWDER_BLUE, stroke=icon_stroke, sw=3)
-        else:  # media page: responsible communication
-            rect(article, ix - 25, iy - 31, 50, 63, WARM_CREAM, rx=5, stroke=icon_stroke, sw=3)
-            rect(article, ix - 13, iy - 20, 26, 4, BUTTER_YELLOW, rx=2)
-            line(article, ix - 13, iy - 7, ix + 13, iy - 7, CHERRY_RED, 3)
-            line(article, ix - 13, iy + 5, ix + 13, iy + 5, BLACK_CHERRY, 2)
-            line(article, ix - 13, iy + 16, ix + 7, iy + 16, BLACK_CHERRY, 2)
+def build_scene_5_cover(scene):
+    root = portrait_frame(scene["title"], scene["visual"], BLACK_CHERRY, "05A")
+    # Editorial cover constructed from book-shaped vector layers; no character art.
+    cover = add(root, "g", id="ethics-book-cover", role="book-cover")
+    rect(cover, 142, 296, 826, 878, ESPRESSO, rx=28, opacity=0.5)
+    rect(cover, 116, 270, 826, 878, CHERRY_RED, rx=28)
+    rect(cover, 96, 250, 826, 878, BLACK_CHERRY, rx=24, stroke=BUTTER_YELLOW, sw=3)
+    rect(cover, 96, 250, 68, 878, CHERRY_RED, rx=18)
+    line(cover, 166, 282, 166, 1092, POWDER_BLUE, 2, opacity=0.38)
+    txt(cover, 216, 364, "PEDOMAN", 17, POWDER_BLUE, 700, letter=2.2)
+    txt(cover, 216, 464, "KODE ETIK", 53, WARM_CREAM, 700)
+    txt(cover, 216, 540, "PSIKOLOGI", 53, WARM_CREAM, 700)
+    txt(cover, 216, 616, "INDONESIA", 53, WARM_CREAM, 700)
+    rect(cover, 216, 656, 238, 10, BUTTER_YELLOW, rx=5)
+    # Open-book mark on cover, kept as simple typographic-supporting geometry.
+    path(cover, "M226,776 Q315,744 405,779 L405,947 Q316,912 226,948 Z", fill=WARM_CREAM, stroke=POWDER_BLUE, sw=3)
+    path(cover, "M405,779 Q495,744 585,776 L585,948 Q496,912 405,947 Z", fill=POWDER_BLUE, stroke=POWDER_BLUE, sw=3)
+    line(cover, 405, 779, 405, 948, CHERRY_RED, 5)
+    line(cover, 268, 824, 365, 824, MUTED_SAGE, 5)
+    line(cover, 268, 850, 365, 850, MUTED_SAGE, 5)
+    line(cover, 447, 824, 544, 824, MUTED_SAGE, 5)
+    line(cover, 447, 850, 544, 850, MUTED_SAGE, 5)
+    txt(cover, 216, 1034, "CONTEXT · EVIDENCE · RESPONSIBILITY", 15, BUTTER_YELLOW, 700, letter=1.1)
     return root
+
+
+def build_scene_5_open(scene):
+    root = portrait_frame(scene["title"], scene["visual"], WARM_CREAM, "05B")
+    book = add(root, "g", id="open-ethics-book", role="open-book")
+    # Two-page spread with visible spine and page edges.
+    path(book, "M40,462 Q275,420 535,470 L535,1152 Q285,1102 40,1152 Z", fill=POWDER_BLUE, stroke=BLACK_CHERRY, sw=4)
+    path(book, "M540,470 Q800,420 1040,462 L1040,1152 Q795,1102 540,1152 Z", fill=POWDER_BLUE, stroke=BLACK_CHERRY, sw=4)
+    path(book, "M54,440 Q284,400 535,450 L535,1128 Q292,1084 54,1128 Z", fill=WARM_CREAM, stroke=BLACK_CHERRY, sw=3)
+    path(book, "M540,450 Q793,400 1026,440 L1026,1128 Q782,1084 540,1128 Z", fill=WARM_CREAM, stroke=BLACK_CHERRY, sw=3)
+    path(book, "M535,450 Q540,440 545,450 L545,1128 Q540,1136 535,1128 Z", fill=CHERRY_RED)
+    txt(book, 106, 520, "KODE ETIK PSIKOLOGI INDONESIA", 15, CHERRY_RED, 700, letter=1.1)
+    txt(book, 570, 520, "PRINSIP UNTUK BERBAGI", 15, CHERRY_RED, 700, letter=1.1)
+    principles = [
+        ("09", "Scientific knowledge", "Keputusan berlandaskan pengetahuan ilmiah\ndan sikap profesional yang teruji."),
+        ("15", "Avoid harmful impacts", "Sampaikan informasi dengan mempertimbangkan\ndampak bagi orang lain."),
+        ("28", "Responsible public statements", "Bijaksana, jujur, teliti, hati-hati,\nberpedoman pada dasar ilmiah."),
+        ("31", "Responsible media communication", "Selaras dengan kode etik, pengetahuan,\ndan praktik psikologi yang tepat."),
+    ]
+    positions = [(92, 588), (92, 832), (574, 588), (574, 832)]
+    for i, ((number, heading, description), (x, y)) in enumerate(zip(principles, positions), 1):
+        point = add(book, "g", id=f"scene05-article-card-{number}", data_sequence=i, role="book-principle")
+        rect(point, x + 10, y + 9, 420, 204, BLACK_CHERRY, rx=16, opacity=0.12)
+        rect(point, x, y, 420, 204, WARM_CREAM, rx=16, stroke=POWDER_BLUE, sw=2)
+        rect(point, x, y, 10, 204, CHERRY_RED, rx=5)
+        txt(point, x + 28, y + 36, f"PASAL {number}", 12, CHERRY_RED, 700, letter=1.1)
+        txt(point, x + 28, y + 82, heading, 16 if len(heading) > 25 else 22, BLACK_CHERRY, 700)
+        txt(point, x + 28, y + 127, description, 15, BLACK_CHERRY, 500)
+    txt(book, 540, 1200, "PASAL 9  ·  15  ·  28  ·  31", 15, BLACK_CHERRY, 700, "middle", letter=1.5)
+    return root
+
+
+SCENE6_STEPS = [
+    {"code": "06A", "title": "Understand before you label.", "detail": "Cari tahu makna suatu istilah sebelum menggunakannya.", "asset": "research", "color": POWDER_BLUE},
+    {"code": "06B", "title": "Describe behavior, not diagnose people.", "detail": "Jelaskan perilaku spesifik yang membuat kita tidak nyaman.", "asset": "social", "color": MUTED_SAGE},
+    {"code": "06C", "title": "Know your limits.", "detail": "Edukasi awal tidak menggantikan asesmen profesional.", "asset": "todo", "color": BUTTER_YELLOW},
+]
 
 
 def build_scene_6(scene):
-    root = portrait_frame(scene["title"], scene["visual"], BUTTER_YELLOW, "06")
-    txt(root, 70, 314, "THREE-STEP REMINDER", 14, BLACK_CHERRY, 700, letter=2)
-    line(root, 70, 334, 1010, 334, MUTED_SAGE, 3)
-    steps = [
-        ("01", "Understand before you label.", "research"),
-        ("02", "Describe, don't diagnose.", "social"),
-        ("03", "Learn, don't self-diagnose.", "todo"),
-    ]
-    for i, (num, title, asset_key) in enumerate(steps):
-        y = 350 + i * 276
-        item = add(root, "g", id=f"scene06-step-{num}", role="group", data_sequence=i + 1,
-                   aria_label=f"Step {num}: {title}")
-        rect(item, 74, y + 8, 932, 248, BLACK_CHERRY, rx=16, opacity=0.12)
-        rect(item, 64, y, 932, 248, WARM_CREAM, rx=16, stroke=BLACK_CHERRY, sw=2)
-        if i == 1:
-            image_x, text_x = 82, 390
-        else:
-            image_x, text_x = 708, 104
-        rect(item, image_x, y + 25, 270, 198, POWDER_BLUE, rx=14)
-        txt(item, text_x, y + 82, num, 54, CHERRY_RED, 700)
-        title_size = 25 if i != 1 else 27
-        title_node = add(item, "text", x=text_x, y=y + 134, fill=BLACK_CHERRY,
-                         font_family="Space Grotesk, sans-serif", font_size=title_size, font_weight=700)
-        title_node.text = title
-        rect(item, text_x, y + 159, 112, 8, MUTED_SAGE, rx=4)
-        # Each step has its own existing Storyset illustration; characters and
-        # source paths are kept intact, while cards and labels remain editable.
-        embed_asset(item, asset_key, image_x + 6, y + 28, 258, 190,
+    step = SCENE6_STEPS[scene["step"]]
+    root = portrait_frame(scene["title"], scene["visual"], step["color"], step["code"])
+    backdrop = add(root, "g", id=f"scene06-step-{step['code']}", role="single-full-screen-checklist-step")
+    rect(backdrop, 70, 298, 940, 128, BLACK_CHERRY, rx=22)
+    txt(backdrop, 112, 350, step["code"], 18, BUTTER_YELLOW, 700, letter=1.8)
+    txt(backdrop, 112, 398, ["UNDERSTAND", "DESCRIBE", "KNOW YOUR LIMITS"][scene["step"]], 34, WARM_CREAM, 700)
+    rect(backdrop, 74, 482, 932, 576, WARM_CREAM, rx=24, stroke=BLACK_CHERRY, sw=3)
+    rect(backdrop, 94, 502, 892, 536, step["color"], rx=20)
+    # One existing Storyset illustration fills each step; its source paths stay intact.
+    embed_asset(backdrop, step["asset"], 198, 520, 684, 500,
+                omit_ids={"background-complete"})
+    rect(backdrop, 76, 1100, 928, 152, BLACK_CHERRY, rx=22)
+    txt(backdrop, 540, 1154, step["title"], 27, WARM_CREAM, 700, "middle")
+    txt(backdrop, 540, 1207, step["detail"], 19, BUTTER_YELLOW, 600, "middle")
+    if scene["step"] == 2:
+        # The VO's normal-emotion coda is a visual payoff, not a fourth checklist.
+        coda = add(root, "g", id="normal-emotions-coda", role="normal-human-emotions")
+        rect(coda, 88, 1280, 904, 150, WARM_CREAM, rx=20, stroke=BLACK_CHERRY, sw=2)
+        embed_asset(coda, "feeling_blue", 118, 1288, 128, 130,
                     omit_ids={"background-complete"})
+        txt(coda, 580, 1344, "Sadness · fear · disappointment", 22, BLACK_CHERRY, 700, "middle")
+        txt(coda, 580, 1382, "normal human emotions", 19, MUTED_SAGE, 700, "middle")
     return root
 
 
@@ -1617,31 +1624,30 @@ def face(parent, cx, cy, emotion, color):
         line(parent, cx - 15, cy + 12, cx + 15, cy + 12, ESPRESSO, 3)
 
 
-def build_scene_7(scene):
-    root = portrait_frame(scene["title"], scene["visual"], PLUM, "07")
-    txt(root, 90, 326, "THERAPY SPEAK", 15, POWDER_BLUE, 700, letter=2)
-    txt(root, 90, 382, "GONE WRONG", 38, WARM_CREAM, 700, letter=0.3)
-    line(root, 90, 407, 990, 407, CHERRY_RED, 3)
-    # The final frame pairs the social illustration with a separate person
-    # experiencing sadness, so the script's emotional range is visible.
-    frame = add(root, "g", id="scene07-human-emotions", role="group", aria_label="People with different emotional expressions")
-    rect(frame, 74, 435, 932, 310, WARM_CREAM, rx=26)
-    rect(frame, 88, 450, 232, 278, POWDER_BLUE, rx=18)
-    embed_asset(frame, "feeling_blue", 97, 462, 214, 252)
-    embed_asset(frame, "social", 334, 450, 646, 278,
+def build_scene_7_cloud(scene):
+    root = build_scene_2b({"title": scene["title"], "visual": scene["visual"]})
+    root.set("data-frame", "07A")
+    root.find(tag("title")).text = "Scene 7A · Scene 2B hashtag cloud returns"
+    root.find(tag("desc")).text = "The same editable Scene 2 hashtag word cloud returns full-screen before the labels dissolve to reveal people."
+    root.find(tag("metadata")).text = "Scene 2B's seeded editable hashtag composition is reused as the opening of the closing animation."
+    return root
+
+
+def build_scene_7_people(scene):
+    root = portrait_frame(scene["title"], scene["visual"], BLACK_CHERRY, "07B")
+    people = add(root, "g", id="scene07-people-reveal", role="human-faces-and-bodies")
+    # Source illustrations carry the faces and bodies; only their composition is new.
+    rect(people, 58, 320, 964, 610, WARM_CREAM, rx=32)
+    rect(people, 78, 340, 300, 570, POWDER_BLUE, rx=24)
+    embed_asset(people, "feeling_blue", 90, 356, 276, 540,
+                omit_ids={"background-complete"})
+    rect(people, 394, 340, 608, 570, MUTED_SAGE, rx=24)
+    embed_asset(people, "social", 406, 356, 584, 540,
                 omit_ids={"freepik--background-complete--inject-2"})
-    # Fading term remnants refer back to the earlier scenes without competing
-    # with the people or the closing message.
-    pill(root, 113, 783, 238, 46, "toxic", CHERRY_RED, WARM_CREAM, 16, opacity=0.26)
-    pill(root, 421, 783, 238, 46, "trauma", CHERRY_RED, WARM_CREAM, 16, opacity=0.18)
-    pill(root, 729, 783, 238, 46, "avoidant", CHERRY_RED, WARM_CREAM, 16, opacity=0.12)
-    txt(root, 540, 886, "THINK BEFORE YOU", 40, POWDER_BLUE, 700, "middle")
-    txt(root, 540, 942, "LABEL.", 68, BUTTER_YELLOW, 700, "middle", letter=0.8)
-    rect(root, 178, 981, 724, 58, MUTED_SAGE, rx=18)
-    txt(root, 540, 1018, "Understand psychology. Use it responsibly.", 22, BLACK_CHERRY, 700, "middle")
-    line(root, 178, 1075, 902, 1075, POWDER_BLUE, 2)
-    txt(root, 540, 1110, "THERAPY SPEAK GONE WRONG", 18, WARM_CREAM, 700, "middle", letter=1.2)
-    txt(root, 540, 1140, "CREATOR / CHANNEL", 11, POWDER_BLUE, 500, "middle", letter=1.8)
+    txt(root, 540, 1032, "THINK BEFORE YOU", 43, WARM_CREAM, 700, "middle")
+    txt(root, 540, 1112, "LABEL.", 80, BUTTER_YELLOW, 700, "middle", letter=1)
+    rect(root, 150, 1160, 780, 86, MUTED_SAGE, rx=20)
+    txt(root, 540, 1215, "Understand psychology. Use it responsibly.", 22, BLACK_CHERRY, 700, "middle")
     return root
 
 
@@ -1720,7 +1726,7 @@ def fit_scene_to_ui_safe_area(root):
     return root
 
 
-DRAW = [build_scene_1, build_scene_2, build_scene_3, build_scene_4, build_scene_5, build_scene_6, build_scene_7]
+DRAW = [build_scene_1, build_scene_2, build_scene_3, build_scene_4, build_scene_5_open, build_scene_6, build_scene_7_people]
 
 
 def attach_editorial_fonts(root):
@@ -1825,6 +1831,22 @@ def create_previews():
                 ("4C", "4c-stigma-and-removal", "Stigma Spreads Through the Group", "02:17–02:27", build_story_04a),
                 ("4D", "4d-dina-alone-closing-text", "Dina Alone · Closing On-Screen Text", "02:27–02:35", build_story_04b),
             ]
+        elif scene["no"] == 5:
+            frames = [
+                ("05A", "05a-ethics-book-cover", "Ethics Code · Book Cover", "02:35–02:41", build_scene_5_cover),
+                ("05B", "05b-ethics-book-open", "Open Book · Four Principles", "02:41–03:20", build_scene_5_open),
+            ]
+        elif scene["no"] == 6:
+            frames = [
+                (step["code"], frame["slug"], frame["title"], frame["time"],
+                 lambda current, index=index: build_scene_6(dict(current, step=index)))
+                for index, (step, frame) in enumerate(zip(SCENE6_STEPS, scene["frames"]))
+            ]
+        elif scene["no"] == 7:
+            frames = [
+                ("07A", "07a-hashtags-fade-to-people", "Hashtags Fade · People Emerge", "03:50–03:56", build_scene_7_cloud),
+                ("07B", "07b-think-before-you-label", "Think Before You Label", "03:56–04:00", build_scene_7_people),
+            ]
         else:
             frames = [(f"{scene['no']:02d}", f"{scene['no']:02d}-{scene['slug']}", scene["title"], scene["time"], draw_scene)]
         for code, slug, title, time, renderer in frames:
@@ -1837,7 +1859,7 @@ def create_previews():
             svg_path.write_bytes(ET.tostring(root, encoding="utf-8", xml_declaration=True))
             png_path = PREVIEW_DIR / f"scene-{slug}.png"
             preview_root = deepcopy(root)
-            if scene["no"] == 1 or (scene["no"] == 2 and code == "02B"):
+            if scene["no"] == 1 or (scene["no"] == 2 and code == "02B") or (scene["no"] == 7 and code == "07A"):
                 for node in preview_root.iter():
                     if node.get("id", "").startswith(("public-comment-", "word-cloud-tag-")) or node.get("id") == "closing-onscreen-question":
                         node.attrib.pop("opacity", None)
@@ -1872,7 +1894,9 @@ def create_previews():
         "01": "01 · HOOK", "02A": "02A · PHONE", "02B": "02B · CLOUD", "02C": "02C · TEXT",
         "03A": "03A · AVOIDANT", "03B": "03B · SADNESS", "03C": "03C · DISAGREE", "03D": "03D · CLOSE",
         "4A": "4A · SELF", "4B": "4B · CONFLICT", "4B2": "4B2 · LABEL", "4C": "4C · STIGMA",
-        "4D": "4D · DINA", "05": "05 · ETHICS", "06": "06 · TIPS", "07": "07 · CLOSE",
+        "4D": "4D · DINA", "05A": "05A · COVER", "05B": "05B · BOOK",
+        "06A": "06A · UNDERSTAND", "06B": "06B · DESCRIBE", "06C": "06C · LIMITS",
+        "07A": "07A · TAGS", "07B": "07B · PEOPLE",
     }
     resampling = getattr(Image, "Resampling", Image)
     for i, (code, title, png_path) in enumerate(thumbs):
@@ -1970,7 +1994,8 @@ def make_docx(contact):
     set_run(r, 28, INK, True)
     p = doc.add_paragraph()
     p.paragraph_format.space_after = Pt(7)
-    r = p.add_run("Storyboard produksi · A4 portrait · satu scene per halaman · video Instagram 9:16 · 16 keyframe")
+    keyframe_count = sum(1 if scene["no"] == 1 else len(scene.get("frames", [])) for scene in SCENES)
+    r = p.add_run(f"Storyboard produksi · A4 portrait · satu scene per halaman · video Instagram 9:16 · {keyframe_count} keyframe")
     set_run(r, 15, PLUM, True)
     p = doc.add_paragraph("Arah visual Cherry Cola Editorial: Black Cherry untuk identitas, Cherry Red untuk label keliru/konflik, Butter Yellow untuk insight, Powder Blue untuk ketenangan, Warm Cream untuk ruang baca, dan Muted Sage untuk koreksi. Tipografi: Space Grotesk untuk headline, DM Sans untuk dialog/isi, IBM Plex Mono untuk label kecil. Setiap frame tetap portrait 9:16 (1080 × 1920) dan tersedia sebagai SVG editable. Scene 1 tetap satu presenter dengan empat komentar publik; Scene 3 tetap tiga contoh terpisah; Scene 4 menjadi satu cerita lima beat dengan VO asli. Tidak ada gambar generatif.")
     p.paragraph_format.space_after = Pt(10)
@@ -1992,9 +2017,9 @@ def make_docx(contact):
         "Semua frame mandiri memuat hanya komposisi animasi, latar, source illustration, overlay, properti, dan teks layar. Judul board, waktu, footer, legenda, kredit aset, dan catatan produksi ditempatkan di luar artwork.",
         "Frame portrait berukuran 1080 × 1920 (9:16); preview Word dan contact sheet hanya mengecilkan tampilan, tidak memotong komposisi. 4A memakai ilustrasi kantor Co-workers · Rafiki dengan Dina dihilangkan. Kartu target dan gelembung pikiran terpisah. 4B dan 4B2 menampilkan keduanya; 4C hanya Raka; 4D hanya Dina. Objek genggam Raka dihilangkan dari semua frame Scene 4. Semua frame Scene 4 bebas objek domino.",
         "Scene 3B menggunakan kembali karakter Raka dari ilustrasi Co-workers · Rafiki. Penanda target, label, dan koreksi tetap menjadi overlay terpisah agar mudah dianimasikan.",
-        "Scene 5 memakai halaman digital Warm Cream dengan ilustrasi Online Document · Rafiki. Empat kartu pasal dan ikon terpisah sebagai grup editable; judul on-screen mengikuti naskah: Scientific knowledge, Avoid harmful impacts, Responsible public statements, dan Responsible communication through media.",
-        "Scene 6 memiliki tiga kartu portrait bernomor dengan ilustrasi sumber terpisah Research Paper, Social Interaction, dan To-do List · Rafiki. Tiga checklist tepat mengikuti naskah; kalimat VO tentang emosi normal tidak ditambahkan sebagai langkah keempat.",
-        "Scene 7 memasangkan ilustrasi Storyset Feeling Blue dan Social Interaction sebelum headline akhir. On-screen text cocok dengan naskah. End screen memuat judul video dan slot identitas pembuat yang bisa diganti; nama pembuat belum tersedia di naskah/repository.",
+        "Scene 5 membuka dengan sampul buku kode etik, lalu membuka spread dengan empat prinsip Pasal 9, 15, 28, dan 31 sesuai urutan VO.",
+        "Scene 6 memisahkan tiga checklist ke tiga komposisi portrait penuh dengan ilustrasi Research Paper, Social Interaction, dan To-do List · Rafiki. Feeling Blue menggambarkan coda emosi normal pada 06C; bukan langkah keempat.",
+        "Scene 7 memakai ulang cloud hashtag Scene 2, meluruhkannya untuk mengungkap wajah dan tubuh manusia dari ilustrasi Storyset Feeling Blue dan Social Interaction, lalu menutup dengan pesan VO.",
         "Semua frame storyboard menggunakan format Instagram portrait 9:16. Karakter berasal dari SVG sumber yang dapat diunduh; chat, label, background, post, dan teks adalah layer vektor editable. Tidak ada gambar yang dihasilkan atau karakter yang digambar dari nol.",
         "Zona komposisi portrait: teks penting di x=65–1015, y=269–1248; y=1248–1536 hanya untuk ilustrasi sekunder tanpa teks; top 14% dan bottom 20% latar saja. Tujuh scene masing-masing menempati satu halaman A4 portrait di Word, seluruh keyframe scene tetap bersama.",
     ]
@@ -2033,7 +2058,7 @@ def make_docx(contact):
 
     doc.add_page_break()
     p = doc.add_paragraph()
-    r = p.add_run("CONTACT SHEET · AUDIT 7 SCENE / 16 FRAME")
+    r = p.add_run(f"CONTACT SHEET · AUDIT 7 SCENE / {keyframe_count} FRAME")
     set_run(r, 20, INK, True)
     doc.add_picture(str(contact), width=Inches(7.40))
     p = doc.add_paragraph("Ritme visual bergerak dari presenter dan komentar publik → feed → tiga case terpisah pada Scene 3 → cerita sebab-akibat Raka dan Dina dalam lima beat → etika → checklist → closing. Scene 4 berakhir dengan Dina sendiri dan teks layar; semua frame menggunakan sistem Cherry Cola Editorial.")
@@ -2140,9 +2165,9 @@ def make_docx(contact):
 
         p = right.add_paragraph()
         p.paragraph_format.space_after = Pt(1)
-        r = p.add_run("SCRIPT / VOICE-OVER" + (" PER BEAT" if scene["no"] in (3, 4) else ""))
+        r = p.add_run("SCRIPT / VOICE-OVER" + (" PER BEAT" if scene["no"] >= 3 else ""))
         set_run(r, 7, PLUM, True)
-        if scene["no"] in (3, 4):
+        if scene["no"] >= 3:
             for frame in scene["frames"]:
                 if not frame["voice"]:
                     continue
@@ -2239,7 +2264,7 @@ def make_website():
               <section class="frame-card"><div class="frame-label"><b>02C · ON-SCREEN TEXT</b><span>00:55–01:05</span></div><a href="scenes/scene-02c-on-screen-text.svg" target="_blank" aria-label="Open editable SVG for Scene 2C"><img src="scenes/scene-02c-on-screen-text.svg" alt="Centered Muted Sage and Cherry Red statements on a Warm Cream background"></a><div class="file-links"><a href="scenes/scene-02c-on-screen-text.svg" download>Download editable SVG</a><a href="previews/scene-02c-on-screen-text.png" download>Download PNG preview</a></div></section>
               <section class="frame-card"><div class="frame-label"><b>02 · SCROLL COMPONENTS</b><span>6 extra comments</span></div><p class="component-copy">The six separate SVG groups use IDs comment-05 through comment-10, ready to animate inside the phone feed.</p><div class="file-links"><a href="scenes/scene-02-komponen.svg" target="_blank">Open SVG components</a><a href="scenes/scene-02-komponen.svg" download>Download SVG</a><a href="previews/scene-02-komponen.png" target="_blank">Preview sheet</a></div></section>
             </div>'''
-        elif scene["no"] in (1, 3, 4):
+        elif scene.get("frames"):
             frame_cards = []
             for frame in scene["frames"]:
                 svg_name = f"scene-{frame['slug']}.svg"
@@ -2252,7 +2277,7 @@ def make_website():
             png_name = f"scene-{scene['no']:02d}-{scene['slug']}.png"
             frame_markup = f'<a href="scenes/{svg_name}" target="_blank" aria-label="Open editable SVG for scene {scene["no"]}"><img src="scenes/{svg_name}" alt="Editable scene illustration, scene {scene["no"]}"></a><div class="file-links"><a href="scenes/{svg_name}" download>Download editable SVG</a><a href="previews/{png_name}" download>Download PNG preview</a></div>'
         script_markup = escape(scene["voice"])
-        if scene["no"] in (3, 4):
+        if scene["no"] >= 3:
             script_markup = "<br>".join(
                 f"<strong>{frame['code']} · {frame['time']} · {frame_duration(frame)} detik</strong><br>{escape(frame['voice'])}"
                 for frame in scene["frames"] if frame["voice"]
@@ -2266,7 +2291,7 @@ def make_website():
 <html lang="id">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Editable Instagram portrait storyboard with sixteen 9:16 SVG animation frames for Therapy Speak Gone Wrong.">
+<meta name="description" content="Editable Instagram portrait storyboard with twenty 9:16 SVG animation frames for Therapy Speak Gone Wrong.">
 <title>Therapy Speak Gone Wrong · Production Board</title>
 <style>
 @font-face{font-family:'Space Grotesk';src:url('assets/SpaceGrotesk-Variable.ttf') format('truetype');font-weight:300 700;font-display:swap}
@@ -2279,12 +2304,12 @@ def make_website():
 </style>
 </head>
 <body><main class="shell">
-<header class="hero"><div><div class="eyebrow">Editable production board · Instagram portrait · 9:16 · 1080 × 1920</div><h1>Therapy Speak Gone Wrong</h1><p>Cherry Cola Editorial: identitas Black Cherry, label keliru Cherry Red, insight Butter Yellow, koreksi Muted Sage, dan bidang Powder Blue serta Warm Cream. Tujuh scene dan enam belas keyframe tetap portrait 9:16; storyboard Word A4 portrait tersedia untuk diunduh. Headline memakai Space Grotesk, isi DM Sans, label teknis IBM Plex Mono. Naskah tetap menjadi sumber dialog dan VO.</p></div><div class="hero-actions"><a class="action primary" href="Storyboard_Therapy_Speak_Gone_Wrong.docx" download>Download Word · A4 portrait · 1 scene/page</a><a class="action" href="Cherry_Cola_Editorial_Style_Guide.pdf">Download style guide · PDF</a><a class="action" href="motion.html">Open Scene 2 motion study</a><a class="action" href="Storyboard_Editable_Source.zip" download>Download editable source bundle</a></div></header>
+<header class="hero"><div><div class="eyebrow">Editable production board · Instagram portrait · 9:16 · 1080 × 1920</div><h1>Therapy Speak Gone Wrong</h1><p>Cherry Cola Editorial: identitas Black Cherry, label keliru Cherry Red, insight Butter Yellow, koreksi Muted Sage, dan bidang Powder Blue serta Warm Cream. Tujuh scene dan dua puluh keyframe tetap portrait 9:16; storyboard Word A4 portrait tersedia untuk diunduh. Headline memakai Space Grotesk, isi DM Sans, label teknis IBM Plex Mono. Naskah tetap menjadi sumber dialog dan VO.</p></div><div class="hero-actions"><a class="action primary" href="Storyboard_Therapy_Speak_Gone_Wrong.docx" download>Download Word · A4 portrait · 1 scene/page</a><a class="action" href="Cherry_Cola_Editorial_Style_Guide.pdf">Download style guide · PDF</a><a class="action" href="motion.html">Open motion studies · Scenes 2–7</a></div></header>
 <div class="style-strip"><strong>Cherry Cola Editorial</strong><span class="swatch"><i style="background:#351e2a"></i>Black Cherry</span><span class="swatch"><i style="background:#a83f55"></i>Cherry Red</span><span class="swatch"><i style="background:#f2d98d"></i>Butter Yellow</span><span class="swatch"><i style="background:#c7dce8"></i>Powder Blue</span><span class="swatch"><i style="background:#f8f3ea"></i>Warm Cream</span><span class="swatch"><i style="background:#a8b5a0"></i>Muted Sage</span><span>· Cherry Red untuk asumsi keliru/konflik · Muted Sage untuk koreksi/refleksi</span></div>
 <section class="safe-guide"><h2>UI-safe composition · short video</h2><p>Important text stays in x=65–1015, y=269–1248. The next 15% (y=1248–1536) may contain secondary illustration or props, without text or key messages. Keep the top 14% and bottom 20% background-only; reserve 6% on the sides. The 20% bottom reserve is this storyboard's layout choice; Meta's Reels ad guide recommends 35%, and organic UI can vary. <a href="../docs/research/short-video-portrait-safe-zones.md">Read platform-source research</a>.</p></section><section class="board" aria-label="Seven scene production board">
 ''' + "\n".join(rows) + '''
 </section>
-<section class="audit"><div><h2>Visual audit</h2><p>Seluruh frame memakai kanvas portrait 1080 × 1920. Komposisi mengikuti identitas Cherry Cola Editorial: Cherry Red untuk asumsi keliru/konflik, Muted Sage untuk koreksi/refleksi, dan Butter Yellow untuk insight. Biru royal sumber Storyset diselaraskan ke Powder Blue atau peran warna per scene; bentuk dan pose karakter diperiksa pada preview. Scene 3 tetap tiga case mandiri. Scene 4 berurutan 4A, 4B, 4B2, 4C, 4D; 4C hanya Raka saat membuat post, sedangkan 4D hanya Dina. Scene 1 memakai presenter Storyset dan empat komentar dengan nama samaran. Scene 2B memuat 56 hashtag editable dengan tiga font editorial. Scene 5–7 memakai komposisi editorial dan ilustrasi sumber yang dirinci pada setiap scene. Contact sheet memperlihatkan semua 16 frame portrait.</p></div><div><h2>Editing &amp; attribution</h2><p>Open or download each SVG to edit its vector layers and text. The source bundle includes all scene SVGs, source illustration assets, Caveat, Space Grotesk, DM Sans, and IBM Plex Mono font files with SIL Open Font License notices. Storyset assets are free with attribution; review the terms before publishing. <a href="https://github.com/google/fonts" target="_blank" rel="noreferrer">Google Fonts source and licenses</a>; cite each source asset shown on the relevant scene card.</p></div></section>
+<section class="audit"><div><h2>Visual audit</h2><p>Seluruh frame memakai kanvas portrait 1080 × 1920. Cherry Red menandai asumsi keliru/konflik, Muted Sage menunjukkan koreksi/refleksi, dan Butter Yellow menandai insight. Scene 3 tetap tiga case mandiri. Scene 4 berurutan 4A, 4B, 4B2, 4C, 4D. Scene 5 dimulai dengan sampul buku lalu membuka empat prinsip. Scene 6 memisahkan tiga checklist menjadi tiga adegan penuh. Scene 7 memakai ulang hashtag Scene 2 sebelum mengungkap manusia dan headline. Caption VO kata demi kata mengikuti teks naskah sebagai simulasi timing, bukan transkrip rekaman. Contact sheet memperlihatkan dua puluh frame portrait.</p></div><div><h2>Editing &amp; attribution</h2><p>Buka atau unduh setiap SVG untuk mengedit layer vektor dan teks. Scene 5 menggunakan layer buku yang dirakit dari bentuk vektor; ilustrasi Storyset dikreditkan pada kartu scene terkait. Aset Storyset gratis dengan atribusi. <a href="https://github.com/google/fonts" target="_blank" rel="noreferrer">Google Fonts source and licenses</a>; sumber aset dicantumkan pada scene terkait.</p></div></section>
 <footer class="footer">Semua SVG scene menggunakan viewBox portrait 1080 × 1920, siap disusun sebagai video Instagram Reels 9:16. Scene 1 memakai objek Character dari ilustrasi Storyset yang dikreditkan, tanpa robot, properti luar, pointer, atau bingkai presenter. Tablet kecil yang menyatu dengan pose sumber dipertahankan. Latar, kartu komentar, word cloud, label, kartu, notifikasi, dan teks adalah layer SVG editable. Tidak ada gambar generatif.</footer>
 </main></body></html>'''
     output = ROOT / "index.html"
@@ -2339,9 +2364,8 @@ def main():
     contact = create_previews()
     docx = make_docx(contact)
     website = make_website()
-    source = make_zip()
     print("Generated:")
-    for path in [contact, docx, website, source]:
+    for path in [contact, docx, website]:
         print(path.relative_to(ROOT), path.stat().st_size)
     print("Scene SVGs:", len(list(SCENES_DIR.glob("*.svg"))))
 

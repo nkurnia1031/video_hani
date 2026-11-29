@@ -7,6 +7,14 @@
 #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F8F3EA}
 .scene-art{position:absolute;inset:0;width:1080px;height:1920px}
 svg{display:block;width:100%;height:100%;overflow:hidden}
+#caption-box{left:4%;right:48%}
+
+.caption-box{position:absolute;z-index:8;left:5%;right:5%;bottom:17%;min-height:116px;max-height:116px;display:flex;align-items:center;justify-content:center;padding:8px 22px;border:2px solid rgb(248 243 234 / 30%);border-radius:22px;background:rgb(53 30 42 / 96%);color:#F8F3EA;opacity:0;overflow:hidden}
+.caption-group{position:absolute;inset:10px 20px;display:flex;align-items:center;justify-content:center;width:auto;opacity:0}
+.caption-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;width:100%;max-height:82px;overflow:hidden;font:700 27px/1.18 'DM Sans',sans-serif;letter-spacing:-.015em}
+.caption-word{display:inline-block;flex:0 0 auto;width:0;margin:0 7px 4px 0;overflow:hidden;white-space:nowrap;opacity:0}
+.word-ink{display:inline-block;white-space:nowrap;transform-origin:50% 50%}
+
 #scene02a-comment-spotlight{transform-box:fill-box;transform-origin:50% 50%}</style>
 <div id="root" data-composition-id="scene-02a" data-width="1080" data-height="1920">
   <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 1080 1920" role="img" aria-labelledby="scene-title scene-desc" data-format="portrait-9x16" id="scene02a-artwork" preserveAspectRatio="xMidYMid meet">
@@ -186,7 +194,7 @@ svg{display:block;width:100%;height:100%;overflow:hidden}
       <g id="phone-scroller" transform="translate(-930 400) scale(0.74)" data-safe-zone="lower-illustration">
         <svg x="1080" y="150" width="850" height="850" viewBox="0 0 500 500" preserveAspectRatio="xMidYMid meet" overflow="hidden" aria-label="Feed illustration, Storyset Rafiki">
           <g id="sfeed-freepik--Character--inject-2">
-            <g id="sfeed-freepik--group--inject-2">
+          <g id="sfeed-freepik--group--inject-2" transform="translate(-60 -60) scale(1.2)" data-enlarged="20-percent">
               <polygon points="180.82 353.28 181.8 346.15 198.75 345.18 197.76 352.3 180.82 353.28" style="fill:#F8F3EA" />
               <polygon points="197.76 352.3 198.74 345.18 189.06 345.73 188.42 352.84 197.76 352.3" style="opacity:0.2;isolation:isolate" />
               <path d="M182.19,346.2h0l-.37-.37a6.09,6.09,0,0,0,2.55-1.29,1.43,1.43,0,0,0,0-1,.85.85,0,0,0-.62-.67,2.58,2.58,0,0,0-1.64.73,3,3,0,0,0,.27-2,.67.67,0,0,0-.52-.35.88.88,0,0,0-.91.29,2,2,0,0,0-.22,1.38,9.06,9.06,0,0,0,.44,1.85s0,0,0,.06,0,0,.05,0,.07.29.1.3.43.65.43.65Zm1.49-3.07c.1,0,.22.05.27.29l0,.08a.5.5,0,0,1-.12.37c-.36.47-1.49.64-2.17.69,0-.05,0-.09.08-.15A3.37,3.37,0,0,1,183.68,343.13Zm-2.43-1.38a.64.64,0,0,1,.59-.18.32.32,0,0,1,.25.17c.23.45-.25,1.7-.69,2.58C181,343.07,181,342.12,181.25,341.75Z" style="fill:#C7DCE8" />
@@ -242,7 +250,7 @@ svg{display:block;width:100%;height:100%;overflow:hidden}
     </g>
     <g id="phone-trajectory" transform="translate(746 1385) scale(0.018) rotate(-7 540 760)" aria-label="Feed ponsel yang tumbuh dari ponsel di tangan">
       <g transform="translate(0 -40)" data-role="centered scrolling phone">
-      <g id="phone-shell" transform="translate(-517 217) scale(1.104)" data-enlarged="20-percent">
+      <g id="phone-shell" transform="translate(-727 -6) scale(1.325)" data-enlarged="32-percent">
         <rect x="664" y="79" width="622" height="934" fill="#351E2A" rx="58" opacity="0.22" />
         <rect x="646" y="61" width="622" height="934" fill="#351E2A" rx="58" />
         <rect x="666" y="81" width="582" height="894" fill="#F8F3EA" rx="42" />
@@ -466,7 +474,7 @@ svg{display:block;width:100%;height:100%;overflow:hidden}
     </g>
   </g>
 <g id="scene02a-comment-spotlight" transform="translate(-20 0)" data-layout-allow-safe-zone="intentional lower-left popout" opacity="0" aria-label="Komentar diperbesar di kiri bawah ponsel"><rect x="70" y="1290" width="555" height="166" rx="22" fill="#F8F3EA" stroke="#C7DCE8" stroke-width="4" /><rect x="70" y="1290" width="12" height="166" rx="6" fill="#A83F55" /><circle cx="115" cy="1330" r="15" fill="#351E2A" /><text x="115" y="1335" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle">H</text><text x="142" y="1335" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="700">@halokak</text><text x="597" y="1335" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700" text-anchor="end">KOMENTAR</text><text x="110" y="1390" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="25" font-weight="650">Ih kak, itu gaslight dah kayaknya.</text></g><circle id="scene02a-transition-iris" cx="540" cy="960" r="0" fill="#351E2A" aria-hidden="true" /></svg>
-
+<div class="caption-box" id="caption-box" aria-label="Caption simulasi, disalin persis dari Script Video Kode Etik.pdf"><div class="caption-group" id="scene-02a-caption-01" data-caption-start="0.250" data-caption-duration="3.346"><div class="caption-line"><span class="caption-word" id="scene-02a-word-001" data-word="Di"><span class="word-ink">Di</span></span><span class="caption-word" id="scene-02a-word-002" data-word="era"><span class="word-ink">era</span></span><span class="caption-word" id="scene-02a-word-003" data-word="social"><span class="word-ink">social</span></span><span class="caption-word" id="scene-02a-word-004" data-word="media,"><span class="word-ink">media,</span></span><span class="caption-word" id="scene-02a-word-005" data-word="istilah"><span class="word-ink">istilah</span></span><span class="caption-word" id="scene-02a-word-006" data-word="psikologi"><span class="word-ink">psikologi</span></span><span class="caption-word" id="scene-02a-word-007" data-word="semakin"><span class="word-ink">semakin</span></span><span class="caption-word" id="scene-02a-word-008" data-word="sering"><span class="word-ink">sering</span></span><span class="caption-word" id="scene-02a-word-009" data-word="kita"><span class="word-ink">kita</span></span></div></div><div class="caption-group" id="scene-02a-caption-02" data-caption-start="3.596" data-caption-duration="2.603"><div class="caption-line"><span class="caption-word" id="scene-02a-word-010" data-word="dengar."><span class="word-ink">dengar.</span></span><span class="caption-word" id="scene-02a-word-011" data-word="Mulai"><span class="word-ink">Mulai</span></span><span class="caption-word" id="scene-02a-word-012" data-word="dari"><span class="word-ink">dari</span></span><span class="caption-word" id="scene-02a-word-013" data-word="toxic"><span class="word-ink">toxic</span></span><span class="caption-word" id="scene-02a-word-014" data-word="relationship,"><span class="word-ink">relationship,</span></span><span class="caption-word" id="scene-02a-word-015" data-word="gaslighting,"><span class="word-ink">gaslighting,</span></span><span class="caption-word" id="scene-02a-word-016" data-word="trauma,"><span class="word-ink">trauma,</span></span></div></div><div class="caption-group" id="scene-02a-caption-03" data-caption-start="6.199" data-caption-duration="2.603"><div class="caption-line"><span class="caption-word" id="scene-02a-word-017" data-word="sampai"><span class="word-ink">sampai</span></span><span class="caption-word" id="scene-02a-word-018" data-word="narcissistic"><span class="word-ink">narcissistic</span></span><span class="caption-word" id="scene-02a-word-019" data-word="behavior."><span class="word-ink">behavior.</span></span><span class="caption-word" id="scene-02a-word-020" data-word="Fenomena"><span class="word-ink">Fenomena</span></span><span class="caption-word" id="scene-02a-word-021" data-word="ini"><span class="word-ink">ini</span></span><span class="caption-word" id="scene-02a-word-022" data-word="sering"><span class="word-ink">sering</span></span><span class="caption-word" id="scene-02a-word-023" data-word="disebut"><span class="word-ink">disebut</span></span></div></div><div class="caption-group" id="scene-02a-caption-04" data-caption-start="8.801" data-caption-duration="2.974"><div class="caption-line"><span class="caption-word" id="scene-02a-word-024" data-word="sebagai"><span class="word-ink">sebagai</span></span><span class="caption-word" id="scene-02a-word-025" data-word="therapy"><span class="word-ink">therapy</span></span><span class="caption-word" id="scene-02a-word-026" data-word="speak,"><span class="word-ink">speak,</span></span><span class="caption-word" id="scene-02a-word-027" data-word="yaitu"><span class="word-ink">yaitu</span></span><span class="caption-word" id="scene-02a-word-028" data-word="penggunaan"><span class="word-ink">penggunaan</span></span><span class="caption-word" id="scene-02a-word-029" data-word="istilah"><span class="word-ink">istilah</span></span><span class="caption-word" id="scene-02a-word-030" data-word="yang"><span class="word-ink">yang</span></span><span class="caption-word" id="scene-02a-word-031" data-word="berasal"><span class="word-ink">berasal</span></span></div></div><div class="caption-group" id="scene-02a-caption-05" data-caption-start="11.776" data-caption-duration="2.974"><div class="caption-line"><span class="caption-word" id="scene-02a-word-032" data-word="dari"><span class="word-ink">dari</span></span><span class="caption-word" id="scene-02a-word-033" data-word="dunia"><span class="word-ink">dunia</span></span><span class="caption-word" id="scene-02a-word-034" data-word="psikologi"><span class="word-ink">psikologi</span></span><span class="caption-word" id="scene-02a-word-035" data-word="atau"><span class="word-ink">atau</span></span><span class="caption-word" id="scene-02a-word-036" data-word="terapi"><span class="word-ink">terapi</span></span><span class="caption-word" id="scene-02a-word-037" data-word="dalam"><span class="word-ink">dalam</span></span><span class="caption-word" id="scene-02a-word-038" data-word="percakapan"><span class="word-ink">percakapan</span></span><span class="caption-word" id="scene-02a-word-039" data-word="sehari-hari."><span class="word-ink">sehari-hari.</span></span></div></div></div>
 </div>
 <script>
   window.__timelines = window.__timelines || {};
@@ -487,7 +495,7 @@ svg{display:block;width:100%;height:100%;overflow:hidden}
   updatePhoneGrip();
 
   tl.to(camera,{x:-14,y:-9.5,scale:1,duration:3.2,ease:"sine.inOut",onUpdate:updateCamera},0)
-    .fromTo("#scene02a-artwork",{opacity:0,y:20,scale:.99},{opacity:1,y:0,scale:1,duration:.72,ease:"power3.out"},0)
+    .set("#scene02a-artwork",{opacity:1,y:0,scale:1},0)
     .fromTo("#wall-art",{opacity:0,scale:.92},{opacity:1,scale:1,duration:.58,ease:"back.out(1.2)"},1.65)
     .fromTo("#television",{opacity:0,x:-30},{opacity:1,x:0,duration:.6,ease:"power3.out"},1.8)
     .fromTo("#shelf-set",{opacity:0,y:-32},{opacity:1,y:0,duration:.68,ease:"back.out(1.18)"},2.05)
@@ -524,6 +532,35 @@ svg{display:block;width:100%;height:100%;overflow:hidden}
     .to(phoneGrip,{rotation:-1.6,duration:.42,ease:"sine.inOut",onUpdate:updatePhoneGrip},.25)
     .to(phoneGrip,{rotation:1.6,duration:.85,ease:"sine.inOut",repeat:14,yoyo:true,onUpdate:updatePhoneGrip},.67)
     .to(phoneGrip,{rotation:0,duration:.42,ease:"power2.out",onUpdate:updatePhoneGrip},13.5);
+
+
+
+
+
+
+
+const captionGroups=Array.from(document.querySelectorAll('#caption-box .caption-group'));
+tl.fromTo('#caption-box',{opacity:0,y:18},{opacity:1,y:0,duration:.35,ease:'power3.out'},.12);
+captionGroups.forEach(group=>{
+  const start=Number(group.dataset.captionStart), duration=Number(group.dataset.captionDuration);
+  const words=Array.from(group.querySelectorAll('.caption-word'));
+  const line=group.querySelector('.caption-line');
+  const widths=words.map(word=>Math.ceil(word.querySelector('.word-ink').getBoundingClientRect().width)+16);
+  const whole=widths.reduce((a,b)=>a+b,0)-10;
+  line.style.paddingLeft=Math.max(0,(line.clientWidth-whole)/2)+'px';
+  const step=duration/Math.max(words.length,1);
+  tl.fromTo(group,{opacity:0,y:9},{opacity:1,y:0,duration:.14,ease:'power2.out'},start);
+  words.forEach((word,index)=>{
+    const at=start+step*index, ink=word.querySelector('.word-ink');
+    tl.to(word,{width:widths[index],opacity:1,duration:Math.min(.16,step*.7),ease:'power2.out'},at);
+    tl.fromTo(ink,{color:'#F2D98D',y:4,scale:1.04},{color:'#F8F3EA',y:0,scale:1,duration:.18,ease:'back.out(1.3)'},at+.05);
+  });
+  const end=start+duration;
+  const fadeAt=Math.max(start,end-.12);
+  tl.to(group,{opacity:0,y:-6,duration:.12,ease:'power1.in'},fadeAt)
+    .set(group,{visibility:'hidden'},end);
+});
+tl.to('#caption-box',{opacity:0,duration:.15,ease:'power1.in'},Math.max(.2,15.00-.18));
 
   window.__timelines["scene-02a"] = tl;
 </script>
