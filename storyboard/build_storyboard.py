@@ -224,9 +224,9 @@ SCENES = [
     },
     {
         "no": 2, "slug": "what-is-therapy-speak", "time": "00:30–01:05", "title": "What Is Therapy Speak?",
-        "visual": "Portrait 9:16 living room: the enlarged comment phone anchors the center; the reclining man and sage sofa sit lower-left as illustration only, while the TV, wall art, shelves, books, and flowers frame the sides.",
+        "visual": "Portrait 9:16 living room: the enlarged comment phone anchors the center; the reclining man and chair stay near the lower-right, about 5% above the bottom edge. A 555 px gaslighting-comment card sits below the phone on the left, clear of both.",
         "screen": "02A: intact comments with only the term highlighted. 02B: #Toxic · #Narcissist · #Gaslighting · #Trauma · #Avoidant · #Depressed. 02C: Understanding psychology = Good! · Misusing psychological terms = Problematic.",
-        "motion": "02A · 00:30–00:45: comments scroll; the gaslighting comment pops out and zooms on the left as the VO names the term. 02B · 00:45–00:55: selected terms lift into a full-screen hashtag stack during the benefits of learning psychology. 02C · 00:55–01:05: the final problem statement arrives on the VO's ‘But here's the problem’ and holds.",
+        "motion": "02A · 00:30–00:45: the camera opens with the full person centered, then pulls out to reveal him and the chair already composed near the lower-right, about 5% above the bottom; the gaslighting comment pops out below the centered phone on the left. 02B · 00:45–00:55: selected terms lift into a full-screen hashtag stack during the benefits of learning psychology. 02C · 00:55–01:05: the final problem statement arrives on the VO's ‘But here's the problem’ and holds.",
         "voice": "Di era social media, istilah psikologi semakin sering kita dengar. Mulai dari toxic relationship, gaslighting, trauma, sampai narcissistic behavior. Fenomena ini sering disebut sebagai therapy speak, yaitu penggunaan istilah yang berasal dari dunia psikologi atau terapi dalam percakapan sehari-hari. Actually, there's nothing wrong with learning psychological terms. Justru, memahami psikologi bisa membantu kita mengenali emosi, memahami perilaku, dan membangun hubungan yang lebih sehat. But here's the problem: ketika istilah-istilah tersebut digunakan tanpa memahami maknanya, kita bisa salah menilai diri sendiri maupun orang lain.",
         "assets": ["feed"], "roles": ["Feed-rafiki.svg: karakter dan sofa dipisahkan dari seluruh perangkat latar; ukurannya disesuaikan dengan komposisi ruang yang lebih lebar.", "Rak buku, bunga, TV, lukisan, dan latar ruang biru adalah vektor editable.", "Scene-02-komponen.svg: enam komentar tambahan sebagai grup SVG terpisah untuk animasi scroll."],
         "credits": ["feed"], "background": "02A: Warm Cream room, Black Cherry phone, Powder Blue feed accents, Cherry Red terms, and Butter Yellow details. 02B: Black Cherry cloud with Space Grotesk hero terms, DM Sans supporting tags, IBM Plex Mono micro tags, Warm Cream type, and Cherry Red script terms. 02C: Muted Sage understanding card and Cherry Red misuse card.",
@@ -631,8 +631,8 @@ def build_scene_2(scene):
     title_node = add(root, "title", id="scene-title")
     title_node.text = "Scene 2A: room, phone, and scrolling comments"
     desc_node = add(root, "desc", id="scene-desc")
-    desc_node.text = "A cream living room with an enlarged espresso phone centered on the frame and a reclining man on a sage sofa lower-left beneath colored shelves."
-    add(root, "metadata").text = "Editable 9:16 scene. Important text stays above y=1248. The reclining person, sofa, and their shadow use the lower illustration-only band; the bottom 20% remains background-only."
+    desc_node.text = "A cream living room with an enlarged espresso phone centered above a reclining man and chair low on the right, near the bottom edge. A highlighted gaslighting comment sits at the lower-left below the phone."
+    add(root, "metadata").text = "Editable 9:16 scene. The person and chair stay grouped on the lower-right, about 5% above the bottom, as the camera pulls out. The enlarged phone stays centered; its highlighted comment sits below it on the left without covering either element."
     defs = add(root, "defs")
     tv_gradient = add(defs, "linearGradient", id="tv-screen", x1="0%", y1="0%", x2="100%", y2="100%")
     add(tv_gradient, "stop", offset="0%", stop_color=PLUM)
@@ -801,20 +801,31 @@ def build_scene_2(scene):
         "television": "translate(175 30) scale(0.80)",
         "media-console": "translate(120 540) scale(0.60)",
         "shelf-set": "translate(-616 300) scale(0.60)",
-        "sofa-shadow": "translate(-500 400) scale(0.46)",
-        "reclining-sofa": "translate(-930 400) scale(0.74)",
-        "phone-scroller": "translate(-930 400) scale(0.74)",
-        # The enlarged phone is centered; the person and sofa are moved into
-        # the lower illustration-only band without placing text there.
-        "phone-shell": "translate(-340 274) scale(0.92)",
+        "sofa-shadow": "translate(90 948) scale(0.46)",
+        "reclining-sofa": "translate(-340 948) scale(0.74)",
+        "phone-scroller": "translate(-340 948) scale(0.74)",
+        # Match the enlarged phone's final animation position and scale.
+        "phone-shell": "translate(-517 217) scale(1.104)",
     }
     for layer_id, transform in transforms.items():
         root.find(f".//*[@id='{layer_id}']").set("transform", transform)
     root.find(".//*[@id='phone-shell']").set("data-safe-shift-y", "-40")
     for layer_id in ("sofa-shadow", "reclining-sofa", "phone-scroller"):
         root.find(f".//*[@id='{layer_id}']").set("data-safe-zone", "lower-illustration")
-    root.find(tag("metadata")).text += " The lower 15% may contain only the person, furniture, and other non-text illustration; the last 20% stays empty except for background."
+    root.find(tag("metadata")).text += " The person and chair remain in the lower-right about 5% above the bottom; the left-lower comment card is separate from the phone and character."
     return root
+
+
+def add_scene2a_comment_popout(root):
+    card = add(root, "g", id="scene02a-comment-spotlight", transform="translate(-20 0)", data_layout_allow_safe_zone="intentional lower-left popout", aria_label="Komentar gaslighting diperbesar di kiri bawah ponsel")
+    rect(card, 70, 1290, 555, 166, WARM_CREAM, rx=22, stroke=POWDER_BLUE, sw=4)
+    rect(card, 70, 1290, 12, 166, CHERRY_RED, rx=6)
+    circle(card, 115, 1330, 15, BLACK_CHERRY)
+    txt(card, 115, 1335, "H", 13, WARM_CREAM, 700, "middle")
+    txt(card, 142, 1335, "@halokak", 18, BLACK_CHERRY, 700)
+    txt(card, 597, 1335, "KOMENTAR", 12, CHERRY_RED, 700, "end", letter=0.4)
+    txt(card, 110, 1390, "Ih kak, itu gaslight dah kayaknya.", 25, BLACK_CHERRY, 650)
+    return card
 
 
 def build_scene_2_components():
@@ -1819,6 +1830,8 @@ def create_previews():
         for code, slug, title, time, renderer in frames:
             frame_scene = dict(scene, title=title, time=time)
             root = attach_editorial_fonts(fit_scene_to_ui_safe_area(renderer(frame_scene)))
+            if scene["no"] == 2 and code == "02A":
+                add_scene2a_comment_popout(root)
             ET.indent(root, space="  ")
             svg_path = SCENES_DIR / f"scene-{slug}.svg"
             svg_path.write_bytes(ET.tostring(root, encoding="utf-8", xml_declaration=True))
@@ -2221,7 +2234,7 @@ def make_website():
             comment_source_markup = '<div><dt>Public comment source audit</dt><dd><ul class="comment-source-list">' + "".join(audit_items) + '</ul></dd></div>'
         if scene["no"] == 2:
             frame_markup = '''<div class="frame-stack">
-              <section class="frame-card"><div class="frame-label"><b>02A · PHONE + COMMENT SCROLL</b><span>00:30–00:45</span></div><a href="scenes/scene-02a-comment-scroll.svg" target="_blank" aria-label="Open editable SVG for Scene 2A"><img src="scenes/scene-02a-comment-scroll.svg" alt="Black Cherry comment phone centered in a Warm Cream room, with a reclining man and soft blue-green furniture"></a><div class="file-links"><a href="scenes/scene-02a-comment-scroll.svg" download>Download editable SVG</a><a href="previews/scene-02a-comment-scroll.png" download>Download PNG preview</a></div></section>
+              <section class="frame-card"><div class="frame-label"><b>02A · PHONE + COMMENT SCROLL</b><span>00:30–00:45</span></div><a href="scenes/scene-02a-comment-scroll.svg" target="_blank" aria-label="Open editable SVG for Scene 2A"><img src="scenes/scene-02a-comment-scroll.svg" alt="Centered comment phone above a reclining man and chair on the right, with a gaslighting comment card at lower left"></a><div class="file-links"><a href="scenes/scene-02a-comment-scroll.svg" download>Download editable SVG</a><a href="previews/scene-02a-comment-scroll.png" download>Download PNG preview</a></div></section>
               <section class="frame-card"><div class="frame-label"><b>02B · HASHTAG CLOUD</b><span>00:45–00:55</span></div><a href="scenes/scene-02b-hashtag-cloud.svg" target="_blank" aria-label="Open editable SVG for Scene 2B"><img src="scenes/scene-02b-hashtag-cloud.svg" alt="Dense editorial hashtags in Space Grotesk, DM Sans, and IBM Plex Mono overlap across a Black Cherry frame"></a><div class="file-links"><a href="scenes/scene-02b-hashtag-cloud.svg" download>Download editable SVG</a><a href="previews/scene-02b-hashtag-cloud.png" download>Download PNG preview</a></div></section>
               <section class="frame-card"><div class="frame-label"><b>02C · ON-SCREEN TEXT</b><span>00:55–01:05</span></div><a href="scenes/scene-02c-on-screen-text.svg" target="_blank" aria-label="Open editable SVG for Scene 2C"><img src="scenes/scene-02c-on-screen-text.svg" alt="Centered Muted Sage and Cherry Red statements on a Warm Cream background"></a><div class="file-links"><a href="scenes/scene-02c-on-screen-text.svg" download>Download editable SVG</a><a href="previews/scene-02c-on-screen-text.png" download>Download PNG preview</a></div></section>
               <section class="frame-card"><div class="frame-label"><b>02 · SCROLL COMPONENTS</b><span>6 extra comments</span></div><p class="component-copy">The six separate SVG groups use IDs comment-05 through comment-10, ready to animate inside the phone feed.</p><div class="file-links"><a href="scenes/scene-02-komponen.svg" target="_blank">Open SVG components</a><a href="scenes/scene-02-komponen.svg" download>Download SVG</a><a href="previews/scene-02-komponen.png" target="_blank">Preview sheet</a></div></section>

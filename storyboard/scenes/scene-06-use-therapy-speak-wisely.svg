@@ -9,7 +9,7 @@
   <desc id="frame-desc">Tiga kartu editorial tersusun vertikal dan masing-masing membawa satu ilustrasi Storyset yang sesuai: mencari pengetahuan, berinteraksi, dan memakai checklist. Kartu menyisakan fokus pada tiga pengingat naskah.</desc>
   <metadata>Editable 9:16 animation frame. Keep important text and props inside x=65–1015, y=269–1248. Keep y=1248–1536 free of text and important messages; this band may contain secondary illustration only. The top 14% and bottom 20% contain only background. Characters use credited downloadable source SVGs; labels and text are separate layers.</metadata>
   <rect x="0" y="0" width="1080" height="1920" fill="#F2D98D" rx="0" id="scene-background" />
-  <g id="short-video-safe-composition" transform="translate(8.50 34.63) scale(0.99160)">
+  <g id="short-video-safe-composition" transform="translate(8.50 32.65) scale(0.99160)">
     <text x="70" y="314" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="700" text-anchor="start" letter-spacing="2">
       <tspan x="70" dy="0">THREE-STEP REMINDER</tspan>
     </text>

@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="scene-title scene-desc" data-format="portrait-9x16">
   <title id="scene-title">Scene 2A: room, phone, and scrolling comments</title>
-  <desc id="scene-desc">A cream living room with an enlarged espresso phone centered on the frame and a reclining man on a sage sofa lower-left beneath colored shelves.</desc>
-  <metadata>Editable 9:16 scene. Important text stays above y=1248. The reclining person, sofa, and their shadow use the lower illustration-only band; the bottom 20% remains background-only. The lower 15% may contain only the person, furniture, and other non-text illustration; the last 20% stays empty except for background.</metadata>
+  <desc id="scene-desc">A cream living room with an enlarged espresso phone centered above a reclining man and chair low on the right, near the bottom edge. A highlighted gaslighting comment sits at the lower-left below the phone.</desc>
+  <metadata>Editable 9:16 scene. The person and chair stay grouped on the lower-right, about 5% above the bottom, as the camera pulls out. The enlarged phone stays centered; its highlighted comment sits below it on the left without covering either element. The person and chair remain in the lower-right about 5% above the bottom; the left-lower comment card is separate from the phone and character.</metadata>
   <defs>
     <linearGradient id="tv-screen" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#351E2A" />
@@ -23,7 +23,7 @@
     <circle cx="120" cy="580" r="150" fill="#F2D98D" opacity="0.1" />
     <circle cx="940" cy="950" r="150" fill="#A8B5A0" opacity="0.1" />
   </g>
-  <g id="short-video-safe-composition" transform="translate(-14.00 -9.50) scale(1.00000)">
+  <g id="short-video-safe-composition" transform="translate(27.60 9.33) scale(0.92490)">
     <g id="wall-art" transform="translate(640 280) scale(0.70)">
       <rect x="115" y="130" width="358" height="226" fill="#351E2A" rx="17" />
       <rect x="132" y="147" width="324" height="192" fill="#C7DCE8" rx="8" />
@@ -140,12 +140,12 @@
       </g>
     </g>
     <g transform="translate(35 370)" data-role="non-text lower-band illustration">
-      <g id="sofa-shadow" transform="translate(-500 400) scale(0.46)" data-safe-zone="lower-illustration">
+      <g id="sofa-shadow" transform="translate(90 948) scale(0.46)" data-safe-zone="lower-illustration">
         <ellipse cx="1630" cy="866" rx="346" ry="47" fill="#351E2A" opacity="0.15" />
       </g>
     </g>
     <g transform="translate(35 370)" data-role="non-text lower-band illustration">
-      <g id="reclining-sofa" transform="translate(-930 400) scale(0.74)" data-safe-zone="lower-illustration">
+      <g id="reclining-sofa" transform="translate(-340 948) scale(0.74)" data-safe-zone="lower-illustration">
         <svg x="1080" y="150" width="850" height="850" viewBox="0 0 500 500" preserveAspectRatio="xMidYMid meet" overflow="hidden" aria-label="Feed illustration, Storyset Rafiki">
           <g id="sfeed-freepik--Sofa--inject-2">
             <rect x="245.02" y="398.49" width="168.49" height="17.74" style="fill:#C7DCE8" />
@@ -173,7 +173,7 @@
       </g>
     </g>
     <g transform="translate(35 370)" data-role="non-text lower-band illustration">
-      <g id="phone-scroller" transform="translate(-930 400) scale(0.74)" data-safe-zone="lower-illustration">
+      <g id="phone-scroller" transform="translate(-340 948) scale(0.74)" data-safe-zone="lower-illustration">
         <svg x="1080" y="150" width="850" height="850" viewBox="0 0 500 500" preserveAspectRatio="xMidYMid meet" overflow="hidden" aria-label="Feed illustration, Storyset Rafiki">
           <g id="sfeed-freepik--Character--inject-2">
             <g id="sfeed-freepik--group--inject-2">
@@ -229,7 +229,7 @@
       </g>
     </g>
     <g transform="translate(0 -40)" data-role="phone remains within central text-safe area">
-      <g id="phone-shell" transform="translate(-340 274) scale(0.92)" data-safe-shift-y="-40">
+      <g id="phone-shell" transform="translate(-517 217) scale(1.104)" data-safe-shift-y="-40">
         <rect x="664" y="79" width="622" height="934" fill="#351E2A" rx="58" opacity="0.22" />
         <rect x="646" y="61" width="622" height="934" fill="#351E2A" rx="58" />
         <rect x="666" y="81" width="582" height="894" fill="#F8F3EA" rx="42" />
@@ -346,5 +346,22 @@
         </g>
       </g>
     </g>
+  </g>
+  <g id="scene02a-comment-spotlight" transform="translate(-20 0)" data-layout-allow-safe-zone="intentional lower-left popout" aria-label="Komentar gaslighting diperbesar di kiri bawah ponsel">
+    <rect x="70" y="1290" width="555" height="166" fill="#F8F3EA" rx="22" stroke="#C7DCE8" stroke-width="4" />
+    <rect x="70" y="1290" width="12" height="166" fill="#A83F55" rx="6" />
+    <circle cx="115" cy="1330" r="15" fill="#351E2A" />
+    <text x="115" y="1335" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="0">
+      <tspan x="115" dy="0">H</tspan>
+    </text>
+    <text x="142" y="1335" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="0">
+      <tspan x="142" dy="0">@halokak</tspan>
+    </text>
+    <text x="597" y="1335" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700" text-anchor="end" letter-spacing="0.4">
+      <tspan x="597" dy="0">KOMENTAR</tspan>
+    </text>
+    <text x="110" y="1390" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="25" font-weight="650" text-anchor="start" letter-spacing="0">
+      <tspan x="110" dy="0">Ih kak, itu gaslight dah kayaknya.</tspan>
+    </text>
   </g>
 </svg>

@@ -9,7 +9,7 @@
   <desc id="scene-desc">A dense, overlapping editorial hashtag cloud fills the central safe area of a Black Cherry 9:16 frame, with quiet background bands above and below.</desc>
   <metadata>56 editable hashtag texts, including six script terms and fifty social-media trigger terms. Space Grotesk emphasizes hero terms, DM Sans supports medium tags, and IBM Plex Mono sets micro tags. Tags appear one by one with shrinking intervals and pile into a dense central cloud inside the UI-safe area; top and bottom bands remain background-only.</metadata>
   <rect x="0" y="0" width="1080" height="1920" fill="#351E2A" rx="0" id="scene-background" />
-  <g id="short-video-safe-composition" transform="translate(6.00 -23.50) scale(1.00000)">
+  <g id="short-video-safe-composition" transform="translate(45.34 33.51) scale(0.94400)">
     <g id="word-cloud-tag-01" transform="rotate(1 225 587)" data-word="#redflag" data-order="1" data-script-term="false" opacity="0">
       <text x="225" y="587" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#redflag</text>
       <animate attributeName="opacity" values="0;1" begin="0.00s" dur="0.10s" fill="freeze" />
