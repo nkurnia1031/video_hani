@@ -17,7 +17,13 @@ Download the current [Cherry Cola Editorial style guide (PDF)](Cherry_Cola_Edito
 | Warm Cream | `#F8F3EA` | Reading surfaces, cards, comments |
 | Muted Sage | `#A8B5A0` | Understanding, reflection, corrections, solutions |
 
-Typography uses Space Grotesk for headlines, DM Sans for dialogue and body copy, and IBM Plex Mono for small production labels. The bundled TTF files and individual SIL Open Font License notices are in `assets/`. Existing Storyset illustrations remain in place; the palette restyles authored backgrounds, cards, UI, text, and composition overlays.
+Typography uses Space Grotesk for headlines, DM Sans for dialogue and body copy, and IBM Plex Mono for small production labels. The bundled TTF files and individual SIL Open Font License notices are in `assets/`. Storyset characters and illustrated situations remain recognizable; recurring saturated source blues are remapped to Powder Blue or to a scene-specific palette role, while skin tones, dark outlines, proportions, and poses are preserved.
+
+### Editorial visual language
+
+The storyboard now uses an editorial composition system as well as the Cherry Cola colors: one clear focal point per frame, asymmetrical placement, variable card scale, large headline type, and restrained paper layers such as offset mats, narrow rules, and small color tabs. Scene 1 staggers the public-comment crops around the presenter; Scene 2C contrasts two offset statement panels; Scene 3 pairs each independent source illustration with a red label sticker and a sage correction card; Scene 5 uses a hero article plus compact and wide cards; Scene 6 alternates larger illustration panels. The same content stays editable as SVG layers.
+
+Source SVGs may be recolored or adapted as needed. There is no percentage cap; keep character anatomy, proportions, pose, silhouette, and joints visually natural, and revise edits that look awkward at portrait playback size. No character art is generated or drawn from scratch.
 
 ## Short-video UI safe area
 
@@ -33,7 +39,7 @@ Its cuts now follow the Scene 2 voice-over: 02A · 00:30–00:45 carries the ope
 
 One continuous Black Cherry composition isolates the woman’s `Character` object from Storyset’s *People Creating Robot · Rafiki* illustration. She is centered in a half-body crop; the robot, panels, background, pointer, and presenter frame are removed. The small tablet integrated with her hand pose stays. Four Warm Cream comment cards appear in sequence with Butter Yellow, Powder Blue, and Cherry Red accents; they use pseudonyms (Naya, Bagas, Rani, and Dito), generic avatars, and no platform marks.
 
-The presenter source is [People Creating Robot · Storyset / Rafiki](https://storyset.com/illustration/people-creating-robot/rafiki), free with attribution. The 40% adaptation limit is audited per source object. Within the 41-drawable `Character` object, six lower-body paths are cropped and six outfit paths recolored (12/41 changed or cropped; 29/41, or 70.7%, remain intact). The tablet stays because it is integrated with her hand pose. Other illustration objects are excluded. Three short safe excerpts come from public Reddit comments. The narcissistic example is marked `TIRUAN (bukan komentar asli)` in the source audit because a safe matching public excerpt was not found. Every source lists its platform, URL, and access date in the Word and web boards. The names shown on the comment cards are pseudonyms, not the original account names.
+The presenter source is [People Creating Robot · Storyset / Rafiki](https://storyset.com/illustration/people-creating-robot/rafiki), free with attribution. The woman is isolated from the `Character` object and cropped to a half-body view; her integrated tablet stays to preserve the source pose. Other illustration objects are excluded. Three short safe excerpts come from public Reddit comments. The narcissistic example is marked `TIRUAN (bukan komentar asli)` in the source audit because a safe matching public excerpt was not found. Every source lists its platform, URL, and access date in the Word and web boards. The names shown on the comment cards are pseudonyms, not the original account names.
 
 ### Scene 2B · Hashtag cloud
 
@@ -41,7 +47,7 @@ Fifty-six independently editable hashtags overlap and rotate across a Black Cher
 
 ### Scene 3 · When Normal Emotions Become Labels · 01:05–01:55
 
-Three independent cases follow the source script. Each has a Powder Blue field, one existing source illustration, a Cherry Red mistaken-label group, and a separate Muted Sage correction group for the animator to reveal at “Padahal...”. Warm Cream cards and Butter Yellow emphasis support the editorial hierarchy. There is no shared story between cases.
+Three independent cases follow the source script. Each has a Powder Blue field, one existing source illustration on a Warm Cream editorial mat, a staggered Cherry Red mistaken-label sticker, and a separate Muted Sage correction card for the animator to reveal at “Padahal...”. Butter Yellow tabs mark focal details. There is no shared story between cases.
 
 | Frame | Time | Visual |
 |---|---|---|
@@ -66,7 +72,7 @@ Five consecutive beats show one cause-and-effect story. Raka misreads his own sa
 
 Frame 4A uses the Co-workers · Rafiki office base with Dina's character removed. Frames 4B and 4B2 show Raka and Dina together; 4C shows Raka alone composing the warning post and group notifications; 4D keeps Dina alone with the requested on-screen text: `Don't reduce people to labels.` The small handheld object in Raka's hand is omitted from every Scene 4 frame. Beat-specific target, thought, label, post, and notification graphics remain editable overlays. Dialogue in 4B has no connector arrows. No domino tiles appear in any Scene 4 frame.
 
-Scene 4A reuses the Co-workers · Rafiki base with Dina omitted. Frames 4B–4C reuse the complete illustration with both characters. Scene 4D is a separate Dina-only composition; 57/158 drawable source elements change or are omitted (36.1%), leaving 101/158 unchanged.
+Scene 4A reuses the Co-workers · Rafiki base with Dina omitted. Frames 4B–4C reuse the complete illustration with both characters. Scene 4D is a separate Dina-only composition. Recoloring and composition edits are judged by visual continuity and natural character shapes, not by an element-count cap.
 
 ## Existing scenes kept in place
 
@@ -79,14 +85,14 @@ Scene 4A reuses the Co-workers · Rafiki base with Dina omitted. Frames 4B–4C 
 
 Scene 5 turns the canvas into a Warm Cream digital document page with a credited Storyset document illustration and four independently editable article cards. Their on-screen headlines match the script: `Pasal 9: Scientific knowledge`, `Pasal 15: Avoid harmful impacts`, `Pasal 28: Responsible public statements`, and `Pasal 31: Responsible communication through media`. Cherry Red marks article numbers; Powder Blue and Butter Yellow carry page details and icons.
 
-Scene 6 uses a Butter Yellow field and three Warm Cream editorial cards. Each card pairs one exact script checklist line with a separate existing Storyset illustration: Research Paper, Social Interaction, or To-do List. Cherry Red marks the step numbers; Powder Blue frames the artwork; Muted Sage provides small supporting labels. The script's closing sentence about normal emotions stays in the voice-over and is not added as a fourth on-screen step.
+Scene 6 uses a Butter Yellow field and three enlarged Warm Cream editorial cards with alternating illustration placement. Each card pairs one exact script checklist line with a separate existing Storyset illustration: Research Paper, Social Interaction, or To-do List. Cherry Red marks the step numbers; Powder Blue frames the artwork; a Muted Sage divider separates the sequence. The script's closing sentence about normal emotions stays in the voice-over and is not added as a fourth on-screen step.
 
 Scene 7 pairs the existing Storyset Feeling Blue and Social Interaction illustrations to show sadness and social interaction before the closing type. The exact on-screen lines are `THINK BEFORE YOU LABEL.` and `Understand psychology. Use it responsibly.` The end screen includes the video title and an editable `CREATOR / CHANNEL` identity slot; the creator identity is not specified in the script or repository.
 
 ## Assets, attribution, and visual audit
 
-- [People Creating Robot · Storyset / Rafiki](https://storyset.com/illustration/people-creating-robot/rafiki) supplies the Scene 1 presenter. It is free with attribution. The woman’s 41-element `Character` object has 12 elements changed or cropped (29.3%); 29 remain intact. Other source objects are not included in the scene.
-- [Co-workers · Storyset / Rafiki](https://storyset.com/illustration/co-workers/rafiki) supplies the office illustration for 4A–4C; Dina's character object is omitted in 4A and 4C, and both characters appear in 4B–4B2. It also supplies Dina's 4D composition. In 4D, 57/158 drawable source elements change or are omitted (36.1%), leaving 101/158 unchanged.
+- [People Creating Robot · Storyset / Rafiki](https://storyset.com/illustration/people-creating-robot/rafiki) supplies the Scene 1 presenter. It is free with attribution. The half-body crop, recolored clothing, and preserved integrated tablet keep her recognizable in the centered placeholder framing. Other source objects are not included in the scene.
+- [Co-workers · Storyset / Rafiki](https://storyset.com/illustration/co-workers/rafiki) supplies the office illustration for 4A–4C; Dina's character object is omitted in 4A and 4C, and both characters appear in 4B–4B2. It also supplies Dina's 4D composition. Adapted characters retain recognizable proportions, pose, silhouette, and anatomy.
 - [Co-workers · Storyset / Rafiki](https://storyset.com/illustration/co-workers/rafiki) supplies the Raka character used in 03B; the missed-target marker and correction are separate overlays.
 - Scene 3 illustration sources are credited in the scene artwork and on the web and Word boards. Storyset assets are free with attribution; review the [Storyset terms](https://storyset.com/terms) for publishing.
 - Scene 1 comment excerpts and their public URLs, platform, and access date appear in the web and Word source audit. Cards show pseudonyms rather than source account names; profile photos and platform brands do not appear. The fourth comment is explicitly marked as a synthetic example in the audit.

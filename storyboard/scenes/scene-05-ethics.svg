@@ -70,7 +70,7 @@
         </g>
         <g id="sdocument-freepik--Device--inject-2">
           <path d="M199.36,236H407.72a4.27,4.27,0,0,1,4.27,4.27V391a0,0,0,0,1,0,0H195.09a0,0,0,0,1,0,0V240.31A4.27,4.27,0,0,1,199.36,236Z" style="fill:#263238" />
-          <rect x="199.36" y="245.61" width="208.36" height="133.17" style="fill:#407BFF" />
+          <rect x="199.36" y="245.61" width="208.36" height="133.17" style="fill:#C7DCE8" />
           <circle cx="301.64" cy="241.2" r="2.08" style="fill:#fff;opacity:0.2;isolation:isolate" />
           <circle cx="305.95" cy="241.2" r="1.56" style="fill:#fff;opacity:0.2;isolation:isolate" />
           <path d="M304.39,381.51a2.66,2.66,0,0,0-.85-.15,2.73,2.73,0,1,0,2.73,2.73.68.68,0,0,0,0-.15A2.72,2.72,0,0,1,304.39,381.51Z" style="fill:#fff;opacity:0.2;isolation:isolate" />
@@ -81,100 +81,100 @@
           <path d="M407.72,245.61S378.91,360,199.36,378.78V245.61Z" style="fill:#fff;opacity:0.1;isolation:isolate" />
         </g>
         <g id="sdocument-freepik--window-3--inject-2">
-          <path d="M388,193.47V318.73l-20.86,20.86H284.66a3.22,3.22,0,0,1-3.21-3.22V193.47a3.22,3.22,0,0,1,3.21-3.22h100.1A3.22,3.22,0,0,1,388,193.47Z" style="fill:#407BFF" />
+          <path d="M388,193.47V318.73l-20.86,20.86H284.66a3.22,3.22,0,0,1-3.21-3.22V193.47a3.22,3.22,0,0,1,3.21-3.22h100.1A3.22,3.22,0,0,1,388,193.47Z" style="fill:#C7DCE8" />
           <path d="M388,198.94V318.73l-20.86,20.86H284.66a3.22,3.22,0,0,1-3.21-3.22V198.94Z" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
           <path d="M385.2,194.23a1.56,1.56,0,1,1-1.56-1.55A1.55,1.55,0,0,1,385.2,194.23Z" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
           <path d="M379.26,194.23a1.55,1.55,0,1,1-1.55-1.55A1.54,1.54,0,0,1,379.26,194.23Z" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
           <path d="M373.33,194.23a1.56,1.56,0,1,1-1.55-1.55A1.55,1.55,0,0,1,373.33,194.23Z" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
-          <path d="M346.2,208.59H289.1a1,1,0,0,1,0-2h57.1a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M330.06,214.06h-41a1,1,0,0,1,0-2h41a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M374.33,298.52h-73a1,1,0,1,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M362.12,320.37h-73a1,1,0,0,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M374.33,304H289.1a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M374.33,309.45H289.1a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M374.33,314.91H289.1a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <polygon points="387.98 318.73 367.12 339.59 367.12 318.73 387.98 318.73" style="fill:#407BFF;opacity:0.5" />
+          <path d="M346.2,208.59H289.1a1,1,0,0,1,0-2h57.1a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M330.06,214.06h-41a1,1,0,0,1,0-2h41a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M374.33,298.52h-73a1,1,0,1,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M362.12,320.37h-73a1,1,0,0,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M374.33,304H289.1a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M374.33,309.45H289.1a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M374.33,314.91H289.1a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <polygon points="387.98 318.73 367.12 339.59 367.12 318.73 387.98 318.73" style="fill:#C7DCE8;opacity:0.5" />
           <rect x="382.09" y="198.94" width="5.89" height="119.79" style="opacity:0.4;isolation:isolate" />
-          <path d="M385,261.53h0a2.17,2.17,0,0,1-2.17-2.17V247.12A2.17,2.17,0,0,1,385,245h0a2.17,2.17,0,0,1,2.17,2.17v12.24A2.17,2.17,0,0,1,385,261.53Z" style="fill:#407BFF" />
-          <path d="M374.33,268.52h-73a1,1,0,1,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M362.12,290.37h-73a1,1,0,0,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M374.33,274H289.1a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M374.33,279.45H289.1a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M374.33,284.91H289.1a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <rect x="288.84" y="220.57" width="85.48" height="31.9" style="fill:#407BFF" />
+          <path d="M385,261.53h0a2.17,2.17,0,0,1-2.17-2.17V247.12A2.17,2.17,0,0,1,385,245h0a2.17,2.17,0,0,1,2.17,2.17v12.24A2.17,2.17,0,0,1,385,261.53Z" style="fill:#C7DCE8" />
+          <path d="M374.33,268.52h-73a1,1,0,1,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M362.12,290.37h-73a1,1,0,0,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M374.33,274H289.1a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M374.33,279.45H289.1a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M374.33,284.91H289.1a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <rect x="288.84" y="220.57" width="85.48" height="31.9" style="fill:#C7DCE8" />
           <polygon points="288.84 247.35 291.17 247.35 291.17 241.55 293.85 241.55 293.85 230.1 297.59 230.1 297.59 237.15 302.73 237.15 302.73 246.52 308.86 246.52 308.86 239.99 313.93 239.99 317.28 236.63 317.28 228.86 319.33 228.86 319.33 239.99 324.49 239.99 324.49 243.95 329.83 243.95 329.83 223.75 331.31 222.27 331.31 227.81 334.72 227.81 334.72 230.3 337.99 233.58 337.99 239.49 342.69 239.49 342.69 234.81 354.95 234.81 354.95 231.32 357.72 231.32 357.72 225.22 358.71 225.22 358.71 234.81 360.27 234.81 363.8 231.28 367.12 231.28 367.12 228.09 368.8 228.09 368.8 231.32 370.97 231.32 370.97 244.54 373.33 244.54 373.33 237.94 374.33 238 374.33 220.57 288.84 220.57 288.84 247.35" style="opacity:0.2;isolation:isolate" />
-          <path d="M374.33,257.52h-23a1,1,0,1,1,0-2h23a1,1,0,1,1,0,2Z" style="fill:#407BFF" />
+          <path d="M374.33,257.52h-23a1,1,0,1,1,0-2h23a1,1,0,1,1,0,2Z" style="fill:#C7DCE8" />
           <path d="M322.7,190.25V293.77L307,309.51H281.45v-116a3.22,3.22,0,0,1,3.21-3.22Z" style="opacity:0.2;isolation:isolate" />
           <path d="M385,261.53h0a2.17,2.17,0,0,1-2.17-2.17V247.12A2.17,2.17,0,0,1,385,245h0a2.17,2.17,0,0,1,2.17,2.17v12.24A2.17,2.17,0,0,1,385,261.53Z" style="fill:#fff;opacity:0.4;isolation:isolate" />
         </g>
         <g id="sdocument-freepik--window-1--inject-2">
-          <path d="M261.74,209.08V334.34L240.88,355.2H158.42a3.22,3.22,0,0,1-3.21-3.22V209.08a3.22,3.22,0,0,1,3.21-3.22h100.1A3.22,3.22,0,0,1,261.74,209.08Z" style="fill:#407BFF" />
+          <path d="M261.74,209.08V334.34L240.88,355.2H158.42a3.22,3.22,0,0,1-3.21-3.22V209.08a3.22,3.22,0,0,1,3.21-3.22h100.1A3.22,3.22,0,0,1,261.74,209.08Z" style="fill:#C7DCE8" />
           <path d="M261.74,214.56V334.35l-20.86,20.86H158.42a3.22,3.22,0,0,1-3.21-3.22V214.56Z" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
           <path d="M259,209.85a1.56,1.56,0,1,1-1.56-1.55A1.55,1.55,0,0,1,259,209.85Z" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
           <path d="M253,209.85a1.56,1.56,0,1,1-1.55-1.55A1.54,1.54,0,0,1,253,209.85Z" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
           <path d="M247.09,209.85a1.56,1.56,0,1,1-1.56-1.55A1.55,1.55,0,0,1,247.09,209.85Z" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
-          <path d="M180.6,224.75H162.86a1,1,0,0,1,0-2H180.6a1,1,0,1,1,0,2Z" style="fill:#407BFF" />
-          <path d="M189,230.21h-26.1a1,1,0,0,1,0-2H189a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M180.89,235.67h-18a1,1,0,0,1,0-2h18a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M248.08,325.14h-73a1,1,0,0,1,0-2h73a1,1,0,1,1,0,2Z" style="fill:#407BFF" />
-          <path d="M208.08,330.6H162.86a1,1,0,0,1,0-2h45.22a1,1,0,1,1,0,2Z" style="fill:#407BFF" />
-          <polygon points="261.74 334.35 240.88 355.21 240.88 334.35 261.74 334.35" style="fill:#407BFF;opacity:0.5" />
+          <path d="M180.6,224.75H162.86a1,1,0,0,1,0-2H180.6a1,1,0,1,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M189,230.21h-26.1a1,1,0,0,1,0-2H189a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M180.89,235.67h-18a1,1,0,0,1,0-2h18a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M248.08,325.14h-73a1,1,0,0,1,0-2h73a1,1,0,1,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M208.08,330.6H162.86a1,1,0,0,1,0-2h45.22a1,1,0,1,1,0,2Z" style="fill:#C7DCE8" />
+          <polygon points="261.74 334.35 240.88 355.21 240.88 334.35 261.74 334.35" style="fill:#C7DCE8;opacity:0.5" />
           <rect x="255.85" y="214.56" width="5.89" height="119.79" style="opacity:0.4;isolation:isolate" />
-          <path d="M258.79,326.15h0a2.17,2.17,0,0,1-2.17-2.17V311.74a2.17,2.17,0,0,1,2.17-2.17h0a2.17,2.17,0,0,1,2.17,2.17V324A2.17,2.17,0,0,1,258.79,326.15Z" style="fill:#407BFF" />
-          <path d="M248.08,224.75H234.35a1,1,0,0,1,0-2h13.73a1,1,0,1,1,0,2Z" style="fill:#407BFF" />
-          <path d="M248.08,230.21H241a1,1,0,0,1,0-2h7.1a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M248.08,250.14h-73a1,1,0,0,1,0-2h73a1,1,0,1,1,0,2Z" style="fill:#407BFF" />
-          <path d="M248.08,255.6H162.86a1,1,0,0,1,0-2h85.22a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M198.08,261.06H162.86a1,1,0,0,1,0-2h35.22a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <rect x="177" y="268.31" width="33.58" height="9" style="fill:#407BFF;opacity:0.7000000000000001" />
-          <rect x="177" y="279.31" width="15.21" height="33.23" style="fill:#407BFF;opacity:0.30000000000000004" />
-          <rect x="212.57" y="279.31" width="17.47" height="33.23" style="fill:#407BFF;opacity:0.30000000000000004" />
-          <rect x="212.57" y="268.31" width="35.51" height="9" style="fill:#407BFF;opacity:0.7000000000000001" />
-          <rect x="232.05" y="279.31" width="16.04" height="33.23" style="fill:#407BFF;opacity:0.30000000000000004" />
-          <rect x="162.86" y="279.31" width="12.14" height="33.23" style="fill:#407BFF;opacity:0.5" />
-          <rect x="162.86" y="268.31" width="12.14" height="9" style="fill:#407BFF" />
-          <rect x="194.21" y="279.31" width="16.36" height="33.23" style="fill:#407BFF;opacity:0.30000000000000004" />
+          <path d="M258.79,326.15h0a2.17,2.17,0,0,1-2.17-2.17V311.74a2.17,2.17,0,0,1,2.17-2.17h0a2.17,2.17,0,0,1,2.17,2.17V324A2.17,2.17,0,0,1,258.79,326.15Z" style="fill:#C7DCE8" />
+          <path d="M248.08,224.75H234.35a1,1,0,0,1,0-2h13.73a1,1,0,1,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M248.08,230.21H241a1,1,0,0,1,0-2h7.1a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M248.08,250.14h-73a1,1,0,0,1,0-2h73a1,1,0,1,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M248.08,255.6H162.86a1,1,0,0,1,0-2h85.22a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M198.08,261.06H162.86a1,1,0,0,1,0-2h35.22a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <rect x="177" y="268.31" width="33.58" height="9" style="fill:#C7DCE8;opacity:0.7000000000000001" />
+          <rect x="177" y="279.31" width="15.21" height="33.23" style="fill:#C7DCE8;opacity:0.30000000000000004" />
+          <rect x="212.57" y="279.31" width="17.47" height="33.23" style="fill:#C7DCE8;opacity:0.30000000000000004" />
+          <rect x="212.57" y="268.31" width="35.51" height="9" style="fill:#C7DCE8;opacity:0.7000000000000001" />
+          <rect x="232.05" y="279.31" width="16.04" height="33.23" style="fill:#C7DCE8;opacity:0.30000000000000004" />
+          <rect x="162.86" y="279.31" width="12.14" height="33.23" style="fill:#C7DCE8;opacity:0.5" />
+          <rect x="162.86" y="268.31" width="12.14" height="9" style="fill:#C7DCE8" />
+          <rect x="194.21" y="279.31" width="16.36" height="33.23" style="fill:#C7DCE8;opacity:0.30000000000000004" />
           <path d="M258.79,326.15h0a2.17,2.17,0,0,1-2.17-2.17V311.74a2.17,2.17,0,0,1,2.17-2.17h0a2.17,2.17,0,0,1,2.17,2.17V324A2.17,2.17,0,0,1,258.79,326.15Z" style="fill:#fff;opacity:0.4;isolation:isolate" />
           <path d="M261.74,209.08v104.2H201.41a3.22,3.22,0,0,1-3.21-3.22V205.86h60.32A3.22,3.22,0,0,1,261.74,209.08Z" style="opacity:0.2;isolation:isolate" />
         </g>
         <g id="sdocument-freepik--window-2--inject-2">
-          <path d="M314.71,152.3V277.56l-20.86,20.86H211.39a3.22,3.22,0,0,1-3.21-3.22V152.3a3.22,3.22,0,0,1,3.21-3.22h100.1A3.22,3.22,0,0,1,314.71,152.3Z" style="fill:#407BFF" />
+          <path d="M314.71,152.3V277.56l-20.86,20.86H211.39a3.22,3.22,0,0,1-3.21-3.22V152.3a3.22,3.22,0,0,1,3.21-3.22h100.1A3.22,3.22,0,0,1,314.71,152.3Z" style="fill:#C7DCE8" />
           <path d="M314.71,157.77V277.56l-20.86,20.86H211.39a3.22,3.22,0,0,1-3.21-3.22V157.77Z" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
           <circle cx="310.37" cy="153.06" r="1.55" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
           <circle cx="304.43" cy="153.06" r="1.55" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
           <path d="M300.05,153.06a1.56,1.56,0,1,1-1.55-1.55A1.54,1.54,0,0,1,300.05,153.06Z" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
-          <path d="M268.62,168H248.25a1,1,0,0,1,0-2h20.37a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M277,173.42h-37.1a1,1,0,0,1,0-2H277a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M268.92,178.89H248a1,1,0,0,1,0-2h21a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M301.05,193.35H228a1,1,0,0,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M288.84,215.2h-73a1,1,0,0,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M301.05,198.81H215.82a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M301.05,204.28H215.82a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M301.05,209.74H215.82a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M301.05,248.35H228a1,1,0,0,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M288.84,270.2h-73a1,1,0,0,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M301.05,253.81H215.82a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M301.05,259.28H215.82a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M301.05,264.74H215.82a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <rect x="290.82" y="165.76" width="10.23" height="13.62" style="fill:#407BFF" />
-          <circle cx="221.5" cy="171.43" r="5.67" style="fill:#407BFF" />
-          <path d="M215.5,222.35a1.2,1.2,0,0,0,2.39,0,1.2,1.2,0,1,0-2.39,0Z" style="fill:#407BFF" />
-          <path d="M215.5,227.81a1.2,1.2,0,1,0,1.19-1.19A1.19,1.19,0,0,0,215.5,227.81Z" style="fill:#407BFF" />
-          <path d="M215.5,233.28a1.2,1.2,0,0,0,2.39,0,1.2,1.2,0,1,0-2.39,0Z" style="fill:#407BFF" />
-          <path d="M215.5,238.74a1.2,1.2,0,0,0,2.39,0,1.2,1.2,0,1,0-2.39,0Z" style="fill:#407BFF" />
-          <path d="M233.84,223.35h-13a1,1,0,0,1,0-2h13a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M246.05,228.81H220.82a1,1,0,0,1,0-2h25.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M231.05,234.28H220.82a1,1,0,0,1,0-2h10.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <path d="M242.05,239.74H220.82a1,1,0,0,1,0-2h21.23a1,1,0,0,1,0,2Z" style="fill:#407BFF" />
-          <polygon points="314.71 277.56 293.85 298.42 293.85 277.56 314.71 277.56" style="fill:#407BFF;opacity:0.5" />
+          <path d="M268.62,168H248.25a1,1,0,0,1,0-2h20.37a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M277,173.42h-37.1a1,1,0,0,1,0-2H277a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M268.92,178.89H248a1,1,0,0,1,0-2h21a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M301.05,193.35H228a1,1,0,0,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M288.84,215.2h-73a1,1,0,0,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M301.05,198.81H215.82a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M301.05,204.28H215.82a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M301.05,209.74H215.82a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M301.05,248.35H228a1,1,0,0,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M288.84,270.2h-73a1,1,0,0,1,0-2h73a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M301.05,253.81H215.82a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M301.05,259.28H215.82a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M301.05,264.74H215.82a1,1,0,0,1,0-2h85.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <rect x="290.82" y="165.76" width="10.23" height="13.62" style="fill:#C7DCE8" />
+          <circle cx="221.5" cy="171.43" r="5.67" style="fill:#C7DCE8" />
+          <path d="M215.5,222.35a1.2,1.2,0,0,0,2.39,0,1.2,1.2,0,1,0-2.39,0Z" style="fill:#C7DCE8" />
+          <path d="M215.5,227.81a1.2,1.2,0,1,0,1.19-1.19A1.19,1.19,0,0,0,215.5,227.81Z" style="fill:#C7DCE8" />
+          <path d="M215.5,233.28a1.2,1.2,0,0,0,2.39,0,1.2,1.2,0,1,0-2.39,0Z" style="fill:#C7DCE8" />
+          <path d="M215.5,238.74a1.2,1.2,0,0,0,2.39,0,1.2,1.2,0,1,0-2.39,0Z" style="fill:#C7DCE8" />
+          <path d="M233.84,223.35h-13a1,1,0,0,1,0-2h13a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M246.05,228.81H220.82a1,1,0,0,1,0-2h25.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M231.05,234.28H220.82a1,1,0,0,1,0-2h10.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <path d="M242.05,239.74H220.82a1,1,0,0,1,0-2h21.23a1,1,0,0,1,0,2Z" style="fill:#C7DCE8" />
+          <polygon points="314.71 277.56 293.85 298.42 293.85 277.56 314.71 277.56" style="fill:#C7DCE8;opacity:0.5" />
           <polygon points="301.05 165.76 290.82 179.38 301.05 179.38 301.05 165.76" style="opacity:0.2;isolation:isolate" />
           <rect x="218.18" y="168.12" width="6.63" height="6.63" style="opacity:0.2;isolation:isolate" />
           <rect x="308.81" y="157.77" width="5.89" height="119.79" style="opacity:0.4;isolation:isolate" />
-          <path d="M311.76,180.36h0a2.17,2.17,0,0,1-2.17-2.17V166a2.17,2.17,0,0,1,2.17-2.17h0a2.17,2.17,0,0,1,2.17,2.17v12.24A2.17,2.17,0,0,1,311.76,180.36Z" style="fill:#407BFF" />
+          <path d="M311.76,180.36h0a2.17,2.17,0,0,1-2.17-2.17V166a2.17,2.17,0,0,1,2.17-2.17h0a2.17,2.17,0,0,1,2.17,2.17v12.24A2.17,2.17,0,0,1,311.76,180.36Z" style="fill:#C7DCE8" />
           <path d="M311.76,180.36h0a2.17,2.17,0,0,1-2.17-2.17V166a2.17,2.17,0,0,1,2.17-2.17h0a2.17,2.17,0,0,1,2.17,2.17v12.24A2.17,2.17,0,0,1,311.76,180.36Z" style="fill:#fff;opacity:0.4;isolation:isolate" />
         </g>
         <g id="sdocument-freepik--speech-bubble--inject-2">
-          <path d="M83.83,208.93h34.92a5.07,5.07,0,0,1,5.06,5.07v33.94a5.06,5.06,0,0,1-5.06,5.06H104.57l1.53,10.23-7-10.23H83.83a5.05,5.05,0,0,1-5.06-5.06V214A5.06,5.06,0,0,1,83.83,208.93Z" style="fill:#407BFF" />
+          <path d="M83.83,208.93h34.92a5.07,5.07,0,0,1,5.06,5.07v33.94a5.06,5.06,0,0,1-5.06,5.06H104.57l1.53,10.23-7-10.23H83.83a5.05,5.05,0,0,1-5.06-5.06V214A5.06,5.06,0,0,1,83.83,208.93Z" style="fill:#C7DCE8" />
           <path d="M83.83,208.93h34.92a5.07,5.07,0,0,1,5.06,5.07v33.94a5.06,5.06,0,0,1-5.06,5.06H104.57l1.53,10.23-7-10.23H83.83a5.05,5.05,0,0,1-5.06-5.06V214A5.06,5.06,0,0,1,83.83,208.93Z" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
           <path d="M98.41,223.91v2.71l1.4.13a7.08,7.08,0,0,0,1,2.5l-.89,1.08,1.91,1.91,1.09-.89a7.2,7.2,0,0,0,2.5,1l.13,1.39h2.7l.14-1.39a7.37,7.37,0,0,0,2.5-1l1.08.89,1.91-1.91-.89-1.08a7.28,7.28,0,0,0,1-2.5l1.39-.13v-2.71l-1.39-.13a7.28,7.28,0,0,0-1-2.5l.89-1.08L112,218.28l-1.08.9a7.37,7.37,0,0,0-2.5-1l-.14-1.4h-2.7l-.13,1.4a7.2,7.2,0,0,0-2.5,1l-1.09-.9L100,220.2l.89,1.08a7.08,7.08,0,0,0-1,2.5Zm8.52-2.31a3.67,3.67,0,1,1-3.66,3.66A3.67,3.67,0,0,1,106.93,221.6Z" style="fill:#f5f5f5" />
           <path d="M100.16,243.66a5.85,5.85,0,0,0,2-.81l.85.7,1.5-1.5-.7-.85a5.85,5.85,0,0,0,.81-2l1.09-.1V237l-1.09-.1a5.68,5.68,0,0,0-.81-2l.7-.85-1.5-1.5-.85.7a5.47,5.47,0,0,0-2-.81l-.1-1.1H97.94l-.11,1.1a5.47,5.47,0,0,0-2,.81l-.84-.7-1.5,1.5.7.85a5.51,5.51,0,0,0-.82,2l-1.09.1v2.12l1.09.1a5.67,5.67,0,0,0,.82,2l-.7.85,1.5,1.5.84-.7a5.85,5.85,0,0,0,2,.81l.11,1.09h2.12Zm-4-5.58A2.88,2.88,0,1,1,99,241,2.87,2.87,0,0,1,96.12,238.08Z" style="fill:#f5f5f5" />
@@ -184,18 +184,18 @@
           <path d="M141.36,333.12s2.46,22.14,3.26,24.78,12.07,16.74,12.07,16.74l-3.19,1.67s-12-12.34-13.91-16-4.77-22.76-4.77-22.76Z" style="fill:#ebb376" />
           <path d="M139.11,323.26c4.15,2.2,5.51,32.93,5.51,32.93l2.1,3.23L140.34,364a57.34,57.34,0,0,1-4-7.92c-1.27-3.42-4.28-20.3-4.28-20.3Z" style="fill:#263238" />
           <path d="M139.11,323.26c4.15,2.2,5.51,32.93,5.51,32.93l2.1,3.23L140.34,364a57.34,57.34,0,0,1-4-7.92c-1.27-3.42-4.28-20.3-4.28-20.3Z" style="fill:#fff;opacity:0.1;isolation:isolate" />
-          <polygon points="139.4 363.97 146.72 358.17 148.29 361.46 141.54 366.27 139.4 363.97" style="fill:#407BFF" />
+          <polygon points="139.4 363.97 146.72 358.17 148.29 361.46 141.54 366.27 139.4 363.97" style="fill:#C7DCE8" />
           <polygon points="139.4 363.97 146.72 358.17 148.29 361.46 141.54 366.27 139.4 363.97" style="fill:#fff;opacity:0.4;isolation:isolate" />
-          <path d="M122.75,362.88l7.48,11.83c14.83-3.45,62.36-10.7,68.19,5.61,7.26,20.26-45.17,36.42-74.18,37.41S71.94,402.2,90.29,359.9Z" style="fill:#407BFF" />
+          <path d="M122.75,362.88l7.48,11.83c14.83-3.45,62.36-10.7,68.19,5.61,7.26,20.26-45.17,36.42-74.18,37.41S71.94,402.2,90.29,359.9Z" style="fill:#C7DCE8" />
           <path d="M122.75,362.88l7.48,11.83c14.83-3.45,62.36-10.7,68.19,5.61,7.26,20.26-45.17,36.42-74.18,37.41S71.94,402.2,90.29,359.9Z" style="opacity:0.2;isolation:isolate" />
-          <path d="M190,409a.2.2,0,0,1-.21,0,.15.15,0,0,1-.05-.18c.09-.33,1.05-3.12,2-3.41a.6.6,0,0,1,.58.17,1,1,0,0,1,.35.94,2.63,2.63,0,0,1-.91,1.31A11.21,11.21,0,0,1,190,409Zm.25-.54a4.18,4.18,0,0,0,2.07-2,.64.64,0,0,0-.25-.64.22.22,0,0,0-.23-.07,1,1,0,0,0-.22.13A8.17,8.17,0,0,0,190.27,408.43Z" style="fill:#407BFF" />
-          <path d="M190,409a.14.14,0,0,1-.18-.05c-.09-.08-1.43-1.77-1.21-2.91a1.06,1.06,0,0,1,.46-.7.62.62,0,0,1,.77-.07c.71.49.62,2.76.28,3.61l0,.09Zm-.76-3.31a.71.71,0,0,0-.23.4,3.93,3.93,0,0,0,.89,2.33c.22-1,.15-2.55-.26-2.84,0,0-.13-.09-.34.06l-.06.05Z" style="fill:#407BFF" />
-          <path d="M139,413.72a.18.18,0,0,1,.19-.09.15.15,0,0,1,.13.13c.07.33.58,3.24-.13,4a.56.56,0,0,1-.58.13,1,1,0,0,1-.76-.65,2.59,2.59,0,0,1,.16-1.58A11.05,11.05,0,0,1,139,413.72Zm0,.59a4.18,4.18,0,0,0-.85,2.74.64.64,0,0,0,.53.44.19.19,0,0,0,.23-.05.61.61,0,0,0,.13-.22A8.13,8.13,0,0,0,139.06,414.31Z" style="fill:#407BFF" />
+          <path d="M190,409a.2.2,0,0,1-.21,0,.15.15,0,0,1-.05-.18c.09-.33,1.05-3.12,2-3.41a.6.6,0,0,1,.58.17,1,1,0,0,1,.35.94,2.63,2.63,0,0,1-.91,1.31A11.21,11.21,0,0,1,190,409Zm.25-.54a4.18,4.18,0,0,0,2.07-2,.64.64,0,0,0-.25-.64.22.22,0,0,0-.23-.07,1,1,0,0,0-.22.13A8.17,8.17,0,0,0,190.27,408.43Z" style="fill:#C7DCE8" />
+          <path d="M190,409a.14.14,0,0,1-.18-.05c-.09-.08-1.43-1.77-1.21-2.91a1.06,1.06,0,0,1,.46-.7.62.62,0,0,1,.77-.07c.71.49.62,2.76.28,3.61l0,.09Zm-.76-3.31a.71.71,0,0,0-.23.4,3.93,3.93,0,0,0,.89,2.33c.22-1,.15-2.55-.26-2.84,0,0-.13-.09-.34.06l-.06.05Z" style="fill:#C7DCE8" />
+          <path d="M139,413.72a.18.18,0,0,1,.19-.09.15.15,0,0,1,.13.13c.07.33.58,3.24-.13,4a.56.56,0,0,1-.58.13,1,1,0,0,1-.76-.65,2.59,2.59,0,0,1,.16-1.58A11.05,11.05,0,0,1,139,413.72Zm0,.59a4.18,4.18,0,0,0-.85,2.74.64.64,0,0,0,.53.44.19.19,0,0,0,.23-.05.61.61,0,0,0,.13-.22A8.13,8.13,0,0,0,139.06,414.31Z" style="fill:#C7DCE8" />
           <polygon points="158.01 399.04 146.07 403.29 140.34 405.33 141.81 411.61 147.36 410.42 160.92 407.53 158.01 399.04" style="fill:#ebb376" />
           <path d="M143.37,411.9l-1-7.4a.74.74,0,0,0-.86-.63l-3.65.61s-5,.47-6,1.74c-2.89,3.73-1.09,20.15.84,20.73.7.21,1.44-.75,1.75-1.42,1-2.12,2.69-7.65,3.52-9.41,1-2.05,3.64-3.05,4.84-3.41A.74.74,0,0,0,143.37,411.9Z" style="fill:#263238" />
-          <path d="M139.05,413.66a.17.17,0,0,1,.18,0c.12,0,2.11.86,2.47,2a1.11,1.11,0,0,1-.07.84.63.63,0,0,1-.64.44c-.85-.09-1.88-2.12-2-3l0-.09A.18.18,0,0,1,139.05,413.66Zm2.27,2.54a.76.76,0,0,0,0-.47c-.23-.7-1.34-1.32-1.91-1.6.28.95,1.11,2.31,1.61,2.36,0,0,.15,0,.26-.21l0-.08Z" style="fill:#407BFF" />
+          <path d="M139.05,413.66a.17.17,0,0,1,.18,0c.12,0,2.11.86,2.47,2a1.11,1.11,0,0,1-.07.84.63.63,0,0,1-.64.44c-.85-.09-1.88-2.12-2-3l0-.09A.18.18,0,0,1,139.05,413.66Zm2.27,2.54a.76.76,0,0,0,0-.47c-.23-.7-1.34-1.32-1.91-1.6.28.95,1.11,2.31,1.61,2.36,0,0,.15,0,.26-.21l0-.08Z" style="fill:#C7DCE8" />
           <polygon points="158.01 399.04 146.07 403.29 147.36 410.42 160.92 407.53 158.01 399.04" style="opacity:0.2;isolation:isolate" />
-          <polygon points="149.47 411.5 152.91 411.74 150.61 399.93 146.72 402.09 149.47 411.5" style="fill:#407BFF" />
+          <polygon points="149.47 411.5 152.91 411.74 150.61 399.93 146.72 402.09 149.47 411.5" style="fill:#C7DCE8" />
           <polygon points="149.47 411.5 152.91 411.74 150.61 399.93 146.72 402.09 149.47 411.5" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
           <path d="M99.68,365.6l17.88,19.83s19.77-.44,43.77,11.29c0,0,25.75-10.64,28.12-19.48,3.1-11.58-59.22-2.53-59.22-2.53Z" style="opacity:0.2;isolation:isolate" />
           <path d="M183.54,379.6v2.94c0,.75-.89,1.06-1.63,1.06H123.2c-.75,0-1.66-.31-1.66-1.06V379.6Z" style="fill:#263238" />
@@ -207,14 +207,14 @@
           <polygon points="166.3 412.62 178.8 414.68 184.8 415.67 186.55 409.47 181.12 407.81 167.86 403.78 166.3 412.62" style="fill:#ebb376" />
           <path d="M185.33,408.45l-2.7,7a.73.73,0,0,0,.44,1l3.49,1.23s4.57,2,6.05,1.36c4.33-1.86,10.7-17.11,9.3-18.54-.51-.53-1.63,0-2.22.39-1.88,1.38-6.06,5.4-7.63,6.53-1.85,1.32-4.67.91-5.89.65A.72.72,0,0,0,185.33,408.45Z" style="fill:#263238" />
           <polygon points="166.3 412.62 178.8 414.68 181.12 407.81 167.86 403.78 166.3 412.62" style="opacity:0.2;isolation:isolate" />
-          <path d="M179,406.52s-51-28.66-68.56-27.84-20.13,16.32-12.87,26,20.66,12.06,20.66,12.06-9.13-12.89-7.81-16.52,6.48,1.44,6.48,1.44S148.94,412,177,414.42Z" style="fill:#407BFF" />
-          <polygon points="179.79 405.73 176.91 403.79 173.2 415.18 177.65 415.18 179.79 405.73" style="fill:#407BFF" />
+          <path d="M179,406.52s-51-28.66-68.56-27.84-20.13,16.32-12.87,26,20.66,12.06,20.66,12.06-9.13-12.89-7.81-16.52,6.48,1.44,6.48,1.44S148.94,412,177,414.42Z" style="fill:#C7DCE8" />
+          <polygon points="179.79 405.73 176.91 403.79 173.2 415.18 177.65 415.18 179.79 405.73" style="fill:#C7DCE8" />
           <polygon points="179.79 405.73 176.91 403.79 173.2 415.18 177.65 415.18 179.79 405.73" style="fill:#fff;opacity:0.6000000000000001;isolation:isolate" />
           <path d="M90.29,359.9l32.47,3s5.09-10.54,9-14.65,7.36-25,7.36-25a69.34,69.34,0,0,0-8.14-3.32,80.68,80.68,0,0,0-24.84-4.18H106c-2.42,0-3.82.12-3.82.12a6.9,6.9,0,0,0-2.31,2.63c-3.48,6-6.25,20-7.89,30.05C90.87,355.05,90.29,359.9,90.29,359.9Z" style="fill:#263238" />
           <path d="M91.93,348.56c7.16-3.28,16.93-8.83,16.42-14.46-.55-6.18-5.56-12.4-8.53-15.59C96.34,324.51,93.57,338.51,91.93,348.56Z" style="opacity:0.2;isolation:isolate" />
           <path d="M107.72,315.79s3.7,12.18,13.82,13.5,11.8-8.5,11.8-8.5S120.31,313.64,107.72,315.79Z" style="fill:#263238" />
           <path d="M107.72,315.79s3.7,12.18,13.82,13.5,11.8-8.5,11.8-8.5S120.31,313.64,107.72,315.79Z" style="fill:#fff;opacity:0.1;isolation:isolate" />
-          <path d="M109.84,316.13s4.77,11.28,13.37,11.28,8.87-6.33,8.87-6.33S123.48,315.44,109.84,316.13Z" style="fill:#407BFF" />
+          <path d="M109.84,316.13s4.77,11.28,13.37,11.28,8.87-6.33,8.87-6.33S123.48,315.44,109.84,316.13Z" style="fill:#C7DCE8" />
           <path d="M109.84,316.13s4.77,11.28,13.37,11.28,8.87-6.33,8.87-6.33S123.48,315.44,109.84,316.13Z" style="fill:#fff;opacity:0.4;isolation:isolate" />
           <path d="M125.41,317.89c.06,2,1.21,2.5,1.21,2.5a4.1,4.1,0,0,1-4.45,4.73c-6.37-.65-8.38-8.32-8.38-8.32,4.63-1.84,5.67-6.95,5.87-10a16.8,16.8,0,0,0,0-2.38l8.66,5.45a30.32,30.32,0,0,0-1.93,3.79A10.84,10.84,0,0,0,125.41,317.89Z" style="fill:#ebb376" />
           <path d="M127.79,309.2a31.44,31.44,0,0,0-1.54,4,10.74,10.74,0,0,0-.54,4.29c-4.87.38-6.81-10.37-6.81-10.37l0-.07a16.26,16.26,0,0,0-.24-2.37Z" style="opacity:0.2;isolation:isolate" />
@@ -237,7 +237,7 @@
           <path d="M106,326.82S107,348.2,108.81,353s20.69,22.48,20.69,22.48,5.27-1.17,6.14-.83,5.9,5,5.9,5H127l-1.27-2.24s-19.54-14.48-21.69-17.93c-1.59-2.55-6.7-28.52-6.7-28.52Z" style="fill:#ebb376" />
           <path d="M102.13,315.88c3.39-1.76,5,3.91,7.07,15.38a120.63,120.63,0,0,1,1.69,21.95l2.9,5.15-7.32,6.74a31.42,31.42,0,0,1-7.71-11.89C96.5,346.31,90.27,322.07,102.13,315.88Z" style="fill:#263238" />
           <path d="M102.13,315.88c3.39-1.76,5,3.91,7.07,15.38a120.63,120.63,0,0,1,1.69,21.95l2.9,5.15-7.32,6.74a31.42,31.42,0,0,1-7.71-11.89C96.5,346.31,90.27,322.07,102.13,315.88Z" style="fill:#fff;opacity:0.1;isolation:isolate" />
-          <polygon points="104.56 365.1 113.79 356.85 115.97 359.9 107.72 368 104.56 365.1" style="fill:#407BFF" />
+          <polygon points="104.56 365.1 113.79 356.85 115.97 359.9 107.72 368 104.56 365.1" style="fill:#C7DCE8" />
           <polygon points="104.56 365.1 113.79 356.85 115.97 359.9 107.72 368 104.56 365.1" style="fill:#fff;opacity:0.4;isolation:isolate" />
         </g>
       </svg>
@@ -252,87 +252,74 @@
       </text>
       <rect x="418" y="438" width="93" height="7" fill="#F2D98D" rx="4" />
       <g id="scene05-article-card-9" role="group" data-sequence="1" aria-label="Pasal 9: Scientific knowledge">
-        <rect x="76" y="479" width="908" height="148" fill="#C7DCE8" rx="18" opacity="0.45" />
-        <rect x="68" y="474" width="908" height="148" fill="#F8F3EA" rx="18" stroke="#C7DCE8" stroke-width="2" />
-        <rect x="68" y="474" width="12" height="148" fill="#A83F55" rx="6" />
-        <text x="115" y="516" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="700" text-anchor="start" letter-spacing="1.4">
-          <tspan x="115" dy="0">PASAL</tspan>
+        <rect x="76" y="481" width="900" height="196" fill="#C7DCE8" rx="18" opacity="0.65" />
+        <rect x="68" y="474" width="900" height="196" fill="#351E2A" rx="18" stroke="#C7DCE8" stroke-width="2" />
+        <rect x="68" y="474" width="10" height="196" fill="#A83F55" rx="5" />
+        <text x="106" y="523" fill="#F2D98D" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="700" text-anchor="start" letter-spacing="1.2">
+          <tspan x="106" dy="0">PASAL 9</tspan>
         </text>
-        <text x="115" y="582" fill="#351E2A" font-family="Space Grotesk, sans-serif" font-size="52" font-weight="700" text-anchor="start" letter-spacing="0">
-          <tspan x="115" dy="0">09</tspan>
+        <text x="108" y="604" fill="#F2D98D" font-family="Space Grotesk, sans-serif" font-size="69" font-weight="700" text-anchor="start" letter-spacing="0">
+          <tspan x="108" dy="0">09</tspan>
         </text>
-        <text x="215" y="530" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">
-          <tspan x="215" dy="0">Scientific knowledge</tspan>
+        <text x="246" y="557" fill="#F8F3EA" font-family="Space Grotesk, sans-serif" font-size="32" font-weight="700">Scientific knowledge</text>
+        <text x="246" y="599" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0">
+          <tspan x="246" dy="0">Keputusan berlandaskan pengetahuan ilmiah dan sikap profesional</tspan>
+          <tspan x="246" dy="18.75">yang telah teruji.</tspan>
         </text>
-        <text x="215" y="570" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0">
-          <tspan x="215" dy="0">Keputusan berlandaskan pengetahuan ilmiah dan sikap profesional.</tspan>
-        </text>
-        <path d="M886,525 Q906,516 914,529 L914,571 Q904,559 886,566 Z" fill="#C7DCE8" stroke="#351E2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-        <path d="M942,525 Q922,516 914,529 L914,571 Q924,559 942,566 Z" fill="#F8F3EA" stroke="#351E2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-        <line x1="914" y1="529" x2="914" y2="571" stroke="#A83F55" stroke-width="3" stroke-linecap="round" />
+        <path d="M866,553 Q886,544 894,557 L894,599 Q884,587 866,594 Z" fill="#C7DCE8" stroke="#F8F3EA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M922,553 Q902,544 894,557 L894,599 Q904,587 922,594 Z" fill="#F8F3EA" stroke="#F8F3EA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        <line x1="894" y1="557" x2="894" y2="599" stroke="#A83F55" stroke-width="3" stroke-linecap="round" />
       </g>
       <g id="scene05-article-card-15" role="group" data-sequence="2" aria-label="Pasal 15: Avoid harmful impacts">
-        <rect x="76" y="643" width="908" height="148" fill="#C7DCE8" rx="18" opacity="0.45" />
-        <rect x="68" y="638" width="908" height="148" fill="#F8F3EA" rx="18" stroke="#C7DCE8" stroke-width="2" />
-        <rect x="68" y="638" width="12" height="148" fill="#A83F55" rx="6" />
-        <text x="115" y="680" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="700" text-anchor="start" letter-spacing="1.4">
-          <tspan x="115" dy="0">PASAL</tspan>
+        <rect x="76" y="703" width="432" height="172" fill="#C7DCE8" rx="18" opacity="0.65" />
+        <rect x="68" y="696" width="432" height="172" fill="#F8F3EA" rx="18" stroke="#C7DCE8" stroke-width="2" />
+        <rect x="68" y="696" width="10" height="172" fill="#A83F55" rx="5" />
+        <text x="96" y="731" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="700" text-anchor="start" letter-spacing="1.3">
+          <tspan x="96" dy="0">PASAL 15</tspan>
         </text>
-        <text x="115" y="746" fill="#351E2A" font-family="Space Grotesk, sans-serif" font-size="52" font-weight="700" text-anchor="start" letter-spacing="0">
-          <tspan x="115" dy="0">15</tspan>
+        <text x="96" y="769" fill="#351E2A" font-family="Space Grotesk, sans-serif" font-size="20" font-weight="700">Avoid harmful impacts</text>
+        <text x="96" y="807" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start" letter-spacing="0">
+          <tspan x="96" dy="0">Pertimbangkan dampak informasi</tspan>
+          <tspan x="96" dy="16.25">terhadap orang lain.</tspan>
         </text>
-        <text x="215" y="694" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">
-          <tspan x="215" dy="0">Avoid harmful impacts</tspan>
-        </text>
-        <text x="215" y="734" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0">
-          <tspan x="215" dy="0">Pertimbangkan dampak informasi terhadap orang lain.</tspan>
-        </text>
-        <path d="M914,681 L941,692 L937,719 Q930,736 914,744 Q898,736 891,719 L887,692 Z" fill="#A8B5A0" stroke="#351E2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-        <path d="M902,712 L911,721 L928,702" fill="none" stroke="#351E2A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M450,752 L477,763 L473,790 Q466,807 450,815 Q434,807 427,790 L423,763 Z" fill="#A8B5A0" stroke="#351E2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M438,783 L447,792 L464,773" fill="none" stroke="#351E2A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
       </g>
       <g id="scene05-article-card-28" role="group" data-sequence="3" aria-label="Pasal 28: Responsible public statements">
-        <rect x="76" y="807" width="908" height="148" fill="#C7DCE8" rx="18" opacity="0.45" />
-        <rect x="68" y="802" width="908" height="148" fill="#F8F3EA" rx="18" stroke="#C7DCE8" stroke-width="2" />
-        <rect x="68" y="802" width="12" height="148" fill="#A83F55" rx="6" />
-        <text x="115" y="844" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="700" text-anchor="start" letter-spacing="1.4">
-          <tspan x="115" dy="0">PASAL</tspan>
+        <rect x="534" y="703" width="442" height="172" fill="#C7DCE8" rx="18" opacity="0.65" />
+        <rect x="526" y="696" width="442" height="172" fill="#F8F3EA" rx="18" stroke="#C7DCE8" stroke-width="2" />
+        <rect x="526" y="696" width="10" height="172" fill="#A83F55" rx="5" />
+        <text x="554" y="731" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="700" text-anchor="start" letter-spacing="1.3">
+          <tspan x="554" dy="0">PASAL 28</tspan>
         </text>
-        <text x="115" y="910" fill="#351E2A" font-family="Space Grotesk, sans-serif" font-size="52" font-weight="700" text-anchor="start" letter-spacing="0">
-          <tspan x="115" dy="0">28</tspan>
+        <text x="554" y="769" fill="#351E2A" font-family="Space Grotesk, sans-serif" font-size="20" font-weight="700">Responsible public statements</text>
+        <text x="554" y="807" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="13" font-weight="400" text-anchor="start" letter-spacing="0">
+          <tspan x="554" dy="0">Bijaksana, jujur, teliti, dan hati-hati;</tspan>
+          <tspan x="554" dy="16.25">berpedoman pada dasar ilmiah.</tspan>
         </text>
-        <text x="215" y="858" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">
-          <tspan x="215" dy="0">Responsible public statements</tspan>
-        </text>
-        <text x="215" y="898" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0">
-          <tspan x="215" dy="0">Sampaikan dengan bijaksana, jujur, teliti, dan hati-hati.</tspan>
-        </text>
-        <rect x="884" y="850" width="60" height="47" fill="#C7DCE8" rx="8" stroke="#351E2A" stroke-width="3" />
-        <circle cx="900" cy="873" r="3" fill="#A83F55" />
-        <circle cx="914" cy="873" r="3" fill="#A83F55" />
-        <circle cx="928" cy="873" r="3" fill="#A83F55" />
-        <path d="M926,897 L918,907 L916,897" fill="#C7DCE8" stroke="#351E2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        <rect x="888" y="757" width="60" height="47" fill="#C7DCE8" rx="8" stroke="#351E2A" stroke-width="3" />
+        <circle cx="904" cy="780" r="3" fill="#A83F55" />
+        <circle cx="918" cy="780" r="3" fill="#A83F55" />
+        <circle cx="932" cy="780" r="3" fill="#A83F55" />
+        <path d="M930,804 L922,814 L920,804" fill="#C7DCE8" stroke="#351E2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
       </g>
       <g id="scene05-article-card-31" role="group" data-sequence="4" aria-label="Pasal 31: Responsible communication through media">
-        <rect x="76" y="971" width="908" height="148" fill="#C7DCE8" rx="18" opacity="0.45" />
-        <rect x="68" y="966" width="908" height="148" fill="#F8F3EA" rx="18" stroke="#C7DCE8" stroke-width="2" />
-        <rect x="68" y="966" width="12" height="148" fill="#A83F55" rx="6" />
-        <text x="115" y="1008" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="700" text-anchor="start" letter-spacing="1.4">
-          <tspan x="115" dy="0">PASAL</tspan>
+        <rect x="76" y="901" width="900" height="196" fill="#C7DCE8" rx="18" opacity="0.65" />
+        <rect x="68" y="894" width="900" height="196" fill="#F8F3EA" rx="18" stroke="#C7DCE8" stroke-width="2" />
+        <rect x="68" y="894" width="10" height="196" fill="#A83F55" rx="5" />
+        <text x="96" y="929" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="700" text-anchor="start" letter-spacing="1.3">
+          <tspan x="96" dy="0">PASAL 31</tspan>
         </text>
-        <text x="115" y="1074" fill="#351E2A" font-family="Space Grotesk, sans-serif" font-size="52" font-weight="700" text-anchor="start" letter-spacing="0">
-          <tspan x="115" dy="0">31</tspan>
+        <text x="96" y="967" fill="#351E2A" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="700">Responsible communication through media</text>
+        <text x="96" y="1005" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0">
+          <tspan x="96" dy="0">Selaras dengan kode etik dan</tspan>
+          <tspan x="96" dy="18.75">praktik psikologi yang tepat.</tspan>
         </text>
-        <text x="215" y="1022" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">
-          <tspan x="215" dy="0">Responsible communication through media</tspan>
-        </text>
-        <text x="215" y="1062" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0">
-          <tspan x="215" dy="0">Selaras dengan kode etik dan praktik psikologi yang tepat.</tspan>
-        </text>
-        <rect x="889" y="1008" width="50" height="63" fill="#F8F3EA" rx="5" stroke="#351E2A" stroke-width="3" />
-        <rect x="901" y="1019" width="26" height="4" fill="#F2D98D" rx="2" />
-        <line x1="901" y1="1032" x2="927" y2="1032" stroke="#A83F55" stroke-width="3" stroke-linecap="round" />
-        <line x1="901" y1="1044" x2="927" y2="1044" stroke="#351E2A" stroke-width="2" stroke-linecap="round" />
-        <line x1="901" y1="1055" x2="921" y2="1055" stroke="#351E2A" stroke-width="2" stroke-linecap="round" />
+        <rect x="893" y="949" width="50" height="63" fill="#F8F3EA" rx="5" stroke="#351E2A" stroke-width="3" />
+        <rect x="905" y="960" width="26" height="4" fill="#F2D98D" rx="2" />
+        <line x1="905" y1="973" x2="931" y2="973" stroke="#A83F55" stroke-width="3" stroke-linecap="round" />
+        <line x1="905" y1="985" x2="931" y2="985" stroke="#351E2A" stroke-width="2" stroke-linecap="round" />
+        <line x1="905" y1="996" x2="925" y2="996" stroke="#351E2A" stroke-width="2" stroke-linecap="round" />
       </g>
     </g>
   </g>

@@ -59,8 +59,8 @@ PALETTE = [PLUM, SAGE, TERRACOTTA, MUSTARD, PEACH, CREAM, ESPRESSO]
 PALETTE_NAMES = ["deep plum", "sage", "terracotta", "mustard", "peach", "cream", "espresso"]
 
 # Current art direction: Cherry Cola Editorial. Legacy constants above stay
-# available to source-illustration recolor maps; authored composition layers
-# are converted in add(), which keeps imported Storyset art untouched.
+# available to scene-specific source maps; authored composition layers and
+# default Storyset blues are converted to the current editorial palette.
 BLACK_CHERRY = "#351E2A"
 CHERRY_RED = "#A83F55"
 BUTTER_YELLOW = "#F2D98D"
@@ -82,6 +82,9 @@ EDITORIAL_COLOR_MAP = {
 EDITORIAL_COLOR_MAP = {old.lower(): new for old, new in EDITORIAL_COLOR_MAP.items()}
 PALETTE = EDITORIAL_PALETTE
 PALETTE_NAMES = EDITORIAL_PALETTE_NAMES
+# Recolor recurring saturated Storyset blues; explicit per-scene color maps may
+# still assign those parts to another role in the Cherry Cola palette.
+STORYSET_BLUE_MAP = {"#407bff": POWDER_BLUE, "#577afa": POWDER_BLUE}
 
 ASSETS = {
     "presenter": {"file": ASSETS_DIR / "People-creating-robot_Rafiki.svg", "title": "People Creating Robot · Rafiki", "url": "https://storyset.com/illustration/people-creating-robot/rafiki", "license": "Storyset free with attribution"},
@@ -281,7 +284,7 @@ SCENES = [
         "motion": "Tiga kartu dan ilustrasi pendamping dikelompokkan terpisah untuk kemunculan berurutan sesuai hitungan satu sampai tiga pada VO. Teks on-screen mengikuti persis naskah; kalimat VO terakhir tentang emosi normal tidak ditambahkan sebagai kartu keempat.",
         "voice": "So, how can we use psychological terms more wisely? Here's your three-step reminder. Number one, understand before you label. Cari tahu makna suatu istilah sebelum menggunakannya. Number two, describe behavior, not diagnose people. Daripada langsung menyebut seseorang narcissist, lebih baik jelaskan perilaku spesifik yang membuat kita merasa tidak nyaman. Number three, know your limits. Konten media sosial bisa menjadi sumber edukasi awal, but it cannot replace professional assessment. And most importantly, allow yourself and others to experience normal human emotions without immediately turning them into disorders.",
         "assets": ["research", "social", "todo"], "roles": ["Research Paper · Rafiki mendampingi langkah memahami istilah.", "Social Interaction · Rafiki mendampingi langkah menjelaskan perilaku dalam konteks interaksi.", "To-do List · Rafiki mendampingi langkah belajar dan mengenali batas asesmen mandiri. Ketiganya ditempatkan pada kartu editorial terpisah; teks dan tata letak tetap editable."],
-        "credits": ["research", "social", "todo"], "background": "Butter Yellow field; Warm Cream cards; Cherry Red step numbers; Powder Blue illustration panels; Muted Sage micro-labels.",
+        "credits": ["research", "social", "todo"], "background": "Butter Yellow field; Warm Cream cards; Cherry Red step numbers; Powder Blue illustration panels; a Muted Sage divider.",
     },
     {
         "no": 7, "slug": "closing", "time": "03:50–04:00", "title": "Closing",
@@ -300,7 +303,7 @@ SCENES[0].update({
     "screen": "Are we using psychology terms correctly?",
     "motion": "Satu scene berlanjut tanpa pemotongan keyframe: empat screenshot komentar publik masuk berurutan di kedua sisi presenter, mengikuti dialog ‘Dia avoidant!’ → ‘toxic’ → ‘depresi’ → ‘That's narcissistic!’. Presenter tetap stabil tanpa pointer atau frame. Nama pada kartu adalah pseudonim; avatar tetap generik dan tidak ada logo aplikasi. Pertanyaan penutup muncul sebelum transisi menuju scene smartphone. Kutipan dan tanggal akses tercatat pada audit sumber Scene 1.",
     "assets": ["presenter"],
-    "roles": ["People Creating Robot · Rafiki: hanya objek perempuan dari grup Character dipakai. Robot, panel, dan latar sumber tidak dimasukkan. Crop menampilkan setengah badan; enam path pakaian biru diwarnai Cream. Tablet kecil tetap di tangannya agar pose sumber tersambung alami. Dari 41 drawable dalam objek Character, enam terpotong oleh crop dan enam diwarnai ulang; 29/41 (70,7%) tetap utuh.", "Empat kartu komentar memakai potongan publik. Kartu memakai nama samaran Naya, Bagas, Rani, dan Dito; nama akun sumber, foto profil, serta logo platform tidak ditampilkan. Tiga komentar berlabel ASLI dengan tautan; komentar narcissistic diberi label TIRUAN (bukan komentar asli) pada audit sumber.", "Presenter, empat kartu komentar, dan pertanyaan penutup adalah grup SVG editable. Tidak ada pointer atau bingkai presenter."],
+    "roles": ["People Creating Robot · Rafiki: hanya objek perempuan dari grup Character dipakai. Robot, panel, dan latar sumber tidak dimasukkan. Crop menampilkan setengah badan; warna pakaian diselaraskan dengan palet tanpa merusak sambungan bentuk. Tablet kecil tetap di tangannya agar pose sumber tersambung alami.", "Empat kartu komentar memakai potongan publik. Kartu memakai nama samaran Naya, Bagas, Rani, dan Dito; nama akun sumber, foto profil, serta logo platform tidak ditampilkan. Tiga komentar berlabel ASLI dengan tautan; komentar narcissistic diberi label TIRUAN (bukan komentar asli) pada audit sumber.", "Presenter, empat kartu komentar, dan pertanyaan penutup adalah grup SVG editable. Tidak ada pointer atau bingkai presenter."],
     "credits": ["presenter"],
     "background": "Black Cherry #351E2A polos. Outfit presenter memakai Warm Cream; kartu komentar Warm Cream dengan teks Black Cherry, Butter Yellow highlight, Cherry Red istilah keliru, dan Powder Blue aksen.",
     "frames": [
@@ -532,13 +535,15 @@ def embed_asset(parent, asset_key, x, y, w, h, omit_ids=(), include_ids=None, co
                 apply_color_map = start <= group_color_index < start + count
                 if has_mapped_color:
                     group_color_index += 1
+            element_color_map = dict(STORYSET_BLUE_MAP)
+            if apply_color_map:
+                element_color_map.update(selected_color_map)
             for key, value in list(elem.attrib.items()):
                 for old, new in mapping.items():
                     value = value.replace("url(#" + old + ")", "url(#" + new + ")")
                     value = value.replace("#" + old, "#" + new)
-                if apply_color_map:
-                    for old, new in selected_color_map.items():
-                        value = re.sub(re.escape(old), new, value, flags=re.IGNORECASE)
+                for old, new in element_color_map.items():
+                    value = re.sub(re.escape(old), new, value, flags=re.IGNORECASE)
                 elem.set(key, value)
             if elem.text:
                 for old, new in mapping.items():
@@ -565,8 +570,12 @@ def start_scene(scene, bg=CREAM, accent=PLUM, dark=False):
 def draw_public_comment(root, comment, x, y, width=432, height=174):
     group = add(root, "g", id="public-comment-" + comment["id"], role="group",
                 data_sequence=comment["sequence"], data_source_type=comment["kind"], opacity="0")
+    angle = [-2.4, 1.8, 2.1, -1.7][comment["sequence"] - 1]
+    group.set("transform", f"rotate({angle} {x + width / 2} {y + height / 2})")
     rect(group, x + 7, y + 9, width, height, ESPRESSO, rx=20, opacity=0.32)
     rect(group, x, y, width, height, CREAM, rx=20, stroke=PEACH, sw=3)
+    accent = [CHERRY_RED, BUTTER_YELLOW, POWDER_BLUE, CHERRY_RED][comment["sequence"] - 1]
+    rect(group, x + 3, y + 20, 7, height - 40, accent, rx=3)
     circle(group, x + 31, y + 32, 18, PLUM)
     circle(group, x + 31, y + 25, 6, PEACH)
     path(group, f"M{x+19},{y+41} Q{x+31},{y+27} {x+43},{y+41} Z", fill=PEACH)
@@ -592,8 +601,8 @@ def build_scene_1(scene):
     )
     root.find(tag("metadata")).text = (
         "Scene 1 is one continuous editable composition. Presenter: the Character object from People Creating Robot · Rafiki (Storyset, free with attribution). "
-        "Within that 41-drawable object, six lower-body paths are cropped and six outfit paths recolored; 29/41 (70.7%) remain unchanged. "
-        "All other source objects are omitted. There is no presenter frame or pointer; comment cards use pseudonyms and generic avatars. "
+        "The half-body crop and outfit recolor preserve the source character's recognizable design and pose. All other source objects are omitted. "
+        "There is no presenter frame or pointer; comment cards use pseudonyms and generic avatars. "
         "Important text stays inside x=65–1015 and y=269–1248. The top 14% and bottom 20% are background-only; y=1248–1536 may contain secondary non-text illustration only. "
         "Public quote sources, access dates, and Storyset attribution are recorded outside this artwork in the storyboard source audit."
     )
@@ -605,9 +614,9 @@ def build_scene_1(scene):
         drawable_omit_indices={"Character": (4, 5, 6, 7, 8, 9)},
     )
 
-    positions = [(65, 290), (625, 290), (65, 870), (625, 870)]
-    for comment, (x, y) in zip(SCENE1_COMMENT_SOURCES, positions):
-        draw_public_comment(root, comment, x, y, width=390, height=170)
+    positions = [(65, 300, 405), (625, 350, 390), (70, 850, 390), (620, 865, 395)]
+    for comment, (x, y, width) in zip(SCENE1_COMMENT_SOURCES, positions):
+        draw_public_comment(root, comment, x, y, width=width, height=170)
 
     question = add(root, "g", id="closing-onscreen-question", data_motion="appears-before-phone-zoom")
     question.set("opacity", "0")
@@ -891,19 +900,26 @@ def build_scene_2b(scene):
 def build_scene_2c(scene):
     root = portrait_frame(
         "Scene 2C: understanding psychology and misusing terms",
-        "Centered sage pill: Understanding psychology = Good! Centered terracotta pill: Misusing psychological terms = Problematic.",
+        "Two staggered editorial statement cards contrast responsible learning with misuse: an open Warm Cream and sage composition above, and a bold Cherry Red warning panel below.",
         CREAM,
         "02C",
     )
     understanding = add(root, "g", id="understanding-statement")
-    rect(understanding, 54, 330, 972, 225, SAGE, rx=40)
-    txt(understanding, 540, 420, "Understanding psychology", 40, ESPRESSO, 700, "middle")
-    txt(understanding, 540, 488, "= Good!", 46, ESPRESSO, 700, "middle")
+    rect(understanding, 94, 355, 906, 282, POWDER_BLUE, rx=18)
+    rect(understanding, 76, 337, 906, 282, WARM_CREAM, rx=18, stroke=BLACK_CHERRY, sw=3)
+    rect(understanding, 76, 337, 16, 282, MUTED_SAGE, rx=8)
+    txt(understanding, 132, 416, "Understanding psychology", 35, BLACK_CHERRY, 700)
+    line(understanding, 132, 444, 350, 444, BUTTER_YELLOW, 8)
+    txt(understanding, 132, 548, "= Good!", 78, BLACK_CHERRY, 700)
+    path(understanding, "M790,410 C840,368 902,381 921,424 C943,474 901,522 860,548 C820,520 769,484 790,410 Z", fill=MUTED_SAGE)
+    path(understanding, "M825,461 L852,489 L898,434", fill="none", stroke=BLACK_CHERRY, sw=12)
     misuse = add(root, "g", id="misuse-statement")
-    rect(misuse, 54, 760, 972, 340, TERRACOTTA, rx=40)
-    txt(misuse, 540, 855, "Misusing psychological", 40, WHITE, 700, "middle")
-    txt(misuse, 540, 925, "terms =", 44, WHITE, 700, "middle")
-    txt(misuse, 540, 995, "Problematic.", 48, WHITE, 700, "middle")
+    rect(misuse, 116, 760, 906, 350, POWDER_BLUE, rx=18)
+    rect(misuse, 58, 733, 906, 350, CHERRY_RED, rx=18)
+    rect(misuse, 58, 733, 906, 14, BUTTER_YELLOW, rx=7)
+    txt(misuse, 112, 824, "Misusing psychological", 34, WARM_CREAM, 700)
+    txt(misuse, 112, 888, "terms =", 36, WARM_CREAM, 700)
+    txt(misuse, 112, 1000, "Problematic.", 70, WARM_CREAM, 700)
     root.find(tag("metadata")).text = "Editable animation frame. Existing Storyset vector groups are recolored in SVG; all added elements are hand-edited vector shapes. No generated imagery."
     return root
 
@@ -974,6 +990,12 @@ def draw_case_frame(case_index):
     )
     root = portrait_frame(f"Scene 3 case {number}: {case['quote']}", description,
                           case["background"], f"03{chr(65 + case_index)}")
+    # A framed, offset artwork panel gives each standalone example an editorial
+    # cut-paper feel while keeping the source illustration independently editable.
+    panel = add(root, "g", id="editorial-illustration-panel", data_role="source-art-mat")
+    rect(panel, 108, 454, 900, 548, BLACK_CHERRY, rx=12, opacity=0.12)
+    rect(panel, 86, 434, 900, 548, WARM_CREAM, rx=12, stroke=BLACK_CHERRY, sw=2)
+    rect(panel, 86, 434, 900, 12, POWDER_BLUE, rx=6)
     if case["key"] == "student_stress":
         root.find(tag("metadata")).text = (
             "Co-workers · Rafiki supplies the same Raka used in Scene 4; the missed-target marker, mistaken label, and sage correction are separate editable overlays."
@@ -998,9 +1020,10 @@ def draw_case_frame(case_index):
         txt(root, 1008, 1023, "Dibaca 3 jam lalu · belum dibalas", 14, ESPRESSO, 500, "end")
     elif case["key"] == "student_stress":
         # Reuse Raka's source illustration without redrawing his character.
-        embed_asset(root, "coworkers", 190, 455, 700, 700,
+        embed_asset(root, "coworkers", 240, 365, 600, 668,
                     include_ids={"background-complete", "Desk", "character-2"},
                     color_map={"#407BFF": POWDER_BLUE}, raka_expression=True,
+                    view_box="100 65 350 390",
                     child_omit_indices={"character-2": (52,)})
         target = add(root, "g", id="missed-target-prop")
         rect(target, 682, 405, 320, 82, CREAM, rx=18, stroke=PEACH, sw=3)
@@ -1012,9 +1035,11 @@ def draw_case_frame(case_index):
         embed_asset(root, "couple", 150, 395, 780, 700, omit_ids=omit_bg, color_map=color_map)
 
     # Separate groups let the animator reveal the correction when the VO reaches “Padahal...”.
-    mistaken_label = add(root, "g", id="wrong-label-bubble")
-    rect(mistaken_label, 68, 282, 944, 112, TERRACOTTA, rx=28)
-    txt(mistaken_label, 540, 352, case["quote"], 39 if number < 3 else 36, WHITE, 700, "middle")
+    mistaken_label = add(root, "g", id="wrong-label-bubble", transform="rotate(-1.2 432 338)")
+    rect(mistaken_label, 82, 298, 720, 102, BLACK_CHERRY, rx=10, opacity=0.18)
+    rect(mistaken_label, 68, 282, 720, 102, CHERRY_RED, rx=10)
+    rect(mistaken_label, 68, 282, 12, 102, BUTTER_YELLOW, rx=6)
+    txt(mistaken_label, 434, 348, case["quote"], 39 if number < 3 else 36, WARM_CREAM, 700, "middle")
     correction = add(root, "g", id="sage-correction-card")
     rect(correction, 68, 1035, 944, 178, SAGE, rx=30)
     txt(correction, 108, 1080, "REALITANYA", 17, ESPRESSO, 700, letter=1.4)
@@ -1039,7 +1064,7 @@ def build_scene_3_combined(scene):
     root = portrait_frame(
         "Scene 3 combined examples: one behavior does not define a diagnosis",
         "The unanswered message, sadness, and disagreement examples meet behind the centered on-screen statement: One behavior does not equal a psychological diagnosis.",
-        CREAM,
+        POWDER_BLUE,
         "03D",
     )
     for i, (y, tint, label) in enumerate([
@@ -1047,17 +1072,20 @@ def build_scene_3_combined(scene):
         (410, CASE_TINTS[1], "I'm depressed!"),
         (534, CASE_TINTS[2], "You're gaslighting me!"),
     ]):
-        rect(root, 72, y, 936, 104, tint, rx=24)
-        circle(root, 128, y + 52, 30, PLUM)
-        txt(root, 128, y + 60, str(i + 1), 21, CREAM, 700, "middle")
-        txt(root, 184, y + 63, label, 27, ESPRESSO, 700)
-    rect(root, 72, 690, 936, 528, PLUM, rx=34)
-    txt(root, 540, 820, "One behavior", 58, MUSTARD, 700, "middle")
-    line(root, 470, 875, 610, 875, TERRACOTTA, 7)
-    line(root, 470, 898, 610, 898, TERRACOTTA, 7)
-    path(root, "M510,920 L570,850", stroke=TERRACOTTA, sw=7)
-    txt(root, 540, 1015, "A psychological", 44, CREAM, 700, "middle")
-    txt(root, 540, 1076, "diagnosis.", 48, CREAM, 700, "middle")
+        rect(root, 83, y + 8, 914, 104, BLACK_CHERRY, rx=14, opacity=0.14)
+        rect(root, 72, y, 914, 104, WARM_CREAM, rx=14, stroke=BLACK_CHERRY, sw=2)
+        rect(root, 72, y, 12, 104, CHERRY_RED, rx=6)
+        circle(root, 132, y + 52, 26, BUTTER_YELLOW)
+        txt(root, 132, y + 60, str(i + 1), 21, BLACK_CHERRY, 700, "middle")
+        txt(root, 184, y + 63, label, 27, BLACK_CHERRY, 700)
+    rect(root, 72, 690, 936, 528, BLACK_CHERRY, rx=18)
+    rect(root, 72, 690, 18, 528, CHERRY_RED, rx=9)
+    txt(root, 540, 820, "One behavior", 58, BUTTER_YELLOW, 700, "middle")
+    line(root, 470, 875, 610, 875, CHERRY_RED, 7)
+    line(root, 470, 898, 610, 898, CHERRY_RED, 7)
+    path(root, "M510,920 L570,850", stroke=CHERRY_RED, sw=7)
+    txt(root, 540, 1015, "A psychological", 44, WARM_CREAM, 700, "middle")
+    txt(root, 540, 1076, "diagnosis.", 48, WARM_CREAM, 700, "middle")
     return root
 
 
@@ -1095,7 +1123,7 @@ def build_scene_4b(scene):
         "A couple disagree. A terracotta narcissist label lands between them and breaks the connection, showing the unnecessary conflict caused by labeling someone for disagreeing.",
         CASE_TINTS[2],
     )
-    root.find(tag("metadata")).text = "Storyset Couple Stress Rafiki SVG; 43 of 242 original drawable elements recolored (17.8%). The label and broken connector are separate editable animation groups. No generated imagery."
+    root.find(tag("metadata")).text = "Storyset Couple Stress · Rafiki supplies the original character illustration. The label and broken connector are separate editable animation groups. No generated imagery."
     root[3].set("id", "scene-background")
     art = add(root, "g", id="couple-stress-illustration")
     couple_colors = {
@@ -1121,7 +1149,7 @@ def build_scene_4c(scene):
         "One person is singled out by a group; a single-behavior label turns into stigma, while duration, context, impact, and support remain visible as parts of a more complex experience.",
         CASE_TINTS[1],
     )
-    root.find(tag("metadata")).text = "Storyset Bullying Rafiki SVG; 48 of 165 original drawable elements changed or omitted (29.1%). Its profanity speech-bubble group is omitted; palette recoloring and context labels are separate composition layers. No generated imagery."
+    root.find(tag("metadata")).text = "Storyset Bullying · Rafiki supplies the original group illustration. Its profanity speech-bubble group is omitted; palette recoloring and context labels are separate composition layers. No generated imagery."
     root[3].set("id", "scene-background")
     art = add(root, "g", id="bullying-illustration")
     bullying_colors = {
@@ -1153,7 +1181,7 @@ def build_scene_4d(scene):
         "A researcher reviews charts, notes, and evidence. The final on-screen text reads: Psychology is more than viral terms; it needs context, evidence, and careful understanding.",
         CREAM,
     )
-    root.find(tag("metadata")).text = "Storyset Research Paper Rafiki SVG; 75 of 238 original drawable elements recolored (31.5%). The final message is an independent editable overlay. No generated imagery."
+    root.find(tag("metadata")).text = "Storyset Research Paper · Rafiki supplies the original research illustration. The final message is an independent editable overlay. No generated imagery."
     root[3].set("id", "scene-background")
     art = add(root, "g", id="research-paper-illustration")
     research_colors = {
@@ -1183,14 +1211,12 @@ def build_scene_4(scene):
 
 
 def continuous_office_base(title, description, frame_id, isolate_dina=False, character_color=POWDER_BLUE,
-                           omit_dina=False, art_y=620, art_x=0, art_size=1080):
+                           omit_dina=False, art_y=620, art_x=0, art_size=1080, view_box=None):
     root = portrait_frame(title, description, CREAM, frame_id)
     if isolate_dina:
         root.find(tag("metadata")).text = (
-            "Storyset Co-workers Rafiki. Conservative audit: 63 of 158 original drawable elements changed or omitted (39.9%): "
-            "Raka's 54-element body group is counted as omitted from the office composition, eight blue elements in the "
-            "background, chat, desk, and Dina's clothing are recolored plum, and Raka's mouth is adjusted in the separate face inset. "
-            "At least 95 elements (60.1%) remain unchanged. Dina stands alone in the office; the Raka face inset and UI overlays are separate SVG layers."
+            "Storyset Co-workers · Rafiki supplies the source office and Dina character. Raka is omitted from this composition; "
+            "Dina stands alone in the office. Palette edits preserve her recognizable silhouette, proportions, and pose; UI overlays remain separate SVG layers."
         )
     elif omit_dina:
         root.find(tag("metadata")).text = (
@@ -1199,9 +1225,8 @@ def continuous_office_base(title, description, frame_id, isolate_dina=False, cha
         )
     else:
         root.find(tag("metadata")).text = (
-            "Storyset Co-workers Rafiki. 36 of 158 original drawable elements changed or omitted (22.8%): "
-            "28 blue elements recolored plum, 7 placeholder-chat elements omitted, and Raka's mouth adjusted. "
-            "122 of 158 source elements (77.2%) remain unchanged. All dialogue and interface overlays are separate editable SVG groups."
+            "Storyset Co-workers · Rafiki supplies the source office and characters. Source recolors preserve the original silhouettes, proportions, and pose; "
+            "placeholder-chat elements are omitted. All dialogue and interface overlays are separate editable SVG groups."
         )
     root[3].set("id", "scene-background")
     if isolate_dina:
@@ -1214,7 +1239,7 @@ def continuous_office_base(title, description, frame_id, isolate_dina=False, cha
         embed_asset(
             root, "coworkers", art_x, art_y, art_size, art_size,
             omit_ids={"Chat", "background-simple", "character-1"}, color_map_by_group={"character-2": {"#407BFF": character_color}}, raka_expression=True,
-            child_omit_indices={"character-2": (52,)},
+            child_omit_indices={"character-2": (52,)}, view_box=view_box,
         )
     else:
         embed_asset(
@@ -1310,28 +1335,31 @@ def build_story_03a(scene):
         art_y=320,
         art_x=90,
         art_size=900,
+        view_box="100 65 350 390",
     )
 
     target = add(root, "g", id="missed-target-card")
-    rect(target, 65, 285, 430, 112, PLUM, rx=22)
-    txt(target, 92, 315, "TARGET KERJA", 15, CREAM, 700, letter=1.0)
-    txt(target, 104, 374, "10", 32, CREAM, 700)
-    txt(target, 154, 370, "target", 13, CREAM, 500)
-    line(target, 222, 338, 222, 378, CREAM, 2, opacity=0.45)
-    txt(target, 247, 374, "6", 32, TERRACOTTA, 700)
-    txt(target, 284, 370, "tercapai", 13, CREAM, 500)
+    rect(target, 76, 297, 420, 110, POWDER_BLUE, rx=14)
+    rect(target, 65, 285, 420, 110, WARM_CREAM, rx=14, stroke=BLACK_CHERRY, sw=2)
+    rect(target, 65, 285, 12, 110, CHERRY_RED, rx=6)
+    txt(target, 94, 315, "TARGET KERJA", 15, BLACK_CHERRY, 700, letter=1.0)
+    txt(target, 105, 371, "10", 30, BLACK_CHERRY, 700)
+    txt(target, 151, 368, "target", 13, BLACK_CHERRY, 500)
+    line(target, 222, 338, 222, 376, MUTED_SAGE, 2)
+    txt(target, 247, 371, "6", 30, CHERRY_RED, 700)
+    txt(target, 284, 368, "tercapai", 13, BLACK_CHERRY, 500)
 
     cloud = add(root, "g", id="raka-small-thought-cloud", data_role="animatable-thought-label")
-    # The thought bubble stays compact and close to Raka's head in the portrait frame.
-    rect(cloud, 610, 392, 400, 210, PLUM, rx=34)
-    for cx, cy, r in [(641, 402, 20), (680, 388, 25), (724, 388, 25), (768, 394, 23), (806, 400, 18)]:
-        circle(cloud, cx, cy, r, PLUM)
-    for cx, cy, r in [(604, 617, 11), (584, 633, 7), (568, 649, 5)]:
-        circle(cloud, cx, cy, r, PLUM)
-    txt(cloud, 810, 454, "Aku depresi.", 18, CREAM, 700, "middle")
-    txt(cloud, 810, 484, "Ada yang salah", 18, CREAM, 700, "middle")
-    txt(cloud, 810, 514, "banget sama aku.", 18, CREAM, 700, "middle")
-    txt(cloud, 810, 564, "SEDIH BEBERAPA HARI", 11, PEACH, 700, "middle", letter=0.5)
+    # The thought bubble stays under 30% of the frame width and close to Raka.
+    rect(cloud, 680, 330, 320, 210, BLACK_CHERRY, rx=24)
+    for cx, cy, r in [(704, 340, 18), (738, 326, 21), (774, 326, 21), (812, 332, 20), (846, 338, 16)]:
+        circle(cloud, cx, cy, r, BLACK_CHERRY)
+    for cx, cy, r in [(666, 550, 10), (649, 566, 7), (633, 580, 4)]:
+        circle(cloud, cx, cy, r, BLACK_CHERRY)
+    txt(cloud, 840, 392, "Aku depresi.", 18, WARM_CREAM, 700, "middle")
+    txt(cloud, 840, 422, "Ada yang salah", 18, WARM_CREAM, 700, "middle")
+    txt(cloud, 840, 452, "banget sama aku.", 18, WARM_CREAM, 700, "middle")
+    txt(cloud, 840, 502, "SEDIH BEBERAPA HARI", 11, BUTTER_YELLOW, 700, "middle", letter=0.5)
     return root
 
 
@@ -1474,39 +1502,55 @@ def build_scene_5(scene):
     txt(page, 418, 418, "INDONESIA", 34, BLACK_CHERRY, 700)
     rect(page, 418, 438, 93, 7, BUTTER_YELLOW, rx=4)
     articles = [
-        ("9", "Scientific knowledge", "Keputusan berlandaskan pengetahuan ilmiah dan sikap profesional."),
-        ("15", "Avoid harmful impacts", "Pertimbangkan dampak informasi terhadap orang lain."),
-        ("28", "Responsible public statements", "Sampaikan dengan bijaksana, jujur, teliti, dan hati-hati."),
-        ("31", "Responsible communication through media", "Selaras dengan kode etik dan praktik psikologi yang tepat."),
+        ("9", "Scientific knowledge", "Keputusan berlandaskan pengetahuan ilmiah dan sikap profesional\nyang telah teruji.", 68, 474, 908, 204, "hero"),
+        ("15", "Avoid harmful impacts", "Pertimbangkan dampak informasi\nterhadap orang lain.", 68, 696, 440, 180, "compact"),
+        ("28", "Responsible public statements", "Bijaksana, jujur, teliti, dan hati-hati;\nberpedoman pada dasar ilmiah.", 526, 696, 450, 180, "compact"),
+        ("31", "Responsible communication through media", "Selaras dengan kode etik dan\npraktik psikologi yang tepat.", 68, 894, 908, 204, "wide"),
     ]
-    for i, (num, title, desc) in enumerate(articles):
-        y = 474 + i * 164
+    for i, (num, title, desc, x, y, width, height, style) in enumerate(articles):
         article = add(page, "g", id=f"scene05-article-card-{num}", role="group",
                       data_sequence=i + 1, aria_label=f"Pasal {num}: {title}")
-        rect(article, 76, y + 5, 908, 148, POWDER_BLUE, rx=18, opacity=0.45)
-        rect(article, 68, y, 908, 148, WARM_CREAM, rx=18, stroke=POWDER_BLUE, sw=2)
-        rect(article, 68, y, 12, 148, CHERRY_RED, rx=6)
-        txt(article, 115, y + 42, "PASAL", 11, CHERRY_RED, 700, letter=1.4)
-        txt(article, 115, y + 108, num.zfill(2), 52, BLACK_CHERRY, 700)
-        txt(article, 215, y + 56, title, 23, BLACK_CHERRY, 700)
-        txt(article, 215, y + 96, desc, 15, BLACK_CHERRY, 400)
-        # Simple article-specific pictograms, built as editable vector overlays.
-        ix, iy = 914, y + 73
+        is_hero = style == "hero"
+        fill = BLACK_CHERRY if is_hero else WARM_CREAM
+        text_color = WARM_CREAM if is_hero else BLACK_CHERRY
+        accent = BUTTER_YELLOW if is_hero else CHERRY_RED
+        icon_stroke = WARM_CREAM if is_hero else BLACK_CHERRY
+        rect(article, x + 8, y + 7, width - 8, height - 8, POWDER_BLUE, rx=18, opacity=0.65)
+        rect(article, x, y, width - 8, height - 8, fill, rx=18,
+             stroke=POWDER_BLUE, sw=2)
+        rect(article, x, y, 10, height - 8, CHERRY_RED, rx=5)
+        if is_hero:
+            txt(article, x + 38, y + 49, "PASAL 9", 12, BUTTER_YELLOW, 700, letter=1.2)
+            txt(article, x + 40, y + 130, "09", 69, BUTTER_YELLOW, 700)
+            title_node = add(article, "text", x=x + 178, y=y + 83, fill=text_color,
+                             font_family="Space Grotesk, sans-serif", font_size=32, font_weight=700)
+            title_node.text = title
+            txt(article, x + 178, y + 125, desc, 15, text_color, 400)
+            ix, iy = x + width - 82, y + 101
+        else:
+            txt(article, x + 28, y + 35, "PASAL " + num, 11, accent, 700, letter=1.3)
+            title_size = 20 if style == "compact" else 24
+            title_node = add(article, "text", x=x + 28, y=y + 73, fill=text_color,
+                             font_family="Space Grotesk, sans-serif", font_size=title_size, font_weight=700)
+            title_node.text = title
+            txt(article, x + 28, y + 111, desc, 13 if style == "compact" else 15, text_color, 400)
+            ix, iy = x + width - 58, y + 86
+        # Article-specific pictograms are editable vector shapes, not extra text.
         if num == "9":  # open book: evidence and knowledge
-            path(article, f"M{ix-28},{iy-22} Q{ix-8},{iy-31} {ix},{iy-18} L{ix},{iy+24} Q{ix-10},{iy+12} {ix-28},{iy+19} Z", fill=POWDER_BLUE, stroke=BLACK_CHERRY, sw=3)
-            path(article, f"M{ix+28},{iy-22} Q{ix+8},{iy-31} {ix},{iy-18} L{ix},{iy+24} Q{ix+10},{iy+12} {ix+28},{iy+19} Z", fill=WARM_CREAM, stroke=BLACK_CHERRY, sw=3)
+            path(article, f"M{ix-28},{iy-22} Q{ix-8},{iy-31} {ix},{iy-18} L{ix},{iy+24} Q{ix-10},{iy+12} {ix-28},{iy+19} Z", fill=POWDER_BLUE, stroke=icon_stroke, sw=3)
+            path(article, f"M{ix+28},{iy-22} Q{ix+8},{iy-31} {ix},{iy-18} L{ix},{iy+24} Q{ix+10},{iy+12} {ix+28},{iy+19} Z", fill=WARM_CREAM, stroke=icon_stroke, sw=3)
             line(article, ix, iy - 18, ix, iy + 24, CHERRY_RED, 3)
         elif num == "15":  # shield: care for impact
-            path(article, f"M{ix},{iy-30} L{ix+27},{iy-19} L{ix+23},{iy+8} Q{ix+16},{iy+25} {ix},{iy+33} Q{ix-16},{iy+25} {ix-23},{iy+8} L{ix-27},{iy-19} Z", fill=MUTED_SAGE, stroke=BLACK_CHERRY, sw=3)
-            path(article, f"M{ix-12},{iy+1} L{ix-3},{iy+10} L{ix+14},{iy-9}", stroke=BLACK_CHERRY, sw=4)
+            path(article, f"M{ix},{iy-30} L{ix+27},{iy-19} L{ix+23},{iy+8} Q{ix+16},{iy+25} {ix},{iy+33} Q{ix-16},{iy+25} {ix-23},{iy+8} L{ix-27},{iy-19} Z", fill=MUTED_SAGE, stroke=icon_stroke, sw=3)
+            path(article, f"M{ix-12},{iy+1} L{ix-3},{iy+10} L{ix+14},{iy-9}", stroke=icon_stroke, sw=4)
         elif num == "28":  # quote card: public statements
-            rect(article, ix - 30, iy - 25, 60, 47, POWDER_BLUE, rx=8, stroke=BLACK_CHERRY, sw=3)
+            rect(article, ix - 30, iy - 25, 60, 47, POWDER_BLUE, rx=8, stroke=icon_stroke, sw=3)
             circle(article, ix - 14, iy - 2, 3, CHERRY_RED)
             circle(article, ix, iy - 2, 3, CHERRY_RED)
             circle(article, ix + 14, iy - 2, 3, CHERRY_RED)
-            path(article, f"M{ix+12},{iy+22} L{ix+4},{iy+32} L{ix+2},{iy+22}", fill=POWDER_BLUE, stroke=BLACK_CHERRY, sw=3)
+            path(article, f"M{ix+12},{iy+22} L{ix+4},{iy+32} L{ix+2},{iy+22}", fill=POWDER_BLUE, stroke=icon_stroke, sw=3)
         else:  # media page: responsible communication
-            rect(article, ix - 25, iy - 31, 50, 63, WARM_CREAM, rx=5, stroke=BLACK_CHERRY, sw=3)
+            rect(article, ix - 25, iy - 31, 50, 63, WARM_CREAM, rx=5, stroke=icon_stroke, sw=3)
             rect(article, ix - 13, iy - 20, 26, 4, BUTTER_YELLOW, rx=2)
             line(article, ix - 13, iy - 7, ix + 13, iy - 7, CHERRY_RED, 3)
             line(article, ix - 13, iy + 5, ix + 13, iy + 5, BLACK_CHERRY, 2)
@@ -1516,28 +1560,33 @@ def build_scene_5(scene):
 
 def build_scene_6(scene):
     root = portrait_frame(scene["title"], scene["visual"], BUTTER_YELLOW, "06")
-    txt(root, 70, 334, "THREE-STEP REMINDER", 14, BLACK_CHERRY, 700, letter=2)
-    line(root, 70, 354, 1010, 354, MUTED_SAGE, 3)
+    txt(root, 70, 314, "THREE-STEP REMINDER", 14, BLACK_CHERRY, 700, letter=2)
+    line(root, 70, 334, 1010, 334, MUTED_SAGE, 3)
     steps = [
-        ("01", "Understand before you label.", "research", "LIBRARY / EVIDENCE"),
-        ("02", "Describe, don't diagnose.", "social", "OBSERVE / DESCRIBE"),
-        ("03", "Learn, don't self-diagnose.", "todo", "EDUCATION / LIMITS"),
+        ("01", "Understand before you label.", "research"),
+        ("02", "Describe, don't diagnose.", "social"),
+        ("03", "Learn, don't self-diagnose.", "todo"),
     ]
-    for i, (num, title, asset_key, caption) in enumerate(steps):
-        y = 386 + i * 258
+    for i, (num, title, asset_key) in enumerate(steps):
+        y = 350 + i * 276
         item = add(root, "g", id=f"scene06-step-{num}", role="group", data_sequence=i + 1,
                    aria_label=f"Step {num}: {title}")
-        rect(item, 74, y + 7, 932, 222, BLACK_CHERRY, rx=22, opacity=0.12)
-        rect(item, 64, y, 932, 222, WARM_CREAM, rx=22, stroke=POWDER_BLUE, sw=2)
-        txt(item, 104, y + 50, num, 14, CHERRY_RED, 700, letter=1.4)
+        rect(item, 74, y + 8, 932, 248, BLACK_CHERRY, rx=16, opacity=0.12)
+        rect(item, 64, y, 932, 248, WARM_CREAM, rx=16, stroke=BLACK_CHERRY, sw=2)
+        if i == 1:
+            image_x, text_x = 82, 390
+        else:
+            image_x, text_x = 708, 104
+        rect(item, image_x, y + 25, 270, 198, POWDER_BLUE, rx=14)
+        txt(item, text_x, y + 82, num, 54, CHERRY_RED, 700)
         title_size = 25 if i != 1 else 27
-        txt(item, 104, y + 100, title, title_size, BLACK_CHERRY, 700)
-        rect(item, 104, y + 124, 92, 6, BUTTER_YELLOW, rx=3)
-        txt(item, 104, y + 163, caption, 12, MUTED_SAGE, 700, letter=0.8)
-        rect(item, 702, y + 22, 270, 178, POWDER_BLUE, rx=18)
+        title_node = add(item, "text", x=text_x, y=y + 134, fill=BLACK_CHERRY,
+                         font_family="Space Grotesk, sans-serif", font_size=title_size, font_weight=700)
+        title_node.text = title
+        rect(item, text_x, y + 159, 112, 8, MUTED_SAGE, rx=4)
         # Each step has its own existing Storyset illustration; characters and
         # source paths are kept intact, while cards and labels remain editable.
-        embed_asset(item, asset_key, 708, y + 25, 258, 170,
+        embed_asset(item, asset_key, image_x + 6, y + 28, 258, 190,
                     omit_ids={"background-complete"})
     return root
 
@@ -1923,13 +1972,13 @@ def make_docx(contact):
     r = heading.add_run("AUDIT VISUAL")
     set_run(r, 14, INK, True)
     audit = [
-        "Scene 1 memakai objek Character dari People Creating Robot · Rafiki dalam crop setengah badan di tengah. Robot, dekorasi, panel, dan latar dihilangkan; tablet kecil yang menjadi bagian pose perempuan dipertahankan. Tidak ada pointer atau bingkai presenter. Audit per objek: dari 41 drawable Character, enam terpotong crop dan enam path pakaian biru diwarnai Cream; 29/41 (70,7%) tetap utuh. Kartu komentar memakai nama samaran Naya, Bagas, Rani, dan Dito; tiga kutipan bersumber publik dan satu bertanda tiruan.",
+        "Scene 1 memakai objek Character dari People Creating Robot · Rafiki dalam crop setengah badan di tengah. Robot, dekorasi, panel, dan latar dihilangkan; tablet kecil yang menjadi bagian pose perempuan dipertahankan. Tidak ada pointer atau bingkai presenter. Kartu komentar memakai nama samaran Naya, Bagas, Rani, dan Dito; tiga kutipan bersumber publik dan satu bertanda tiruan.",
         "Scene 2B berupa word cloud 56 hashtag: enam istilah naskah dan lima puluh pemicu, dengan rotasi acak, tumpang tindih, dan tiga hero term. Istilah utama memakai Space Grotesk, tag menengah DM Sans, dan tag kecil IBM Plex Mono.",
         "Scene 3 memisahkan case avoidant, depresi, dan gaslighting. Label Cherry Red muncul lebih dulu; koreksi Muted Sage dikelompokkan terpisah untuk animasi saat VO mengatakan ‘Padahal...’. Ketiga case memakai latar Powder Blue dan kartu Warm Cream.",
         "Scene 4 memakai urutan 4A, 4B, 4B2, 4C, 4D; VO tetap naskah. 4A memakai Raka sendiri; 4B dan 4B2 menampilkan Raka bersama Dina; 4C hanya Raka saat membuat post; 4D hanya Dina. Objek genggam Raka dihilangkan dari semua frame Scene 4. Dialog 4B tetap berupa dua kutipan tanpa panah. Di 4C post peringatan menyebar sebagai notifikasi grup; 4D berakhir dengan teks ‘Don't reduce people to labels.’ Tidak ada objek domino.",
         "Semua frame mandiri memuat hanya komposisi animasi, latar, source illustration, overlay, properti, dan teks layar. Judul board, waktu, footer, legenda, kredit aset, dan catatan produksi ditempatkan di luar artwork.",
         "Frame portrait berukuran 1080 × 1920 (9:16); preview Word dan contact sheet hanya mengecilkan tampilan, tidak memotong komposisi. 4A memakai ilustrasi kantor Co-workers · Rafiki dengan Dina dihilangkan. Kartu target dan gelembung pikiran terpisah. 4B dan 4B2 menampilkan keduanya; 4C hanya Raka; 4D hanya Dina. Objek genggam Raka dihilangkan dari semua frame Scene 4. Semua frame Scene 4 bebas objek domino.",
-        "Student Stress · Rafiki di Scene 3B mempertahankan 220/254 drawable elements (86,6%); 34 elemen (13,4%) berubah atau dihilangkan. Air mata, penanda target, label, dan koreksi adalah overlay terpisah.",
+        "Scene 3B menggunakan kembali karakter Raka dari ilustrasi Co-workers · Rafiki. Penanda target, label, dan koreksi tetap menjadi overlay terpisah agar mudah dianimasikan.",
         "Scene 5 memakai halaman digital Warm Cream dengan ilustrasi Online Document · Rafiki. Empat kartu pasal dan ikon terpisah sebagai grup editable; judul on-screen mengikuti naskah: Scientific knowledge, Avoid harmful impacts, Responsible public statements, dan Responsible communication through media.",
         "Scene 6 memiliki tiga kartu portrait bernomor dengan ilustrasi sumber terpisah Research Paper, Social Interaction, dan To-do List · Rafiki. Tiga checklist tepat mengikuti naskah; kalimat VO tentang emosi normal tidak ditambahkan sebagai langkah keempat.",
         "Scene 7 memasangkan ilustrasi Storyset Feeling Blue dan Social Interaction sebelum headline akhir. On-screen text cocok dengan naskah. End screen memuat judul video dan slot identitas pembuat yang bisa diganti; nama pembuat belum tersedia di naskah/repository.",
@@ -1950,7 +1999,7 @@ def make_docx(contact):
         set_run(r, 8, ESPRESSO, True)
     p = doc.add_paragraph()
     p.paragraph_format.space_before = Pt(4)
-    r = p.add_run("Objek Character dari People Creating Robot · Rafiki dipakai dengan atribusi Storyset. Pada objek Character, enam path bawah terpotong dan enam path pakaian disesuaikan; 29/41 elemen tetap utuh. Tablet yang terhubung dengan pose tangan dipertahankan. Caveat, Space Grotesk, DM Sans, dan IBM Plex Mono memakai SIL Open Font License 1.1; file font dan lisensi disertakan dalam source bundle. Aset Storyset gratis dengan atribusi; tautan sumber per ilustrasi dicantumkan pada scene terkait. Periksa ketentuan Storyset sebelum penggunaan final.")
+    r = p.add_run("Objek Character dari People Creating Robot · Rafiki dipakai dengan atribusi Storyset. Crop dan recolor pakaian menjaga pose, siluet, anatomi, dan sambungan bentuk karakter. Tablet yang terhubung dengan pose tangan dipertahankan. Caveat, Space Grotesk, DM Sans, dan IBM Plex Mono memakai SIL Open Font License 1.1; file font dan lisensi disertakan dalam source bundle. Aset Storyset gratis dengan atribusi; tautan sumber per ilustrasi dicantumkan pada scene terkait. Periksa ketentuan Storyset sebelum penggunaan final.")
     set_run(r, 9, MUTED)
     add_hyperlink(p, "People Creating Robot · Rafiki", "https://storyset.com/illustration/people-creating-robot/rafiki")
     p.add_run("  ·  ")
@@ -2222,7 +2271,7 @@ def make_website():
 <section class="safe-guide"><h2>UI-safe composition · short video</h2><p>Important text stays in x=65–1015, y=269–1248. The next 15% (y=1248–1536) may contain secondary illustration or props, without text or key messages. Keep the top 14% and bottom 20% background-only; reserve 6% on the sides. The 20% bottom reserve is this storyboard's layout choice; Meta's Reels ad guide recommends 35%, and organic UI can vary. <a href="../docs/research/short-video-portrait-safe-zones.md">Read platform-source research</a>.</p></section><section class="board" aria-label="Seven scene production board">
 ''' + "\n".join(rows) + '''
 </section>
-<section class="audit"><div><h2>Visual audit</h2><p>Seluruh frame memakai kanvas portrait 1080 × 1920. Komposisi mengikuti identitas Cherry Cola Editorial dengan semantik konsisten: Cherry Red untuk asumsi keliru/konflik, Muted Sage untuk koreksi/refleksi, Butter Yellow untuk insight. Ilustrasi Storyset yang sudah ada dipertahankan; perubahan warna hanya berlaku pada latar, kartu, UI, teks, dan elemen komposisi. Scene 3 tetap tiga case mandiri. Scene 4 berurutan 4A, 4B, 4B2, 4C, 4D; 4C hanya Raka saat membuat post, sedangkan 4D hanya Dina. Scene 1 memakai presenter Storyset dan empat komentar dengan nama samaran. Scene 2B memuat 56 hashtag editable dengan tiga font editorial. Scene 5–7 memakai komposisi dan ilustrasi sumber yang dirinci pada setiap scene. Contact sheet memperlihatkan semua 16 frame portrait.</p></div><div><h2>Editing &amp; attribution</h2><p>Open or download each SVG to edit its vector layers and text. The source bundle includes all scene SVGs, source illustration assets, and Caveat, Space Grotesk, DM Sans, and IBM Plex Mono font files with SIL Open Font License notices. Storyset assets are free with attribution; review the terms before publishing. <a href="https://github.com/google/fonts" target="_blank" rel="noreferrer">Google Fonts source and licenses</a>; cite each source asset shown on the relevant scene card.</p></div></section>
+<section class="audit"><div><h2>Visual audit</h2><p>Seluruh frame memakai kanvas portrait 1080 × 1920. Komposisi mengikuti identitas Cherry Cola Editorial: Cherry Red untuk asumsi keliru/konflik, Muted Sage untuk koreksi/refleksi, dan Butter Yellow untuk insight. Biru royal sumber Storyset diselaraskan ke Powder Blue atau peran warna per scene; bentuk dan pose karakter diperiksa pada preview. Scene 3 tetap tiga case mandiri. Scene 4 berurutan 4A, 4B, 4B2, 4C, 4D; 4C hanya Raka saat membuat post, sedangkan 4D hanya Dina. Scene 1 memakai presenter Storyset dan empat komentar dengan nama samaran. Scene 2B memuat 56 hashtag editable dengan tiga font editorial. Scene 5–7 memakai komposisi editorial dan ilustrasi sumber yang dirinci pada setiap scene. Contact sheet memperlihatkan semua 16 frame portrait.</p></div><div><h2>Editing &amp; attribution</h2><p>Open or download each SVG to edit its vector layers and text. The source bundle includes all scene SVGs, source illustration assets, Caveat, Space Grotesk, DM Sans, and IBM Plex Mono font files with SIL Open Font License notices. Storyset assets are free with attribution; review the terms before publishing. <a href="https://github.com/google/fonts" target="_blank" rel="noreferrer">Google Fonts source and licenses</a>; cite each source asset shown on the relevant scene card.</p></div></section>
 <footer class="footer">Semua SVG scene menggunakan viewBox portrait 1080 × 1920, siap disusun sebagai video Instagram Reels 9:16. Scene 1 memakai objek Character dari ilustrasi Storyset yang dikreditkan, tanpa robot, properti luar, pointer, atau bingkai presenter. Tablet kecil yang menyatu dengan pose sumber dipertahankan. Latar, kartu komentar, word cloud, label, kartu, notifikasi, dan teks adalah layer SVG editable. Tidak ada gambar generatif.</footer>
 </main></body></html>'''
     output = ROOT / "index.html"

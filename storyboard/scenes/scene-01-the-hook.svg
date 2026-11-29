@@ -7,14 +7,14 @@
   </defs>
   <title id="frame-title">Scene 1 · The Hook</title>
   <desc id="frame-desc">One continuous plum-background scene. The woman from the Character object in People Creating Robot · Rafiki is isolated in a centered half-body crop; its robot, props, panels, and background are omitted. Four public-comment cards with pseudonyms appear at the sides.</desc>
-  <metadata>Scene 1 is one continuous editable composition. Presenter: the Character object from People Creating Robot · Rafiki (Storyset, free with attribution). Within that 41-drawable object, six lower-body paths are cropped and six outfit paths recolored; 29/41 (70.7%) remain unchanged. All other source objects are omitted. There is no presenter frame or pointer; comment cards use pseudonyms and generic avatars. Important text stays inside x=65–1015 and y=269–1248. The top 14% and bottom 20% are background-only; y=1248–1536 may contain secondary non-text illustration only. Public quote sources, access dates, and Storyset attribution are recorded outside this artwork in the storyboard source audit.</metadata>
+  <metadata>Scene 1 is one continuous editable composition. Presenter: the Character object from People Creating Robot · Rafiki (Storyset, free with attribution). The half-body crop and outfit recolor preserve the source character's recognizable design and pose. All other source objects are omitted. There is no presenter frame or pointer; comment cards use pseudonyms and generic avatars. Important text stays inside x=65–1015 and y=269–1248. The top 14% and bottom 20% are background-only; y=1248–1536 may contain secondary non-text illustration only. Public quote sources, access dates, and Storyset attribution are recorded outside this artwork in the storyboard source audit.</metadata>
   <rect x="0" y="0" width="1080" height="1920" fill="#351E2A" rx="0" id="scene-background" />
-  <g id="short-video-safe-composition" transform="translate(9.24 47.56) scale(0.97925)">
+  <g id="short-video-safe-composition" transform="translate(9.49 50.50) scale(0.97521)">
     <svg x="260" y="390" width="560" height="500" viewBox="285 130 190 170" preserveAspectRatio="xMidYMid meet" overflow="hidden" aria-label="People Creating Robot · Rafiki illustration, Storyset Rafiki · attribution required">
       <g id="spresenter-Character">
         <g>
           <g>
-            <path d="M370.032,213.4c-6.122,6.403-10.165,22.614-10.7,23.001-1.968,1.423-18.123-14.143-18.123-14.143l-6.108,7.42s7.294,7.987,15.693,16.01c8.667,8.278,12.904,9.072,17.483,2.485,4.197-6.036,13.859-26.946,13.859-26.946l-12.104-7.826Z" style="fill:#FFF6EC;" />
+            <path d="M370.032,213.4c-6.122,6.403-10.165,22.614-10.7,23.001-1.968,1.423-18.123-14.143-18.123-14.143l-6.108,7.42s7.294,7.987,15.693,16.01c8.667,8.278,12.904,9.072,17.483,2.485,4.197-6.036,13.859-26.946,13.859-26.946l-12.104-7.826Z" style="fill:#C7DCE8;" />
             <path d="M370.032,213.4c-6.122,6.403-10.165,22.614-10.7,23.001-1.968,1.423-18.123-14.143-18.123-14.143l-6.108,7.42s7.294,7.987,15.693,16.01c8.667,8.278,12.904,9.072,17.483,2.485,4.197-6.036,13.859-26.946,13.859-26.946l-12.104-7.826Z" style="fill:#fff; opacity:.8;" />
             <g>
               <path d="M342.053,224.919s.843-2.576-.193-4.564c-1.036-1.988-1.335-3.85-2.208-5.275s-1.238,.8-1.193,2.023c.045,1.223,.084,2.609-.84,2.495-.924-.114-7.328-4.923-8.627-4.936-1.299-.013-.507,1.088-.507,1.088,0,0-1.587-1.126-2.204-.619-.16,.132-.319,.698,.323,1.325,1.446,1.409,4.632,4.21,4.632,4.21-.18-.164-4.36-3.341-5.048-3.735-.899-.515-1.586-.299-1.868,.232-.401,.756,4.648,4.872,4.739,5.194,0,0-3.726-1.903-4.762-1.522-1.036,.381,1.415,1.781,3.186,2.952,1.623,1.073,4.669,3.29,6.425,4.221,2.164,1.147,3.875,1.431,5.693,.029,1.819-1.403,2.449-3.119,2.449-3.119Z" style="fill:#ffaf6b;" />
@@ -23,19 +23,19 @@
           </g>
           <g />
           <g />
-          <path d="M357.745,337.043v1.16s17.989,4.901,29.9,4.934,31.127-4.606,31.127-4.606c0,0,.157-39.06-5.934-55.789-6.067-16.662-13.875-24.105-13.875-24.105l-32.356,7.915c-3.097,6.735-4.333,20.451-5.414,34.749-1.981,11.819-3.132,23.762-3.446,35.742Z" style="fill:#FFF6EC;" />
+          <path d="M357.745,337.043v1.16s17.989,4.901,29.9,4.934,31.127-4.606,31.127-4.606c0,0,.157-39.06-5.934-55.789-6.067-16.662-13.875-24.105-13.875-24.105l-32.356,7.915c-3.097,6.735-4.333,20.451-5.414,34.749-1.981,11.819-3.132,23.762-3.446,35.742Z" style="fill:#C7DCE8;" />
           <g style="opacity:.3;">
             <path d="M370.019,220.424c-.923,1.576-1.239,2.474-1.818,4.29-.578,1.816-.896,5.119-1.039,6.825l3.117,.898c-.121-4.166-.139-7.847-.26-12.013Z" />
           </g>
-          <path d="M410.751,232.829l4.448-17.485c-3.244-4.841-18.614-8.561-18.614-8.561l-10.574,.578s-4.064,.907-7.544,2.042c-4.645,1.515-7.157,2.733-8.265,5.311,0,0-1.938,5.711-.773,17.479,.32,3.236,1.053,20.314,.15,25.872l-5.668,14.102c19.321,15.047,44.242-1.722,44.242-1.722-.869-2.657-3.864-8.063-4.256-10.66,.284-3.312,1.213-5.488,2.616-11.288,.271-1.12,3.768-14.58,4.238-15.668Z" style="fill:#FFF6EC;" />
+          <path d="M410.751,232.829l4.448-17.485c-3.244-4.841-18.614-8.561-18.614-8.561l-10.574,.578s-4.064,.907-7.544,2.042c-4.645,1.515-7.157,2.733-8.265,5.311,0,0-1.938,5.711-.773,17.479,.32,3.236,1.053,20.314,.15,25.872l-5.668,14.102c19.321,15.047,44.242-1.722,44.242-1.722-.869-2.657-3.864-8.063-4.256-10.66,.284-3.312,1.213-5.488,2.616-11.288,.271-1.12,3.768-14.58,4.238-15.668Z" style="fill:#C7DCE8;" />
           <g>
-            <path d="M360.665,322.844s-7.485,.536-7.485-3.755,9.66-49.885,10.73-57.663c1.07-7.778,6.122-48.009,6.122-48.009,1.695-2,5.048-3.017,8.434-4.014l-17.802,113.442Z" style="fill:#FFF6EC;" />
+            <path d="M360.665,322.844s-7.485,.536-7.485-3.755,9.66-49.885,10.73-57.663c1.07-7.778,6.122-48.009,6.122-48.009,1.695-2,5.048-3.017,8.434-4.014l-17.802,113.442Z" style="fill:#C7DCE8;" />
             <path d="M360.665,322.844s-7.485,.536-7.485-3.755,9.66-49.885,10.73-57.663c1.07-7.778,6.122-48.009,6.122-48.009,1.695-2,5.048-3.017,8.434-4.014l-17.802,113.442Z" style="fill:#fff; opacity:.8;" />
           </g>
           <path d="M369.048,247.014s-7.417-3.919-7.978-5.601c-.561-1.683-1.337-6.185,3.815-8.252,1.711-.686,4.722,.859,4.722,.859v12.219l-.559,.775Z" style="opacity:.3;" />
           <g>
             <g>
-              <path d="M401.9,208.306s-5.293,6.096-6.675,14.339-3.07,103.725-2.763,104.8c.307,1.075,29.013-.614,30.548-3.531,1.535-2.917-4.452-37.916-6.294-44.671-1.842-6.754-4.799-10.126-5.76-15.504-.98-5.481,4.803-50.321,4.525-48.154,.456-.516-8.059-6.73-13.581-7.28Z" style="fill:#FFF6EC;" />
+              <path d="M401.9,208.306s-5.293,6.096-6.675,14.339-3.07,103.725-2.763,104.8c.307,1.075,29.013-.614,30.548-3.531,1.535-2.917-4.452-37.916-6.294-44.671-1.842-6.754-4.799-10.126-5.76-15.504-.98-5.481,4.803-50.321,4.525-48.154,.456-.516-8.059-6.73-13.581-7.28Z" style="fill:#C7DCE8;" />
               <path d="M401.9,208.306s-5.293,6.096-6.675,14.339-3.07,103.725-2.763,104.8c.307,1.075,29.013-.614,30.548-3.531,1.535-2.917-4.452-37.916-6.294-44.671-1.842-6.754-4.799-10.126-5.76-15.504-.98-5.481,4.803-50.321,4.525-48.154,.456-.516-8.059-6.73-13.581-7.28Z" style="fill:#fff; opacity:.8;" />
             </g>
           </g>
@@ -44,7 +44,7 @@
             <polygon points="380.453 248.473 378.863 247.171 382.136 241.723 383.637 242.468 380.453 248.473" style="fill:#ffaf6b;" />
             <path d="M381.617,239.019c-1.153-1.782-1.853-2.219-3.315-3.121l-.013,2.732c-.881-.026-8.079-3.943-9.305-3.84-1.226,.102-.381,1.071-.381,1.071,0,0-1.595-.921-2.132-.388-.139,.138-.239,.686,.422,1.22,1.488,1.201,4.739,3.56,4.739,3.56-.184-.139-4.405-2.764-5.089-3.075-.893-.406-1.522-.142-1.74,.384-.311,.748,4.812,4.181,4.927,4.477,0,0-2.883-2.075-3.826-1.624-.943,.451,.801,1.857,2.574,2.804,1.625,.868,4.586,2.997,6.324,3.719,2.141,.89,3.779,1.007,5.37-.476,1.59-1.483,2.033-3.157,2.033-3.157,0,0,.567-2.503-.586-4.285Z" style="fill:#ffaf6b;" />
             <g>
-              <path d="M415.482,215.585c-5.082-4.65-9.223-.78-11.292,1.949-3.314,4.396-1.103,16.703-1.103,16.703l.024,.01c.091,6.024,.107,13.766-.178,14.131l-18.47-7.466-6.022,11.357s6.784,3.125,17.218,7.782c10.944,4.885,17.003,4.221,19.583-3.375,1.272-3.746,1.585-10.8,1.602-16.52h.001s1.801-21.686-1.363-24.571Z" style="fill:#FFF6EC;" />
+              <path d="M415.482,215.585c-5.082-4.65-9.223-.78-11.292,1.949-3.314,4.396-1.103,16.703-1.103,16.703l.024,.01c.091,6.024,.107,13.766-.178,14.131l-18.47-7.466-6.022,11.357s6.784,3.125,17.218,7.782c10.944,4.885,17.003,4.221,19.583-3.375,1.272-3.746,1.585-10.8,1.602-16.52h.001s1.801-21.686-1.363-24.571Z" style="fill:#C7DCE8;" />
               <path d="M415.482,215.585c-5.082-4.65-9.223-.78-11.292,1.949-3.314,4.396-1.103,16.703-1.103,16.703l.024,.01c.091,6.024,.107,13.766-.178,14.131l-18.47-7.466-6.022,11.357s6.784,3.125,17.218,7.782c10.944,4.885,17.003,4.221,19.583-3.375,1.272-3.746,1.585-10.8,1.602-16.52h.001s1.801-21.686-1.363-24.571Z" style="fill:#fff; opacity:.8;" />
             </g>
             <rect x="358.005" y="217.446" width="12.274" height="3.455" style="fill:#263238;" />
@@ -71,72 +71,76 @@
         </g>
       </g>
     </svg>
-    <g id="public-comment-avoidant" role="group" data-sequence="1" data-source-type="ASLI" opacity="0">
-      <rect x="72" y="299" width="390" height="170" fill="#351E2A" rx="20" opacity="0.32" />
-      <rect x="65" y="290" width="390" height="170" fill="#F8F3EA" rx="20" stroke="#C7DCE8" stroke-width="3" />
-      <circle cx="96" cy="322" r="18" fill="#351E2A" />
-      <circle cx="96" cy="315" r="6" fill="#C7DCE8" />
-      <path d="M84,331 Q96,317 108,331 Z" fill="#C7DCE8" />
-      <text x="128" y="328" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
+    <g id="public-comment-avoidant" role="group" data-sequence="1" data-source-type="ASLI" opacity="0" transform="rotate(-2.4 267.5 385.0)">
+      <rect x="72" y="309" width="405" height="170" fill="#351E2A" rx="20" opacity="0.32" />
+      <rect x="65" y="300" width="405" height="170" fill="#F8F3EA" rx="20" stroke="#C7DCE8" stroke-width="3" />
+      <rect x="68" y="320" width="7" height="130" fill="#A83F55" rx="3" />
+      <circle cx="96" cy="332" r="18" fill="#351E2A" />
+      <circle cx="96" cy="325" r="6" fill="#C7DCE8" />
+      <path d="M84,341 Q96,327 108,341 Z" fill="#C7DCE8" />
+      <text x="128" y="338" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
         <tspan x="128" dy="0">NAYA</tspan>
       </text>
-      <line x1="87" y1="350" x2="433" y2="350" stroke="#C7DCE8" stroke-width="2" stroke-linecap="round" />
-      <text x="260.0" y="400" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
-        <tspan x="260.0" dy="0">pengalaman gue pacaran</tspan>
+      <line x1="87" y1="360" x2="448" y2="360" stroke="#C7DCE8" stroke-width="2" stroke-linecap="round" />
+      <text x="267.5" y="410" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
+        <tspan x="267.5" dy="0">pengalaman gue pacaran</tspan>
       </text>
-      <text x="260.0" y="436" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
-        <tspan x="260.0" dy="0">sama orang avoidant sih</tspan>
+      <text x="267.5" y="446" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
+        <tspan x="267.5" dy="0">sama orang avoidant sih</tspan>
       </text>
       <animate attributeName="opacity" values="0;1" begin="3.0s" dur="0.25s" fill="freeze" />
     </g>
-    <g id="public-comment-toxic" role="group" data-sequence="2" data-source-type="ASLI" opacity="0">
-      <rect x="632" y="299" width="390" height="170" fill="#351E2A" rx="20" opacity="0.32" />
-      <rect x="625" y="290" width="390" height="170" fill="#F8F3EA" rx="20" stroke="#C7DCE8" stroke-width="3" />
-      <circle cx="656" cy="322" r="18" fill="#351E2A" />
-      <circle cx="656" cy="315" r="6" fill="#C7DCE8" />
-      <path d="M644,331 Q656,317 668,331 Z" fill="#C7DCE8" />
-      <text x="688" y="328" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
+    <g id="public-comment-toxic" role="group" data-sequence="2" data-source-type="ASLI" opacity="0" transform="rotate(1.8 820.0 435.0)">
+      <rect x="632" y="359" width="390" height="170" fill="#351E2A" rx="20" opacity="0.32" />
+      <rect x="625" y="350" width="390" height="170" fill="#F8F3EA" rx="20" stroke="#C7DCE8" stroke-width="3" />
+      <rect x="628" y="370" width="7" height="130" fill="#F2D98D" rx="3" />
+      <circle cx="656" cy="382" r="18" fill="#351E2A" />
+      <circle cx="656" cy="375" r="6" fill="#C7DCE8" />
+      <path d="M644,391 Q656,377 668,391 Z" fill="#C7DCE8" />
+      <text x="688" y="388" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
         <tspan x="688" dy="0">BAGAS</tspan>
       </text>
-      <line x1="647" y1="350" x2="993" y2="350" stroke="#C7DCE8" stroke-width="2" stroke-linecap="round" />
-      <text x="820.0" y="415" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
+      <line x1="647" y1="410" x2="993" y2="410" stroke="#C7DCE8" stroke-width="2" stroke-linecap="round" />
+      <text x="820.0" y="475" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
         <tspan x="820.0" dy="0">gua ngerasa lg “toxic” bgt.</tspan>
       </text>
       <animate attributeName="opacity" values="0;1" begin="8.0s" dur="0.25s" fill="freeze" />
     </g>
-    <g id="public-comment-depresi" role="group" data-sequence="3" data-source-type="ASLI" opacity="0">
-      <rect x="72" y="879" width="390" height="170" fill="#351E2A" rx="20" opacity="0.32" />
-      <rect x="65" y="870" width="390" height="170" fill="#F8F3EA" rx="20" stroke="#C7DCE8" stroke-width="3" />
-      <circle cx="96" cy="902" r="18" fill="#351E2A" />
-      <circle cx="96" cy="895" r="6" fill="#C7DCE8" />
-      <path d="M84,911 Q96,897 108,911 Z" fill="#C7DCE8" />
-      <text x="128" y="908" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
-        <tspan x="128" dy="0">RANI</tspan>
+    <g id="public-comment-depresi" role="group" data-sequence="3" data-source-type="ASLI" opacity="0" transform="rotate(2.1 265.0 935.0)">
+      <rect x="77" y="859" width="390" height="170" fill="#351E2A" rx="20" opacity="0.32" />
+      <rect x="70" y="850" width="390" height="170" fill="#F8F3EA" rx="20" stroke="#C7DCE8" stroke-width="3" />
+      <rect x="73" y="870" width="7" height="130" fill="#C7DCE8" rx="3" />
+      <circle cx="101" cy="882" r="18" fill="#351E2A" />
+      <circle cx="101" cy="875" r="6" fill="#C7DCE8" />
+      <path d="M89,891 Q101,877 113,891 Z" fill="#C7DCE8" />
+      <text x="133" y="888" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
+        <tspan x="133" dy="0">RANI</tspan>
       </text>
-      <line x1="87" y1="930" x2="433" y2="930" stroke="#C7DCE8" stroke-width="2" stroke-linecap="round" />
-      <text x="260.0" y="995" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
-        <tspan x="260.0" dy="0">depresi dikira sedih dll</tspan>
+      <line x1="92" y1="910" x2="438" y2="910" stroke="#C7DCE8" stroke-width="2" stroke-linecap="round" />
+      <text x="265.0" y="975" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="23" font-weight="600" text-anchor="middle" letter-spacing="0">
+        <tspan x="265.0" dy="0">depresi dikira sedih dll</tspan>
       </text>
       <animate attributeName="opacity" values="0;1" begin="13.0s" dur="0.25s" fill="freeze" />
     </g>
-    <g id="public-comment-narcissistic" role="group" data-sequence="4" data-source-type="TIRUAN (bukan komentar asli)" opacity="0">
-      <rect x="632" y="879" width="390" height="170" fill="#351E2A" rx="20" opacity="0.32" />
-      <rect x="625" y="870" width="390" height="170" fill="#F8F3EA" rx="20" stroke="#C7DCE8" stroke-width="3" />
-      <circle cx="656" cy="902" r="18" fill="#351E2A" />
-      <circle cx="656" cy="895" r="6" fill="#C7DCE8" />
-      <path d="M644,911 Q656,897 668,911 Z" fill="#C7DCE8" />
-      <text x="688" y="908" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
-        <tspan x="688" dy="0">DITO</tspan>
+    <g id="public-comment-narcissistic" role="group" data-sequence="4" data-source-type="TIRUAN (bukan komentar asli)" opacity="0" transform="rotate(-1.7 817.5 950.0)">
+      <rect x="627" y="874" width="395" height="170" fill="#351E2A" rx="20" opacity="0.32" />
+      <rect x="620" y="865" width="395" height="170" fill="#F8F3EA" rx="20" stroke="#C7DCE8" stroke-width="3" />
+      <rect x="623" y="885" width="7" height="130" fill="#A83F55" rx="3" />
+      <circle cx="651" cy="897" r="18" fill="#351E2A" />
+      <circle cx="651" cy="890" r="6" fill="#C7DCE8" />
+      <path d="M639,906 Q651,892 663,906 Z" fill="#C7DCE8" />
+      <text x="683" y="903" fill="#351E2A" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="0.9">
+        <tspan x="683" dy="0">DITO</tspan>
       </text>
-      <line x1="647" y1="930" x2="993" y2="930" stroke="#C7DCE8" stroke-width="2" stroke-linecap="round" />
-      <text x="820.0" y="966" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0">
-        <tspan x="820.0" dy="0">Nggak sesuai ekspektasi</tspan>
+      <line x1="642" y1="925" x2="993" y2="925" stroke="#C7DCE8" stroke-width="2" stroke-linecap="round" />
+      <text x="817.5" y="961" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0">
+        <tspan x="817.5" dy="0">Nggak sesuai ekspektasi</tspan>
       </text>
-      <text x="820.0" y="993" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0">
-        <tspan x="820.0" dy="0">dikit, langsung dibilang</tspan>
+      <text x="817.5" y="988" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0">
+        <tspan x="817.5" dy="0">dikit, langsung dibilang</tspan>
       </text>
-      <text x="820.0" y="1020" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0">
-        <tspan x="820.0" dy="0">narcissistic.</tspan>
+      <text x="817.5" y="1015" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle" letter-spacing="0">
+        <tspan x="817.5" dy="0">narcissistic.</tspan>
       </text>
       <animate attributeName="opacity" values="0;1" begin="18.0s" dur="0.25s" fill="freeze" />
     </g>

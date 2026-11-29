@@ -136,9 +136,27 @@ def main():
     style_run(r, "DM Sans", 9, "#351E2A")
 
     doc.add_page_break()
+    add_heading(doc, "02  ·  VISUAL GRAMMAR", 16)
+    visual_rules = [
+        ("One focal point per frame.", "Scale the character, comment, or key line that carries the beat; let supporting objects frame that focal point."),
+        ("Editorial asymmetry.", "Alternate left and right illustration placement, vary card widths, and use controlled rotation or offset layers instead of repeating identical centered panels."),
+        ("Type creates the hierarchy.", "Let Space Grotesk carry one clear headline; keep dialogue and explanations in readable DM Sans, with IBM Plex Mono reserved for small metadata-like on-screen labels."),
+        ("Paper and print cues stay quiet.", "Use clipped corners, paper mats, thin rules, offset shadows, and one small accent at a time. Avoid interface chrome that does not belong to the scene."),
+        ("Illustrations remain natural.", "Recolor and adapt source SVGs as needed, then inspect them at portrait playback size. Keep recognizable anatomy, proportions, poses, and clean joints; revise any edit that looks awkward."),
+        ("The script controls the frame.", "Keep VO verbatim. Scene frames show only animation composition, source art, props, and audience-facing text; board titles and production notes stay outside the artwork."),
+    ]
+    for title_text, body in visual_rules:
+        p = doc.add_paragraph()
+        p.paragraph_format.space_after = Pt(5)
+        r = p.add_run(title_text + "  ")
+        style_run(r, "Space Grotesk", 9, "#A83F55", True)
+        r = p.add_run(body)
+        style_run(r, "DM Sans", 9, "#351E2A")
+
     p = doc.add_paragraph()
+    p.paragraph_format.space_before = Pt(8)
     p.paragraph_format.space_after = Pt(2)
-    r = p.add_run("SCENE RECIPES")
+    r = p.add_run("03  ·  SCENE RECIPES")
     style_run(r, "Space Grotesk", 25, "#351E2A", True)
     p = doc.add_paragraph()
     p.paragraph_format.space_after = Pt(12)
@@ -146,13 +164,13 @@ def main():
     style_run(r, "DM Sans", 10, "#351E2A")
 
     recipes = [
-        ("01 · THE HOOK", "Black Cherry; Warm Cream comment cards; Butter Yellow emphasis; Cherry Red misused terms.", "Space Grotesk headline, DM Sans comments. Presenter placeholder and four generic comment crops."),
-        ("02 · WHAT IS THERAPY SPEAK?", "Warm Cream room; Black Cherry phone. 02B cloud uses Black Cherry, cream text, Cherry Red script terms, limited Yellow / Blue accents.", "Space Grotesk hero hashtags, DM Sans medium tags, IBM Plex Mono micro tags. Keep cloud dense and chaotic."),
-        ("03 · WHEN LABELS GO WRONG", "Powder Blue case fields; Warm Cream panels; Cherry Red mistaken labels; Muted Sage corrections; Butter Yellow insight.", "One existing Storyset illustration per independent case. Keep the three cases separate."),
-        ("04 · THE IMPACT", "Warm Cream scene; Powder Blue Raka; Muted Sage Dina; Cherry Red labels / conflict; Butter Yellow emphasis.", "One continuous Raka–Dina story across the five script beats. Never present a diagnosis as fact."),
-        ("05 · ETHICAL PERSPECTIVE", "Black Cherry outside the Warm Cream digital page; Cherry Red article markers; Powder Blue page details; Butter Yellow highlights.", "Online Document · Rafiki plus four editable article cards and simple vector icons."),
-        ("06 · WHAT TO DO INSTEAD", "Butter Yellow field; Warm Cream cards; Cherry Red step numbers; Powder Blue art panels; Muted Sage support labels.", "Three exact checklist lines, each paired with an existing Storyset illustration."),
-        ("07 · CLOSING", "Black Cherry field; Warm Cream title; Powder Blue THINK; Butter Yellow LABEL; Muted Sage responsible-use line.", "Existing Feeling Blue and Social Interaction illustrations; title and editable creator identity slot."),
+        ("01 · THE HOOK", "Black Cherry; Warm Cream comment crops, staggered around the centered presenter; Butter Yellow and Powder Blue tabs.", "A single live-presenter composition; controlled card rotation adds editorial energy without a presenter frame."),
+        ("02 · WHAT IS THERAPY SPEAK?", "Warm Cream room and Black Cherry phone; dense type cloud; staggered Warm Cream and Cherry Red statement panels.", "Keep the hashtag cloud chaotic, then shift to an asymmetric statement pair with one large typographic payoff."),
+        ("03 · WHEN LABELS GO WRONG", "Powder Blue case fields; Warm Cream source-art mats; Cherry Red label stickers; Muted Sage reality cards.", "Three independent Storyset cases with the same editorial framing logic, without repeating a flat banner template."),
+        ("04 · THE IMPACT", "Warm Cream; Powder Blue Raka; Muted Sage Dina; Cherry Red labels / conflict; Butter Yellow insight.", "One connected Raka–Dina story. Reuse source characters and recurring post / speech-card motifs; never assert a diagnosis."),
+        ("05 · ETHICAL PERSPECTIVE", "Warm Cream document page on Black Cherry; one hero article, paired compact cards, and a wide closing card.", "Online Document · Rafiki anchors the page; article hierarchy follows the order of the spoken clauses."),
+        ("06 · WHAT TO DO INSTEAD", "Butter Yellow field; larger Warm Cream cards; Cherry Red step numbers; alternating Powder Blue art panels.", "Three exact checklist lines with illustration placement alternating to create a readable editorial rhythm."),
+        ("07 · CLOSING", "Black Cherry field; Warm Cream title; Powder Blue THINK; Butter Yellow LABEL; Muted Sage responsible-use line.", "Existing Feeling Blue and Social Interaction illustrations sit beneath a decisive typographic close."),
     ]
     cards = doc.add_table(rows=0, cols=2)
     cards.autofit = False
