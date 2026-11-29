@@ -378,7 +378,7 @@ def add_scene2_captions() -> None:
             timeline_marker = f'  window.__timelines["{comp_id}"] = tl;'
             injection_end = original.find(timeline_marker, injection_start)
             if injection_start >= 0 and injection_end >= 0:
-                original = original[:injection_start] + original[injection_end:]
+                original = original[:injection_start].rstrip() + "\n" + original[injection_end:]
         css_end = "svg{display:block;width:100%;height:100%;overflow:hidden}"
         if css_end in original:
             extra_css = ""
@@ -394,6 +394,14 @@ def add_scene2_captions() -> None:
         if root_end not in original:
             root_end = "</svg>\n</div>\n<script>"
         markup = add_caption_markup(comp_id, voice, duration)
+        if comp_id == "scene-02b":
+            # The Scene 2B word cloud is intentionally full-frame; its persistent
+            # lower-third caption is allowed to cover only this composition's tags.
+            markup = markup.replace(
+                'id="caption-box"',
+                'id="caption-box" data-layout-allow-occlusion="true"',
+                1,
+            )
         if root_end in original:
             original = original.replace(root_end, "</svg>\n" + markup + "\n</div>\n<script>", 1)
         else:

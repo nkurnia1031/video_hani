@@ -918,9 +918,20 @@ def build_scene_2b(scene):
                     data_order=index + 1, data_script_term=str(is_script).lower(), opacity="0")
         family = ("Space Grotesk, sans-serif" if is_script else
                   "IBM Plex Mono, monospace" if size <= 34 else "DM Sans, sans-serif")
-        node = add(group, "text", x=x, y=y, fill=color, font_family=family,
-                   font_size=size, font_weight=700, text_anchor="middle",
-                   letter_spacing="-0.055em" if is_script else "-0.035em")
+        text_attrs = {
+            "x": x, "y": y, "fill": WARM_CREAM if is_script else color,
+            "font_family": family, "font_size": size, "font_weight": 700,
+            "text_anchor": "middle",
+            "letter_spacing": "-0.055em" if is_script else "-0.035em",
+            # Overlap is an explicit part of this chaotic word-cloud treatment.
+            "data_layout_allow_overlap": "true",
+        }
+        if is_script:
+            text_attrs.update({
+                "stroke": CHERRY_RED, "stroke_width": 3.5,
+                "stroke_linejoin": "round", "paint_order": "stroke fill",
+            })
+        node = add(group, "text", **text_attrs)
         node.text = word
         # The shrinking gaps make the initial trickle accelerate into a dense pile.
         delay = 0.38 * (1 - 0.92 ** index) / (1 - 0.92)

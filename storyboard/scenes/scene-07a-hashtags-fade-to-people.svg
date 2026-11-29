@@ -11,227 +11,227 @@
   <rect x="0" y="0" width="1080" height="1920" fill="#351E2A" rx="0" id="scene-background" />
   <g id="short-video-safe-composition" transform="translate(45.34 33.51) scale(0.94400)">
     <g id="word-cloud-tag-01" transform="rotate(1 225 587)" data-word="#redflag" data-order="1" data-script-term="false" opacity="0">
-      <text x="225" y="587" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#redflag</text>
+      <text x="225" y="587" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#redflag</text>
       <animate attributeName="opacity" values="0;1" begin="0.00s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-02" transform="rotate(18 455 789)" data-word="#healing" data-order="2" data-script-term="false" opacity="0">
-      <text x="455" y="789" fill="#C7DCE8" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#healing</text>
+      <text x="455" y="789" fill="#C7DCE8" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#healing</text>
       <animate attributeName="opacity" values="0;1" begin="0.38s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-03" transform="rotate(-24 691 892)" data-word="#baper" data-order="3" data-script-term="false" opacity="0">
-      <text x="691" y="892" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#baper</text>
+      <text x="691" y="892" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#baper</text>
       <animate attributeName="opacity" values="0;1" begin="0.73s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-04" transform="rotate(5 240 485)" data-word="#overthinking" data-order="4" data-script-term="false" opacity="0">
-      <text x="240" y="485" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#overthinking</text>
+      <text x="240" y="485" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#overthinking</text>
       <animate attributeName="opacity" values="0;1" begin="1.05s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-05" transform="rotate(-5 576 892)" data-word="#triggered" data-order="5" data-script-term="false" opacity="0">
-      <text x="576" y="892" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#triggered</text>
+      <text x="576" y="892" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#triggered</text>
       <animate attributeName="opacity" values="0;1" begin="1.35s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-06" transform="rotate(14 909 638)" data-word="#insecure" data-order="6" data-script-term="false" opacity="0">
-      <text x="909" y="638" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#insecure</text>
+      <text x="909" y="638" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#insecure</text>
       <animate attributeName="opacity" values="0;1" begin="1.62s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-07" transform="rotate(-25 479 642)" data-word="#boundaries" data-order="7" data-script-term="false" opacity="0">
-      <text x="479" y="642" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#boundaries</text>
+      <text x="479" y="642" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#boundaries</text>
       <animate attributeName="opacity" values="0;1" begin="1.87s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-08" transform="rotate(-30 292 1209)" data-word="#manipulatif" data-order="8" data-script-term="false" opacity="0">
-      <text x="292" y="1209" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#manipulatif</text>
+      <text x="292" y="1209" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#manipulatif</text>
       <animate attributeName="opacity" values="0;1" begin="2.10s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-09" transform="rotate(21 504 864)" data-word="#selflove" data-order="9" data-script-term="false" opacity="0">
-      <text x="504" y="864" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#selflove</text>
+      <text x="504" y="864" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#selflove</text>
       <animate attributeName="opacity" values="0;1" begin="2.31s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-10" transform="rotate(20 863 1189)" data-word="#cutoff" data-order="10" data-script-term="false" opacity="0">
-      <text x="863" y="1189" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#cutoff</text>
+      <text x="863" y="1189" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#cutoff</text>
       <animate attributeName="opacity" values="0;1" begin="2.51s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-11" transform="rotate(22 617 408)" data-word="#mentalhealth" data-order="11" data-script-term="false" opacity="0">
-      <text x="617" y="408" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#mentalhealth</text>
+      <text x="617" y="408" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#mentalhealth</text>
       <animate attributeName="opacity" values="0;1" begin="2.69s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-12" transform="rotate(22 359 496)" data-word="#ghosting" data-order="12" data-script-term="false" opacity="0">
-      <text x="359" y="496" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#ghosting</text>
+      <text x="359" y="496" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#ghosting</text>
       <animate attributeName="opacity" values="0;1" begin="2.85s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-13" transform="rotate(-9 408 669)" data-word="#toxicrelationship" data-order="13" data-script-term="false" opacity="0">
-      <text x="408" y="669" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#toxicrelationship</text>
+      <text x="408" y="669" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#toxicrelationship</text>
       <animate attributeName="opacity" values="0;1" begin="3.00s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-14" transform="rotate(-28 598 1084)" data-word="#attachmentstyle" data-order="14" data-script-term="false" opacity="0">
-      <text x="598" y="1084" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#attachmentstyle</text>
+      <text x="598" y="1084" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#attachmentstyle</text>
       <animate attributeName="opacity" values="0;1" begin="3.14s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-15" transform="rotate(-6 568 867)" data-word="#situationship" data-order="15" data-script-term="false" opacity="0">
-      <text x="568" y="867" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#situationship</text>
+      <text x="568" y="867" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#situationship</text>
       <animate attributeName="opacity" values="0;1" begin="3.27s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-16" transform="rotate(-7 696 813)" data-word="#lovebombing" data-order="16" data-script-term="false" opacity="0">
-      <text x="696" y="813" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#lovebombing</text>
+      <text x="696" y="813" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#lovebombing</text>
       <animate attributeName="opacity" values="0;1" begin="3.39s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-17" transform="rotate(-16 611 755)" data-word="#selfdiagnose" data-order="17" data-script-term="false" opacity="0">
-      <text x="611" y="755" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#selfdiagnose</text>
+      <text x="611" y="755" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#selfdiagnose</text>
       <animate attributeName="opacity" values="0;1" begin="3.50s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-18" transform="rotate(13 435 878)" data-word="#traumaresponse" data-order="18" data-script-term="false" opacity="0">
-      <text x="435" y="878" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#traumaresponse</text>
+      <text x="435" y="878" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#traumaresponse</text>
       <animate attributeName="opacity" values="0;1" begin="3.60s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-19" transform="rotate(7 500 625)" data-word="#innerchild" data-order="19" data-script-term="false" opacity="0">
-      <text x="500" y="625" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#innerchild</text>
+      <text x="500" y="625" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#innerchild</text>
       <animate attributeName="opacity" values="0;1" begin="3.69s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-20" transform="rotate(25 381 935)" data-word="#relationshipgoals" data-order="20" data-script-term="false" opacity="0">
-      <text x="381" y="935" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#relationshipgoals</text>
+      <text x="381" y="935" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#relationshipgoals</text>
       <animate attributeName="opacity" values="0;1" begin="3.78s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-21" transform="rotate(1 570 824)" data-word="#psychologytok" data-order="21" data-script-term="false" opacity="0">
-      <text x="570" y="824" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#psychologytok</text>
+      <text x="570" y="824" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#psychologytok</text>
       <animate attributeName="opacity" values="0;1" begin="3.85s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-22" transform="rotate(23 705 383)" data-word="#healingjourney" data-order="22" data-script-term="false" opacity="0">
-      <text x="705" y="383" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#healingjourney</text>
+      <text x="705" y="383" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#healingjourney</text>
       <animate attributeName="opacity" values="0;1" begin="3.93s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-23" transform="rotate(5 793 353)" data-word="#validasi" data-order="23" data-script-term="false" opacity="0">
-      <text x="793" y="353" fill="#C7DCE8" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#validasi</text>
+      <text x="793" y="353" fill="#C7DCE8" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#validasi</text>
       <animate attributeName="opacity" values="0;1" begin="3.99s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-24" transform="rotate(12 630 334)" data-word="#capekmental" data-order="24" data-script-term="false" opacity="0">
-      <text x="630" y="334" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#capekmental</text>
+      <text x="630" y="334" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#capekmental</text>
       <animate attributeName="opacity" values="0;1" begin="4.05s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-25" transform="rotate(-18 458 1164)" data-word="#sadboy" data-order="25" data-script-term="false" opacity="0">
-      <text x="458" y="1164" fill="#F2D98D" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#sadboy</text>
+      <text x="458" y="1164" fill="#F2D98D" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#sadboy</text>
       <animate attributeName="opacity" values="0;1" begin="4.11s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-26" transform="rotate(7 360 509)" data-word="#sadgirl" data-order="26" data-script-term="false" opacity="0">
-      <text x="360" y="509" fill="#C7DCE8" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#sadgirl</text>
+      <text x="360" y="509" fill="#C7DCE8" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#sadgirl</text>
       <animate attributeName="opacity" values="0;1" begin="4.16s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-27" transform="rotate(2 586 504)" data-word="#peoplepleaser" data-order="27" data-script-term="false" opacity="0">
-      <text x="586" y="504" fill="#F2D98D" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#peoplepleaser</text>
+      <text x="586" y="504" fill="#F2D98D" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#peoplepleaser</text>
       <animate attributeName="opacity" values="0;1" begin="4.21s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-28" transform="rotate(7 362 418)" data-word="#narsis" data-order="28" data-script-term="false" opacity="0">
-      <text x="362" y="418" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#narsis</text>
+      <text x="362" y="418" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#narsis</text>
       <animate attributeName="opacity" values="0;1" begin="4.25s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-29" transform="rotate(-18 599 1185)" data-word="#emosional" data-order="29" data-script-term="false" opacity="0">
-      <text x="599" y="1185" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#emosional</text>
+      <text x="599" y="1185" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#emosional</text>
       <animate attributeName="opacity" values="0;1" begin="4.29s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-30" transform="rotate(-8 463 542)" data-word="#coping" data-order="30" data-script-term="false" opacity="0">
-      <text x="463" y="542" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#coping</text>
+      <text x="463" y="542" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#coping</text>
       <animate attributeName="opacity" values="0;1" begin="4.33s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-31" transform="rotate(28 235 830)" data-word="#anxiety" data-order="31" data-script-term="false" opacity="0">
-      <text x="235" y="830" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#anxiety</text>
+      <text x="235" y="830" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#anxiety</text>
       <animate attributeName="opacity" values="0;1" begin="4.36s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-32" transform="rotate(-23 335 615)" data-word="#burnout" data-order="32" data-script-term="false" opacity="0">
-      <text x="335" y="615" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#burnout</text>
+      <text x="335" y="615" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#burnout</text>
       <animate attributeName="opacity" values="0;1" begin="4.39s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-33" transform="rotate(9 678 738)" data-word="#selfcare" data-order="33" data-script-term="false" opacity="0">
-      <text x="678" y="738" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#selfcare</text>
+      <text x="678" y="738" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#selfcare</text>
       <animate attributeName="opacity" values="0;1" begin="4.42s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-34" transform="rotate(18 180 1228)" data-word="#healingera" data-order="34" data-script-term="false" opacity="0">
-      <text x="180" y="1228" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#healingera</text>
+      <text x="180" y="1228" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#healingera</text>
       <animate attributeName="opacity" values="0;1" begin="4.45s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-35" transform="rotate(-20 472 1115)" data-word="#redflagcheck" data-order="35" data-script-term="false" opacity="0">
-      <text x="472" y="1115" fill="#F2D98D" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#redflagcheck</text>
+      <text x="472" y="1115" fill="#F2D98D" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#redflagcheck</text>
       <animate attributeName="opacity" values="0;1" begin="4.47s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-36" transform="rotate(-10 712 1082)" data-word="#staystrong" data-order="36" data-script-term="false" opacity="0">
-      <text x="712" y="1082" fill="#F2D98D" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#staystrong</text>
+      <text x="712" y="1082" fill="#F2D98D" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#staystrong</text>
       <animate attributeName="opacity" values="0;1" begin="4.49s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-37" transform="rotate(18 190 814)" data-word="#relatable" data-order="37" data-script-term="false" opacity="0">
-      <text x="190" y="814" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#relatable</text>
+      <text x="190" y="814" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#relatable</text>
       <animate attributeName="opacity" values="0;1" begin="4.51s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-38" transform="rotate(20 599 418)" data-word="#fyp" data-order="38" data-script-term="false" opacity="0">
-      <text x="599" y="418" fill="#C7DCE8" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#fyp</text>
+      <text x="599" y="418" fill="#C7DCE8" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#fyp</text>
       <animate attributeName="opacity" values="0;1" begin="4.53s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-39" transform="rotate(25 786 405)" data-word="#curhat" data-order="39" data-script-term="false" opacity="0">
-      <text x="786" y="405" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#curhat</text>
+      <text x="786" y="405" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#curhat</text>
       <animate attributeName="opacity" values="0;1" begin="4.55s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-40" transform="rotate(-24 761 1098)" data-word="#overreacting" data-order="40" data-script-term="false" opacity="0">
-      <text x="761" y="1098" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#overreacting</text>
+      <text x="761" y="1098" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#overreacting</text>
       <animate attributeName="opacity" values="0;1" begin="4.57s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-41" transform="rotate(-5 686 836)" data-word="#silenttreatment" data-order="41" data-script-term="false" opacity="0">
-      <text x="686" y="836" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#silenttreatment</text>
+      <text x="686" y="836" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#silenttreatment</text>
       <animate attributeName="opacity" values="0;1" begin="4.58s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-42" transform="rotate(-21 451 586)" data-word="#selfdiagnosis" data-order="42" data-script-term="false" opacity="0">
-      <text x="451" y="586" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#selfdiagnosis</text>
+      <text x="451" y="586" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#selfdiagnosis</text>
       <animate attributeName="opacity" values="0;1" begin="4.59s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-43" transform="rotate(-27 594 603)" data-word="#innerwork" data-order="43" data-script-term="false" opacity="0">
-      <text x="594" y="603" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#innerwork</text>
+      <text x="594" y="603" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#innerwork</text>
       <animate attributeName="opacity" values="0;1" begin="4.61s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-44" transform="rotate(-25 768 1144)" data-word="#emositidakstabil" data-order="44" data-script-term="false" opacity="0">
-      <text x="768" y="1144" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#emositidakstabil</text>
+      <text x="768" y="1144" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#emositidakstabil</text>
       <animate attributeName="opacity" values="0;1" begin="4.62s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-45" transform="rotate(0 338 1188)" data-word="#cintasehat" data-order="45" data-script-term="false" opacity="0">
-      <text x="338" y="1188" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#cintasehat</text>
+      <text x="338" y="1188" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#cintasehat</text>
       <animate attributeName="opacity" values="0;1" begin="4.63s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-46" transform="rotate(25 536 945)" data-word="#toxicbehavior" data-order="46" data-script-term="false" opacity="0">
-      <text x="536" y="945" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#toxicbehavior</text>
+      <text x="536" y="945" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="44" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#toxicbehavior</text>
       <animate attributeName="opacity" values="0;1" begin="4.64s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-47" transform="rotate(17 420 1002)" data-word="#emotionaldamage" data-order="47" data-script-term="false" opacity="0">
-      <text x="420" y="1002" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#emotionaldamage</text>
+      <text x="420" y="1002" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#emotionaldamage</text>
       <animate attributeName="opacity" values="0;1" begin="4.65s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-48" transform="rotate(-1 619 774)" data-word="#marup" data-order="48" data-script-term="false" opacity="0">
-      <text x="619" y="774" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#marup</text>
+      <text x="619" y="774" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#marup</text>
       <animate attributeName="opacity" values="0;1" begin="4.66s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-49" transform="rotate(13 574 397)" data-word="#detachment" data-order="49" data-script-term="false" opacity="0">
-      <text x="574" y="397" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#detachment</text>
+      <text x="574" y="397" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#detachment</text>
       <animate attributeName="opacity" values="0;1" begin="4.66s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-50" transform="rotate(-17 259 1200)" data-word="#unhealed" data-order="50" data-script-term="false" opacity="0">
-      <text x="259" y="1200" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em">#unhealed</text>
+      <text x="259" y="1200" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="-0.035em" data-layout-allow-overlap="true">#unhealed</text>
       <animate attributeName="opacity" values="0;1" begin="4.67s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-51" transform="rotate(-18 310 435)" data-word="#narcissist" data-order="51" data-script-term="true" opacity="0">
-      <text x="310" y="435" fill="#A83F55" font-family="Space Grotesk, sans-serif" font-size="98" font-weight="700" text-anchor="middle" letter-spacing="-0.055em">#narcissist</text>
+      <text x="310" y="435" fill="#F8F3EA" font-family="Space Grotesk, sans-serif" font-size="98" font-weight="700" text-anchor="middle" letter-spacing="-0.055em" data-layout-allow-overlap="true" stroke="#A83F55" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke fill">#narcissist</text>
       <animate attributeName="opacity" values="0;1" begin="4.68s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-52" transform="rotate(17 790 510)" data-word="#trauma" data-order="52" data-script-term="true" opacity="0">
-      <text x="790" y="510" fill="#A83F55" font-family="Space Grotesk, sans-serif" font-size="84" font-weight="700" text-anchor="middle" letter-spacing="-0.055em">#trauma</text>
+      <text x="790" y="510" fill="#F8F3EA" font-family="Space Grotesk, sans-serif" font-size="84" font-weight="700" text-anchor="middle" letter-spacing="-0.055em" data-layout-allow-overlap="true" stroke="#A83F55" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke fill">#trauma</text>
       <animate attributeName="opacity" values="0;1" begin="4.68s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-53" transform="rotate(-11 740 1170)" data-word="#depressed" data-order="53" data-script-term="true" opacity="0">
-      <text x="740" y="1170" fill="#A83F55" font-family="Space Grotesk, sans-serif" font-size="94" font-weight="700" text-anchor="middle" letter-spacing="-0.055em">#depressed</text>
+      <text x="740" y="1170" fill="#F8F3EA" font-family="Space Grotesk, sans-serif" font-size="94" font-weight="700" text-anchor="middle" letter-spacing="-0.055em" data-layout-allow-overlap="true" stroke="#A83F55" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke fill">#depressed</text>
       <animate attributeName="opacity" values="0;1" begin="4.69s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-54" transform="rotate(-12 510 690)" data-word="#toxic" data-order="54" data-script-term="true" opacity="0">
-      <text x="510" y="690" fill="#A83F55" font-family="Space Grotesk, sans-serif" font-size="150" font-weight="700" text-anchor="middle" letter-spacing="-0.055em">#toxic</text>
+      <text x="510" y="690" fill="#F8F3EA" font-family="Space Grotesk, sans-serif" font-size="150" font-weight="700" text-anchor="middle" letter-spacing="-0.055em" data-layout-allow-overlap="true" stroke="#A83F55" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke fill">#toxic</text>
       <animate attributeName="opacity" values="0;1" begin="4.69s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-55" transform="rotate(9 550 930)" data-word="#gaslighting" data-order="55" data-script-term="true" opacity="0">
-      <text x="550" y="930" fill="#A83F55" font-family="Space Grotesk, sans-serif" font-size="132" font-weight="700" text-anchor="middle" letter-spacing="-0.055em">#gaslighting</text>
+      <text x="550" y="930" fill="#F8F3EA" font-family="Space Grotesk, sans-serif" font-size="132" font-weight="700" text-anchor="middle" letter-spacing="-0.055em" data-layout-allow-overlap="true" stroke="#A83F55" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke fill">#gaslighting</text>
       <animate attributeName="opacity" values="0;1" begin="4.70s" dur="0.10s" fill="freeze" />
     </g>
     <g id="word-cloud-tag-56" transform="rotate(-19 450 1110)" data-word="#avoidant" data-order="56" data-script-term="true" opacity="0">
-      <text x="450" y="1110" fill="#A83F55" font-family="Space Grotesk, sans-serif" font-size="120" font-weight="700" text-anchor="middle" letter-spacing="-0.055em">#avoidant</text>
+      <text x="450" y="1110" fill="#F8F3EA" font-family="Space Grotesk, sans-serif" font-size="120" font-weight="700" text-anchor="middle" letter-spacing="-0.055em" data-layout-allow-overlap="true" stroke="#A83F55" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke fill">#avoidant</text>
       <animate attributeName="opacity" values="0;1" begin="4.70s" dur="0.10s" fill="freeze" />
     </g>
   </g>
