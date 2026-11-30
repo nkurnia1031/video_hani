@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="id" data-type="software" data-site-kind="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="description" content="Bandingkan render Scene 2 dari HyperFrames dan Rive dengan VO, musik, dan efek suara yang sama.">
+  <meta name="theme-color" content="#F8F3EA">
+  <title>Perbandingan Animasi Scene 2 · Rive dan HyperFrames</title>
+  <style>
+    @font-face{font-family:"Space Grotesk";src:url("assets/SpaceGrotesk-Variable.ttf") format("truetype");font-weight:300 700;font-display:swap}
+    @font-face{font-family:"DM Sans";src:url("assets/DMSans-Variable.ttf") format("truetype");font-weight:300 700;font-display:swap}
+    @font-face{font-family:"IBM Plex Mono";src:url("assets/IBMPlexMono-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+    :root{color-scheme:light;--ink:#351E2A;--red:#A83F55;--gold:#F2D98D;--blue:#C7DCE8;--cream:#F8F3EA;--sage:#A8B5A0;--line:rgb(53 30 42 / 18%);font-family:"DM Sans",sans-serif;background:var(--cream);color:var(--ink)}
+    *{box-sizing:border-box}
+    body{margin:0;min-width:320px;background:var(--cream);color:var(--ink)}
+    a{color:inherit}
+    .page{width:min(100% - 48px,1240px);margin:0 auto}
+    .topbar{height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:12px;font:700 11px/1 "Space Grotesk",sans-serif;letter-spacing:.13em;text-transform:uppercase;text-decoration:none}
+    .mark{display:grid;width:34px;height:34px;place-items:center;border-radius:10px;background:var(--ink);color:var(--gold);letter-spacing:0}
+    .back{font-size:13px;font-weight:700;text-underline-offset:4px}
+    main{padding:clamp(26px,4vw,48px) 0 36px}
+    .hero{max-width:790px;margin:0 auto 28px;text-align:center;animation:arrive .55s cubic-bezier(.2,.75,.25,1) both}
+    .eyebrow{margin:0 0 12px;color:var(--red);font:700 11px/1.4 "IBM Plex Mono",monospace;letter-spacing:.11em;text-transform:uppercase}
+    h1{margin:0;font:600 clamp(32px,4vw,52px)/1.04 "Space Grotesk",sans-serif;letter-spacing:-.045em}
+    .lede{max-width:660px;margin:14px auto 0;color:rgb(53 30 42 / 76%);font-size:15px;line-height:1.55}
+    .facts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:17px auto 0}
+    .fact{padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:rgb(255 255 255 / 46%);font:500 10px/1.2 "IBM Plex Mono",monospace}
+    .compare{display:grid;grid-template-columns:repeat(2,minmax(0,360px));justify-content:center;gap:18px}
+    .render{min-width:0;padding:12px;border:1px solid var(--line);border-radius:16px;background:#fffdf8;box-shadow:0 12px 34px rgb(53 30 42 / 8%);transition:transform .2s ease,border-color .2s ease}
+    .render:hover{transform:translateY(-2px);border-color:rgb(168 63 85 / 55%)}
+    .render-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:4px 3px 11px}
+    h2{margin:0;font:600 18px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.02em}
+    .render-kind{display:block;margin-top:4px;color:rgb(53 30 42 / 64%);font:400 10px/1.4 "IBM Plex Mono",monospace}
+    .resolution{flex:none;padding:6px 8px;border-radius:6px;background:rgb(199 220 232 / 45%);font:400 9px/1 "IBM Plex Mono",monospace}
+    video{display:block;width:100%;aspect-ratio:9/16;background:#351E2A;object-fit:contain;border-radius:9px}
+    .player-help{margin:9px 2px 1px;color:rgb(53 30 42 / 64%);font-size:10px;line-height:1.4}
+    .details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px auto 0;max-width:1120px}
+    .detail{padding:15px 16px;border-top:2px solid var(--sage);background:rgb(168 181 160 / 13%)}
+    .detail:nth-child(2){border-color:var(--gold);background:rgb(242 217 141 / 18%)}
+    .detail:nth-child(3){border-color:var(--blue);background:rgb(199 220 232 / 30%)}
+    .detail h3{margin:0 0 6px;font:600 13px/1.3 "Space Grotesk",sans-serif}
+    .detail p{margin:0;color:rgb(53 30 42 / 80%);font-size:11px;line-height:1.5}
+    .sources{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin:17px auto 0;font-size:11px;font-weight:700}
+    .sources a{text-underline-offset:3px}
+    .sources a:hover{color:var(--red)}
+    footer{display:flex;justify-content:space-between;gap:18px;padding:16px 0 22px;border-top:1px solid var(--line);color:rgb(53 30 42 / 64%);font-size:10px;line-height:1.45}
+    @keyframes arrive{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    @media(max-width:760px){.page{width:min(100% - 28px,1240px)}.topbar{height:62px}.brand{font-size:9px}.mark{width:30px;height:30px}.back{font-size:11px}.hero{margin-bottom:20px}.lede{font-size:13px}.compare{grid-template-columns:minmax(0,360px);gap:14px}.details{grid-template-columns:1fr;gap:8px;margin-top:14px}.detail{padding:12px 14px}footer{display:block}footer span{display:block;margin-top:5px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <!-- Plan: software comparison. Deal: existing Cherry Cola palette, two native video players, one shared-audio fact row, three production notes and direct source links. Voice: technical-dry. Main action: play either render. -->
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="motion.html"><span class="mark" aria-hidden="true">TS</span><span>Therapy Speak Gone Wrong</span></a>
+      <a class="back" href="motion.html#scene-02">Kembali ke Scene 2</a>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">Uji render · Scene 02 · 9:16</p>
+        <h1 id="page-title">Rive dan HyperFrames</h1>
+        <p class="lede">Kedua render memakai VO potong yang sama, musik ambient yang sama, enam cue efek suara yang sama, serta beat dan durasi Scene 2 yang sama.</p>
+        <div class="facts" aria-label="Spesifikasi render">
+          <span class="fact">35 detik</span><span class="fact">VO 34,992 detik</span><span class="fact">30 fps</span><span class="fact">9:16</span>
+        </div>
+      </section>
+      <section class="compare" aria-label="Video perbandingan Scene 2">
+        <article class="render">
+          <div class="render-head"><div><h2>HyperFrames</h2><span class="render-kind">HTML · SVG · GSAP · render langsung</span></div><span class="resolution">1080 × 1920</span></div>
+          <video id="video-hyperframes" controls playsinline preload="metadata" poster="previews/scene-02a-motion-open.png" aria-label="Render Scene 2 menggunakan HyperFrames">
+            <source src="previews/scene-02-hyperframes.mp4" type="video/mp4">
+          </video>
+        </article>
+        <article class="render">
+          <div class="render-head"><div><h2>Rive</h2><span class="render-kind">RML vektor · CLI · audio dimix saat ekspor</span></div><span class="resolution">720 × 1280</span></div>
+          <video id="video-rive" controls playsinline preload="metadata" poster="previews/scene2-rive-poster.png" aria-label="Render Scene 2 menggunakan Rive">
+            <source src="previews/scene-02-rive.mp4" type="video/mp4">
+          </video>
+        </article>
+      </section>
+      <section class="details" aria-label="Catatan teknis perbandingan">
+        <article class="detail"><h3>Kamera dan komposisi</h3><p>02A dibuka dengan close-up karakter lalu pull-back ke ruang; ponsel membesar menjadi feed di tengah dan kartu komentar masuk di kiri. Keduanya memakai gerak skala dan posisi ber-easing, lewat GSAP di HyperFrames dan keyframe grup di Rive.</p></article>
+        <article class="detail"><h3>VO, musik, dan SFX</h3><p>Jeda hening dan napas panjang VO dipangkas dari 44,064 menjadi 34,992 detik; jeda pendek antarklausa dipertahankan. Kedua MP4 memakai stream audio yang sama: VO, musik ambient, dan enam cue SFX.</p></article>
+        <article class="detail"><h3>Cloud, caption, dan transisi</h3><p>HyperFrames membangun 50 hashtag bertahap; Rive memudarkan cloud yang sudah tersusun lalu menonjolkan istilah utama. Caption HyperFrames tampil kata demi kata, sedangkan Rive memakai frasa utuh. Pergantian scene memakai iris di HyperFrames dan fade warna di Rive.</p></article>
+        <article class="detail"><h3>Beat dan cara ekspor</h3><p>Urutan cerita dan durasi sama: 02A 15,52 dtk, 02B 11,833 dtk, 02C 7,647 dtk. HyperFrames merender HTML/SVG ke 1080 × 1920; Rive merender artboard vektor lewat CLI ke 720 × 1280, keduanya 30 fps.</p></article>
+      </section>
+      <nav class="sources" aria-label="Source project">
+        <a href="hyperframes/index.html">Lihat project HyperFrames ↗</a>
+        <a href="rive/scene-02a/scene.rml">Lihat source Rive 02A ↗</a>
+        <a href="rive/scene-02b/scene.rml">Lihat source Rive 02B ↗</a>
+        <a href="rive/scene-02c/scene.rml">Lihat source Rive 02C ↗</a>
+      </nav>
+    </main>
+    <footer><a href="https://storyset.com/illustration/feed/rafiki" target="_blank" rel="noreferrer">Ilustrasi Feed · Rafiki: Storyset</a></footer>
+  </div>
+  <script>
+    (()=>{
+      const players=[document.querySelector('#video-hyperframes'),document.querySelector('#video-rive')];
+      let active=null, syncing=false;
+      for(const player of players){
+        player.addEventListener('play',()=>{
+          active=player;
+          for(const peer of players){if(peer!==player){peer.pause();if(Math.abs(peer.currentTime-player.currentTime)>.08)peer.currentTime=player.currentTime;}}
+        });
+        player.addEventListener('pause',()=>{if(active===player)for(const peer of players)if(peer!==player&&!peer.paused)peer.pause();});
+        player.addEventListener('seeking',()=>{
+          if(syncing)return;
+          syncing=true;
+          for(const peer of players)if(peer!==player)peer.currentTime=player.currentTime;
+          syncing=false;
+        });
+        player.addEventListener('timeupdate',()=>{
+          if(active!==player)return;
+          for(const peer of players)if(peer!==player&&Math.abs(peer.currentTime-player.currentTime)>.25)peer.currentTime=player.currentTime;
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
