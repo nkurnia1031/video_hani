@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="id" data-type="software" data-motion="respectful">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="page-type" content="software" />
+    <meta name="site-kind" content="software" />
+    <meta name="description" content="Perbandingan rig AniCraft dan Rive pada karakter serta gestur Storyset yang sama." />
+    <meta name="theme-color" content="#f4f2eb" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AniCraft × Rive · uji rig 06B" />
+    <meta property="og:description" content="Uji karakter dan gestur yang sama pada dua workflow rig 2D." />
+    <link rel="stylesheet" href="assets/motion/motion.css" />
+    <script>if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("m-enter");</script>
+    <title>AniCraft × Rive · uji rig 06B</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #243138;
+        --muted: #45524a;
+        --line: #d9ddd3;
+        --paper: #f4f2eb;
+        --green: #465d4d;
+        --scene: #a8b5a0;
+        font-family: Arial, Helvetica, sans-serif;
+        color: var(--ink);
+        background: var(--paper);
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: auto; }
+      body { margin: 0; }
+      a { color: inherit; }
+      .topbar, main, footer { width: min(1280px, calc(100% - 56px)); margin-inline: auto; }
+      .skip-link { position: fixed; z-index: 10; top: 8px; left: 8px; padding: 11px 14px; color: white; background: var(--ink); transform: translateY(-150%); }
+      .skip-link:focus { transform: translateY(0); }
+      .topbar {
+        height: 76px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid var(--line);
+      }
+      .brand, .nav-link { min-height: 44px; display: inline-flex; align-items: center; text-decoration: none; white-space: nowrap; }
+      .brand { gap: 12px; font-size: 13px; font-weight: 680; letter-spacing: -.01em; }
+      .brand-mark { display: grid; width: 28px; height: 28px; place-items: center; border-radius: 50%; color: #f5f4ed; background: var(--green); font-size: 11px; letter-spacing: 0; }
+      .nav-link { color: var(--muted); font-size: 13px; font-weight: 600; }
+      .nav-link:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+      .wrap { width: min(100%, 1280px); margin-inline: auto; }
+      .hero-grid {
+        min-height: calc(100svh - 76px);
+        display: grid;
+        grid-template-columns: minmax(280px, .8fr) minmax(0, 1.8fr);
+        gap: clamp(38px, 4vw, 64px);
+        align-items: center;
+        padding-block: 48px 56px;
+      }
+      .intro { max-width: 340px; }
+      .eyebrow { margin: 0 0 20px; color: var(--green); font: 700 11px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .13em; text-transform: uppercase; }
+      h1 { max-width: none; margin: 0; font-size: clamp(40px, 4.2vw, 56px); line-height: .98; letter-spacing: -.065em; font-weight: 650; }
+      .lede { max-width: 36ch; margin: 24px 0 0; color: #3f4b43; font-size: 16px; line-height: 1.6; }
+      .facts { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 26px; color: #43564a; font: 600 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .facts span + span::before { content: "·"; margin-right: 16px; color: #96a197; }
+      .players { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 2.1vw, 28px); align-items: start; }
+      .player { width: min(100%, 320px); min-width: 0; justify-self: center; }
+      .player-head { min-height: 48px; display: flex; justify-content: space-between; align-items: end; gap: 12px; padding: 0 2px 12px; }
+      .player-name { display: flex; align-items: baseline; gap: 9px; min-width: 0; }
+      .player-index { color: #53645a; font: 600 11px/1 ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .player-title { margin: 0; font-size: 16px; font-weight: 650; letter-spacing: -.025em; }
+      .format { color: #526258; font: 600 10px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; white-space: nowrap; }
+      .stage-shell { position: relative; width: 100%; aspect-ratio: 9 / 16; overflow: hidden; background: var(--scene); }
+      .scene { position: absolute; inset: 0 auto auto 0; width: 1080px; height: 1920px; overflow: hidden; transform-origin: top left; background: var(--scene); }
+      .speaker-animation, .rive-video { position: absolute; left: 330px; bottom: 72px; width: 420px; height: 1280px; overflow: visible; }
+      .speaker-animation::before {
+        content: ""; position: absolute; z-index: 0; left: 12%; right: 12%; bottom: 52px; height: 18px;
+        border-radius: 50%; background: radial-gradient(ellipse, rgb(37 49 56 / 18%), rgb(37 49 56 / 0%) 72%);
+      }
+      .speaker-animation svg { position: relative; z-index: 1; display: block; width: 100%; height: 100%; }
+      .rive-video { display: block; object-fit: fill; }
+      .controls { display: flex; align-items: center; gap: 14px; margin-top: 20px; }
+      button, .text-link { min-height: 44px; font: inherit; font-size: 13px; font-weight: 650; }
+      button {
+        border: 1px solid var(--ink); border-radius: 999px; padding: 0 16px; color: #f7f6f0;
+        background: var(--ink); cursor: pointer; transition: transform 150ms ease, background 150ms ease;
+      }
+      button:hover { transform: translateY(-2px); background: #35434a; }
+      button:active { transform: translateY(0) scale(.98); }
+      button:focus-visible, a:focus-visible { outline: 3px solid #17251d; outline-offset: 3px; }
+      .text-link { display: inline-flex; align-items: center; color: var(--green); text-underline-offset: 4px; }
+      .status { min-height: 18px; margin: 9px 0 0; color: #4c5b51; font-size: 12px; }
+      .notes { border-top: 1px solid var(--line); padding-block: 66px 74px; }
+      .notes-head { display: grid; grid-template-columns: minmax(200px, .7fr) minmax(280px, 1.3fr); gap: 48px; align-items: end; margin-bottom: 35px; }
+      .notes h2 { max-width: 11ch; margin: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1; letter-spacing: -.055em; font-weight: 640; }
+      .notes-head p { max-width: 58ch; margin: 0; color: var(--muted); font-size: 15px; line-height: 1.6; }
+      .comparison { border-top: 1px solid #aeb8ae; }
+      .comparison-row { display: grid; grid-template-columns: minmax(130px, .65fr) repeat(2, minmax(0, 1fr)); gap: 28px; padding: 21px 0 23px; border-bottom: 1px solid var(--line); }
+      .comparison-row h3 { margin: 0; color: var(--green); font-size: 14px; line-height: 1.4; font-weight: 700; }
+      .comparison-row p { max-width: 43ch; margin: 0; color: #3e4b43; font-size: 16px; line-height: 1.5; }
+      .comparison-row strong { display: block; margin-bottom: 5px; color: var(--ink); font-size: 13px; }
+      .result { display: grid; grid-template-columns: minmax(160px, .65fr) minmax(0, 2fr); gap: 28px; margin-top: 34px; padding: 23px 26px; background: #e9ece3; }
+      .result-label { color: var(--green); font: 700 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; }
+      .result p { max-width: 75ch; margin: 0; color: #3d4b43; font-size: 16px; line-height: 1.55; }
+      .layer-diagram { display: grid; grid-template-columns: minmax(180px, .62fr) repeat(3, minmax(0, 1fr)); gap: 12px; align-items: center; margin: 26px 0 28px; padding: 20px 22px; border: 1px solid #d9ddd3; background: #ecefe7; }
+      .diagram-label { max-width: 18ch; color: #43564a; font-size: 13px; line-height: 1.45; font-weight: 650; }
+      .layer-step { min-height: 58px; display: flex; align-items: center; justify-content: center; padding: 8px; border: 1px solid #a9b5a8; color: #314037; background: #f7f6f0; text-align: center; font: 650 11px/1.35 ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .layer-step.arm { color: #fff; background: #465d4d; border-color: #465d4d; }
+      .notes-actions { display: flex; justify-content: flex-end; margin-top: 28px; }
+      .notes-actions a { min-height: 46px; display: inline-flex; align-items: center; padding: 0 18px; border: 1px solid var(--ink); border-radius: 999px; color: var(--ink); text-decoration: none; font-size: 13px; font-weight: 650; }
+      .notes-actions a:hover { background: #e9ece3; }
+      footer { display: flex; justify-content: space-between; gap: 16px; padding-block: 22px 28px; border-top: 1px solid var(--line); color: #48574e; font-size: 12px; line-height: 1.5; }
+      footer a { color: #354d3d; }
+      @media (max-width: 920px) {
+        .hero-grid { min-height: auto; grid-template-columns: 1fr; gap: 34px; padding-top: 42px; }
+        .intro { max-width: 650px; }
+        h1 { max-width: none; }
+        .lede { max-width: 55ch; }
+        .player { width: min(100%, 320px); }
+        .players { justify-items: center; }
+      }
+      @media (min-width: 921px) and (max-height: 820px) {
+        .hero-grid { padding-block: 24px; }
+        .player { width: min(100%, 260px); }
+      }
+      @media (max-width: 620px) {
+        .topbar, main, footer { width: min(100% - 36px, 480px); }
+        .topbar { height: 64px; }
+        .brand { font-size: 12px; }
+        .nav-link { font-size: 12px; }
+        .topbar nav { flex: 0 0 auto; }
+        .hero-grid { min-height: auto; gap: 26px; padding-block: 35px 44px; }
+        h1 { max-width: none; font-size: clamp(40px, 12vw, 54px); }
+        .lede { margin-top: 16px; font-size: 14px; }
+        .facts { margin-top: 17px; }
+        .players { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+        .player { width: 100%; }
+        .player-head { min-height: 58px; display: block; padding: 0 0 8px; }
+        .player-name { margin-bottom: 8px; }
+        .format { font-size: 9px; }
+        .controls { flex-wrap: wrap; }
+        .notes { padding-block: 52px 62px; }
+        .notes-head { grid-template-columns: 1fr; gap: 16px; margin-bottom: 24px; }
+        .notes h2 { max-width: 13ch; }
+        .comparison-row { grid-template-columns: 1fr; gap: 10px; padding-block: 18px; }
+        .comparison-row p { max-width: none; }
+        .layer-diagram { grid-template-columns: 1fr; gap: 8px; }
+        .diagram-label { max-width: none; }
+        .result { grid-template-columns: 1fr; gap: 10px; padding: 20px; }
+        footer { flex-direction: column; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { transition-duration: .01ms !important; }
+      }
+    </style>
+    <script src="preview/lib/gsap.min.js"></script>
+    <script src="preview/lib/lottie.min.js"></script>
+  </head>
+  <body>
+    <header class="topbar nav">
+      <a class="skip-link" href="#main">Skip ke perbandingan</a>
+      <a class="brand" href="../../../"><span class="brand-mark">06B</span><span>Therapy Speak</span></a>
+      <nav aria-label="Navigasi utama"><a class="nav-link" href="demo.html">AniCraft ↗</a></nav>
+    </header>
+    <main id="main">
+      <section class="hero" data-enter aria-labelledby="page-title">
+        <div class="wrap hero-grid">
+        <div class="intro">
+          <p class="eyebrow">Uji rig · Scene 06B</p>
+          <h1 id="page-title">Animasi karakter AniCraft × Rive</h1>
+          <p class="lede">Karakter dan gestur yang sama; uji overlap tangan, keluwesan gerak, dan workflow CLI/AI.</p>
+          <div class="facts" aria-label="Kondisi uji"><span>30 fps</span><span>loop 3 detik</span><span>karakter sama</span></div>
+        </div>
+        <div class="player-area">
+          <div class="players">
+            <article class="player" aria-labelledby="anicraft-title">
+              <div class="player-head">
+                <div class="player-name"><span class="player-index">01</span><p class="player-title" id="anicraft-title">AniCraft</p></div>
+                <span class="format">SHAPE RIG · LOTTIE</span>
+              </div>
+              <div class="stage-shell">
+                <div class="scene" data-scene>
+                  <div id="anicraft-speaker" class="speaker-animation" role="img" aria-label="Karakter Storyset sedang menjelaskan; animasi AniCraft"></div>
+                </div>
+              </div>
+            </article>
+            <article class="player" aria-labelledby="rive-title">
+              <div class="player-head">
+                <div class="player-name"><span class="player-index">02</span><p class="player-title" id="rive-title">Rive</p></div>
+                <span class="format">2 BONE · RML</span>
+              </div>
+              <div class="stage-shell">
+                <div class="scene" data-scene>
+                  <video id="rive-video" class="rive-video" role="img" muted loop playsinline preload="auto" aria-label="Karakter Storyset sedang menjelaskan; animasi Rive">
+                    <source src="rive-comparison/assets/rive-gesture.mp4" type="video/mp4" />
+                  </video>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="controls">
+            <button id="toggle" type="button" aria-pressed="false" aria-controls="anicraft-speaker rive-video">Putar kedua preview</button>
+            <button id="replay" type="button" aria-controls="anicraft-speaker rive-video">Ulangi gestur</button>
+            <a class="text-link" href="#comparison-notes">Lihat hasil uji ↓</a>
+          </div>
+          <p id="status" class="status" role="status" aria-live="polite">Memuat dua preview…</p>
+        </div>
+        </div>
+      </section>
+      <section class="notes" id="comparison-notes" aria-labelledby="notes-title">
+        <div class="wrap">
+        <div class="notes-head">
+          <div>
+            <p class="eyebrow">Hasil uji gerak</p>
+            <h2 id="notes-title">Perbandingan rig AniCraft dan Rive</h2>
+          </div>
+          <p>Keduanya memakai karakter dan timing pose yang sama. Yang berbeda: draw order, bobot mesh, dan cara mengedit rig.</p>
+        </div>
+        <div class="layer-diagram" role="img" aria-label="Urutan kedalaman AniCraft: torso di depan, lengan bergerak di tengah, kaki di belakang">
+          <span class="diagram-label">Sambungan lengan AniCraft</span>
+          <span class="layer-step">torso<br />depan</span>
+          <span class="layer-step arm">lengan<br />bergerak</span>
+          <span class="layer-step">kaki<br />belakang</span>
+        </div>
+        <div class="comparison" role="table" aria-label="Perbandingan AniCraft dan Rive">
+          <div class="comparison-row" role="row">
+            <h3 role="rowheader">Layer AniCraft dan Rive</h3>
+            <p role="cell"><strong>AniCraft</strong>Torso depan → lengan bergerak → kaki belakang. Pangkal lengan tertutup kaus; tangan terlihat di atas celana.</p>
+            <p role="cell"><strong>Rive</strong>Lengan atas memakai bobot dua tulang. Torso dan kaki tetap terpisah untuk mengatur kedalaman.</p>
+          </div>
+          <div class="comparison-row" role="row">
+            <h3 role="rowheader">Gerak AniCraft dan Rive</h3>
+            <p role="cell"><strong>AniCraft</strong>54 frame Lottie pada 30 fps; kurva Sine diekspor sebagai sampel berurutan.</p>
+            <p role="cell"><strong>Rive</strong>Rotasi siku cubic dan bobot mesh pada sambungan; preview dirender 30 fps dari CLI.</p>
+          </div>
+          <div class="comparison-row" role="row">
+            <h3 role="rowheader">CLI AniCraft dan Rive</h3>
+            <p role="cell"><strong>AniCraft</strong>CLI headless: inspect, render, export, skrip perintah, serta server MCP untuk agen.</p>
+            <p role="cell"><strong>Rive</strong>RML teks dan CLI untuk verify, inspect, serta capture; cocok untuk diedit dan diperiksa agen.</p>
+          </div>
+        </div>
+        <div class="result">
+          <div class="result-label">Catatan untuk 06B produksi</div>
+          <p>Layer split memperbaiki sambungan AniCraft tanpa mengubah ilustrasi. Rive memberi kontrol bobot tulang yang lebih langsung. Produksi 06B tetap utuh; halaman ini memakai render lokal karena ekspor `.riv` memerlukan sesi akun Rive.</p>
+        </div>
+        <div class="notes-actions"><a href="demo.html">Buka preview AniCraft</a></div>
+        </div>
+      </section>
+    </main>
+    <footer class="closing">
+      <span>Ilustrasi karakter: <a href="https://storyset.com/illustration/co-workers/rafiki" target="_blank" rel="noreferrer">Storyset · Co-workers (Rafiki)</a>.</span>
+      <span><a href="https://github.com/storytold/anicraft" target="_blank" rel="noreferrer">AniCraft CLI/MCP</a> · <a href="https://rive.app/docs/cli/overview" target="_blank" rel="noreferrer">Rive CLI</a></span>
+    </footer>
+    <script>
+      (() => {
+        const stages = [...document.querySelectorAll("[data-scene]")];
+        const shells = [...document.querySelectorAll(".stage-shell")];
+        const video = document.getElementById("rive-video");
+        const toggle = document.getElementById("toggle");
+        const replay = document.getElementById("replay");
+        const status = document.getElementById("status");
+        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        let player;
+        let timeline;
+        const clock = { time: 0 };
+        const duration = 3;
+
+        function fitScenes() {
+          stages.forEach((scene, index) => {
+            scene.style.transform = `scale(${shells[index].clientWidth / 1080})`;
+          });
+        }
+        shells.forEach((shell) => new ResizeObserver(fitScenes).observe(shell));
+        fitScenes();
+
+        function renderAt(seconds) {
+          if (!player) return;
+          const animationDuration = player.totalFrames / player.frameRate;
+          const time = Math.max(0, Math.min(animationDuration, seconds));
+          player.goToAndStop(Math.min(player.totalFrames - 1, time * player.frameRate), true);
+        }
+
+        function setControls(playing) {
+          toggle.textContent = playing ? "Jeda kedua preview" : "Putar kedua preview";
+          toggle.setAttribute("aria-pressed", String(playing));
+          status.textContent = playing ? "Kedua gestur diputar." : "Kedua preview siap.";
+        }
+
+        function play() {
+          timeline.play();
+          video.play().catch(() => {});
+          setControls(true);
+        }
+
+        function pause() {
+          timeline.pause();
+          video.pause();
+          setControls(false);
+        }
+
+        fetch("preview/assets/anicraft-speaker.json")
+          .then((response) => {
+            if (!response.ok) throw new Error(`AniCraft Lottie returned ${response.status}`);
+            return response.json();
+          })
+          .then((data) => new Promise((resolve) => {
+            player = lottie.loadAnimation({
+              container: document.getElementById("anicraft-speaker"),
+              renderer: "svg",
+              loop: false,
+              autoplay: false,
+              animationData: data,
+              rendererSettings: { preserveAspectRatio: "xMidYMax meet" },
+            });
+            player.setSubframe(true);
+            player.addEventListener("DOMLoaded", resolve, { once: true });
+          }))
+          .then(() => {
+            timeline = gsap.timeline({ paused: true, repeat: -1 });
+            timeline.to(clock, {
+              time: duration,
+              duration,
+              ease: "none",
+              onUpdate: () => renderAt(clock.time),
+            }, 0);
+            timeline.eventCallback("onUpdate", () => renderAt(clock.time));
+            renderAt(0);
+            setControls(false);
+            if (!reduceMotion) play();
+          })
+          .catch((error) => {
+            status.textContent = "Preview AniCraft gagal dimuat.";
+            console.error(error);
+          });
+
+        toggle.addEventListener("click", () => {
+          if (!timeline) return;
+          if (timeline.paused()) play();
+          else pause();
+        });
+        replay.addEventListener("click", () => {
+          if (!timeline) return;
+          video.currentTime = 0;
+          timeline.restart();
+          video.play().catch(() => {});
+          setControls(true);
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+html[data-motion] .player {
+  transition: transform 180ms ease;
+}
+
+html[data-motion] .player:hover {
+  transform: translateY(-2px);
+}
+
+@keyframes hero-enter {
+  from { opacity: 0.96; translate: 0 8px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+html.m-enter .hero-grid {
+  animation: hero-enter 620ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+html[data-motion] .topbar a,
+html[data-motion] .notes-actions a,
+html[data-motion] button {
+  transition: color 150ms ease, background-color 150ms ease, transform 150ms ease;
+}
+
+html[data-motion] .topbar .skip-link {
+  transition: none !important;
+}
+
+html[data-motion] .topbar a:hover {
+  text-decoration-thickness: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-motion] *,
+  html[data-motion] *::before,
+  html[data-motion] *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

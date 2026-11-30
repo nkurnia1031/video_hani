@@ -10,6 +10,14 @@ The AniCraft document is `project/anicraft-speaker.anicraft`. AniCraft 0.3.0 was
 
 The HyperFrames preview lasts 3 seconds and holds the settled pose after the 1.8 second gesture. The character is rendered in a separate child composition so the Lottie player remains seekable in Chromium. The public, responsive player is `demo.html`; it autoplays the gesture and includes play/pause controls.
 
+## Corrected overlap and Rive comparison
+
+The Storyset SVG is split at the arm's depth boundary into three ordered groups: torso foreground, animated arm, then legs/background. That puts the upper arm behind the shirt while keeping the hand visible over the trousers. The arm, hand, and wrist remain original SVG shapes; no character art was generated.
+
+`comparison.html` puts this AniCraft preview beside the same gesture in Rive. The Rive copy uses a two-bone arm rig, weighted upper-arm vertices, and rigid wrist/hand shapes. Its 90-frame RML loop follows the AniCraft key poses and is rendered at 30 fps by the Rive CLI. The source project lives in `rive-comparison/project/scene.rml`; the page plays a local MP4 render so the comparison works without a Rive account. Publishing a signed `.riv` file was not part of this test.
+
+Both tools have headless, agent-facing paths: AniCraft exposes CLI commands and MCP; Rive uses editable RML with CLI verify, inspect, and screenshot commands. This test compares one arm gesture only; it does not establish a general winner for every rig or production workflow.
+
 ## Source credit
 
 Character artwork: [Storyset, Co-workers (Rafiki)](https://storyset.com/illustration/co-workers/rafiki). The prototype reuses the standing character from the downloaded SVG and retains its recognizable shape and colors. No character images were generated.
@@ -18,15 +26,15 @@ Character artwork: [Storyset, Co-workers (Rafiki)](https://storyset.com/illustra
 
 Open [`demo.html`](demo.html) for the standalone animated viewer. The HyperFrames project remains in `preview/` for editing and Studio review.
 
-From `preview/`, with HyperFrames CLI 0.10.1 installed and Chromium dependencies available:
+From `preview/`, with HyperFrames CLI installed and Chromium dependencies available:
 
 ```bash
 npx hyperframes preview --background
 npx hyperframes preview --status
 ```
 
-The HyperFrames project was checked in Chromium at 0.0, 0.3, 0.6, 0.8, 1.1, 1.3, 1.6, and 2.2 seconds. Lint, runtime, and layout checks passed with no warnings; snapshots were visually reviewed. One informational finding notes that this silent prototype has no audio.
+The HyperFrames project was checked in Chromium at the start, the AniCraft key poses, the return, and the settled hold. Lint, runtime, and layout checks passed with no warnings; the only info finding notes that this silent prototype has no audio. Rive project verification reported zero errors and warnings.
 
 ## Scope
 
-This is a shape-rig proof of concept, not Adobe Animate Asset Warp parity. It exercises one character and one arm gesture only; it does not animate the listeners or change the production scene. Keep the work on branch `prototype/anicraft-character-rig` until the prototype is reviewed.
+This is a shape-rig proof of concept, not Adobe Animate Asset Warp parity. It exercises one character and one arm gesture only; it does not animate the listeners or change the production scene. Open `demo.html` for AniCraft alone or `comparison.html` for the side-by-side comparison. The production 06B composition remains unchanged.

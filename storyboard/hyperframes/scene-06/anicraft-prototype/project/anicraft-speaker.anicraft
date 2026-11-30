@@ -52,12 +52,12 @@
     "stage": {
       "width": 105,
       "height": 320,
-      "fps": 30.0,
+      "fps": 30,
       "background": {
-        "r": 1.0,
-        "g": 1.0,
-        "b": 1.0,
-        "a": 1.0
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
       }
     },
     "scenes": [
@@ -65,6 +65,615 @@
         "name": "Scene 1",
         "timeline": {
           "layers": [
+            {
+              "id": 50,
+              "name": "Torso Foreground",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.4,
+                "g": 0.73333335,
+                "b": 0.41568628,
+                "a": 1
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 54,
+                  "elements": [
+                    {
+                      "id": 28,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 29,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.2509804,
+                              "g": 0.48235294,
+                              "b": 1,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 29,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 0.2,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 30,
+                          "fill": {
+                            "Solid": {
+                              "r": 0,
+                              "g": 0,
+                              "b": 0,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 30,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 31,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.14901961,
+                              "g": 0.19607843,
+                              "b": 0.21960784,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 31,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 32,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.2509804,
+                              "g": 0.48235294,
+                              "b": 1,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 32,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 33,
+                          "fill": {
+                            "Solid": {
+                              "r": 1,
+                              "g": 0.54509807,
+                              "b": 0.48235294,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 33,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 34,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.2509804,
+                              "g": 0.48235294,
+                              "b": 1,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 34,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 35,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.14901961,
+                              "g": 0.19607843,
+                              "b": 0.21960784,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 35,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 36,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.14901961,
+                              "g": 0.19607843,
+                              "b": 0.21960784,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 36,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 37,
+                          "fill": {
+                            "Solid": {
+                              "r": 1,
+                              "g": 0.54509807,
+                              "b": 0.48235294,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 37,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 38,
+                          "fill": {
+                            "Solid": {
+                              "r": 1,
+                              "g": 0.54509807,
+                              "b": 0.48235294,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 38,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 39,
+                          "fill": {
+                            "Solid": {
+                              "r": 1,
+                              "g": 0.54509807,
+                              "b": 0.48235294,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 39,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 40,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.2509804,
+                              "g": 0.48235294,
+                              "b": 1,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 40,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 0.2,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 41,
+                          "fill": {
+                            "Solid": {
+                              "r": 0,
+                              "g": 0,
+                              "b": 0,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 41,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 42,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.14901961,
+                              "g": 0.19607843,
+                              "b": 0.21960784,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 42,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1,
+                        "tint": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        },
+                        "tint_amount": 0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 43,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.14901961,
+                              "g": 0.19607843,
+                              "b": 0.21960784,
+                              "a": 1
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
             {
               "id": 45,
               "name": "Armature_1",
@@ -76,7 +685,7 @@
                 "r": 0.18431373,
                 "g": 0.7137255,
                 "b": 0.4862745,
-                "a": 1.0
+                "a": 1
               },
               "keyframes": [
                 {
@@ -88,33 +697,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 0,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -127,33 +736,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 1,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -166,33 +775,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 2,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -208,19 +817,19 @@
                   "pose": [
                     {
                       "bone": 43,
-                      "angle": 0.0
+                      "angle": 0
                     },
                     {
                       "bone": 46,
-                      "angle": 0.0
+                      "angle": 0
                     },
                     {
                       "bone": 48,
-                      "angle": 0.0
+                      "angle": 0
                     },
                     {
                       "bone": 49,
-                      "angle": 0.0
+                      "angle": 0
                     }
                   ]
                 },
@@ -233,33 +842,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 3,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -281,24 +890,24 @@
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 1,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -320,24 +929,24 @@
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 2,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -361,11 +970,11 @@
                     },
                     {
                       "bone": 48,
-                      "angle": 0.0
+                      "angle": 0
                     },
                     {
                       "bone": 49,
-                      "angle": 0.0
+                      "angle": 0
                     }
                   ]
                 },
@@ -378,33 +987,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 4,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -426,24 +1035,24 @@
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 1,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -465,24 +1074,24 @@
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 2,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -506,11 +1115,11 @@
                     },
                     {
                       "bone": 48,
-                      "angle": 0.0
+                      "angle": 0
                     },
                     {
                       "bone": 49,
-                      "angle": 0.0
+                      "angle": 0
                     }
                   ]
                 },
@@ -523,33 +1132,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 5,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -571,24 +1180,24 @@
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 1,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -610,24 +1219,24 @@
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 2,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -651,11 +1260,11 @@
                     },
                     {
                       "bone": 48,
-                      "angle": 0.0
+                      "angle": 0
                     },
                     {
                       "bone": 49,
-                      "angle": 0.0
+                      "angle": 0
                     }
                   ]
                 },
@@ -668,33 +1277,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 6,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -707,33 +1316,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 1,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -746,33 +1355,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 2,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -788,19 +1397,19 @@
                   "pose": [
                     {
                       "bone": 43,
-                      "angle": 0.0
+                      "angle": 0
                     },
                     {
                       "bone": 46,
-                      "angle": 0.0
+                      "angle": 0
                     },
                     {
                       "bone": 48,
-                      "angle": 0.0
+                      "angle": 0
                     },
                     {
                       "bone": 49,
-                      "angle": 0.0
+                      "angle": 0
                     }
                   ]
                 },
@@ -813,33 +1422,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 7,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -861,24 +1470,24 @@
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 1,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -900,24 +1509,24 @@
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 2,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -941,11 +1550,11 @@
                     },
                     {
                       "bone": 48,
-                      "angle": 0.0
+                      "angle": 0
                     },
                     {
                       "bone": 49,
-                      "angle": 0.0
+                      "angle": 0
                     }
                   ]
                 },
@@ -958,33 +1567,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 6,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -997,33 +1606,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 1,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1036,33 +1645,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 2,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1078,19 +1687,19 @@
                   "pose": [
                     {
                       "bone": 43,
-                      "angle": 0.0
+                      "angle": 0
                     },
                     {
                       "bone": 46,
-                      "angle": 0.0
+                      "angle": 0
                     },
                     {
                       "bone": 48,
-                      "angle": 0.0
+                      "angle": 0
                     },
                     {
                       "bone": 49,
-                      "angle": 0.0
+                      "angle": 0
                     }
                   ]
                 }
@@ -1103,21 +1712,21 @@
                     "parent": 4,
                     "child": 44,
                     "head": {
-                      "x": 135.0,
-                      "y": 197.0
+                      "x": 135,
+                      "y": 197
                     },
                     "tail": {
-                      "x": 135.0,
-                      "y": 218.0
+                      "x": 135,
+                      "y": 218
                     },
                     "rest": {
                       "m": [
-                        1.0,
-                        0.0,
-                        0.0,
-                        1.0,
-                        0.0,
-                        0.0
+                        1,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0
                       ]
                     },
                     "shape": 4
@@ -1128,21 +1737,21 @@
                     "parent": 44,
                     "child": 47,
                     "head": {
-                      "x": 135.0,
-                      "y": 218.0
+                      "x": 135,
+                      "y": 218
                     },
                     "tail": {
-                      "x": 140.0,
-                      "y": 237.0
+                      "x": 140,
+                      "y": 237
                     },
                     "rest": {
                       "m": [
-                        1.0,
-                        0.0,
-                        0.0,
-                        1.0,
-                        0.0,
-                        0.0
+                        1,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0
                       ]
                     },
                     "shape": 4
@@ -1153,21 +1762,21 @@
                     "parent": 47,
                     "child": 5,
                     "head": {
-                      "x": 140.0,
-                      "y": 237.0
+                      "x": 140,
+                      "y": 237
                     },
                     "tail": {
-                      "x": 0.0,
-                      "y": 0.0
+                      "x": 0,
+                      "y": 0
                     },
                     "rest": {
                       "m": [
-                        1.0,
-                        0.0,
-                        0.0,
-                        1.0,
-                        0.0,
-                        0.0
+                        1,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0
                       ]
                     }
                   },
@@ -1177,21 +1786,21 @@
                     "parent": 47,
                     "child": 6,
                     "head": {
-                      "x": 140.0,
-                      "y": 237.0
+                      "x": 140,
+                      "y": 237
                     },
                     "tail": {
-                      "x": 0.0,
-                      "y": 0.0
+                      "x": 0,
+                      "y": 0
                     },
                     "rest": {
                       "m": [
-                        1.0,
-                        0.0,
-                        0.0,
-                        1.0,
-                        0.0,
-                        0.0
+                        1,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0
                       ]
                     }
                   }
@@ -1229,7 +1838,7 @@
                         "bones": [
                           [
                             43,
-                            1.0
+                            1
                           ]
                         ]
                       },
@@ -1237,7 +1846,7 @@
                         "bones": [
                           [
                             43,
-                            1.0
+                            1
                           ]
                         ]
                       },
@@ -1245,7 +1854,7 @@
                         "bones": [
                           [
                             43,
-                            1.0
+                            1
                           ]
                         ]
                       },
@@ -1253,7 +1862,7 @@
                         "bones": [
                           [
                             43,
-                            1.0
+                            1
                           ]
                         ]
                       },
@@ -1261,7 +1870,7 @@
                         "bones": [
                           [
                             43,
-                            1.0
+                            1
                           ]
                         ]
                       },
@@ -1293,7 +1902,7 @@
                         "bones": [
                           [
                             46,
-                            1.0
+                            1
                           ]
                         ]
                       },
@@ -1301,7 +1910,7 @@
                         "bones": [
                           [
                             46,
-                            1.0
+                            1
                           ]
                         ]
                       },
@@ -1345,7 +1954,7 @@
                         "bones": [
                           [
                             43,
-                            1.0
+                            1
                           ]
                         ]
                       },
@@ -1353,7 +1962,7 @@
                         "bones": [
                           [
                             43,
-                            1.0
+                            1
                           ]
                         ]
                       },
@@ -1361,7 +1970,7 @@
                         "bones": [
                           [
                             43,
-                            1.0
+                            1
                           ]
                         ]
                       },
@@ -1369,7 +1978,7 @@
                         "bones": [
                           [
                             43,
-                            1.0
+                            1
                           ]
                         ]
                       },
@@ -1404,7 +2013,7 @@
             },
             {
               "id": 2,
-              "name": "anicraft-speaker",
+              "name": "Legs Background",
               "kind": "Normal",
               "visible": true,
               "locked": false,
@@ -1413,7 +2022,7 @@
                 "r": 0.4,
                 "g": 0.73333335,
                 "b": 0.41568628,
-                "a": 1.0
+                "a": 1
               },
               "keyframes": [
                 {
@@ -1425,23 +2034,23 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
@@ -1450,8 +2059,8 @@
                             "Solid": {
                               "r": 0.2509804,
                               "g": 0.48235294,
-                              "b": 1.0,
-                              "a": 1.0
+                              "b": 1,
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1464,23 +2073,23 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
@@ -1489,8 +2098,8 @@
                             "Solid": {
                               "r": 0.2509804,
                               "g": 0.48235294,
-                              "b": 1.0,
-                              "a": 1.0
+                              "b": 1,
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1503,33 +2112,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 10,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1542,23 +2151,23 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
@@ -1568,7 +2177,7 @@
                               "r": 0.14901961,
                               "g": 0.19607843,
                               "b": 0.21960784,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1581,33 +2190,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 12,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.3372549,
                               "b": 0.32156864,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1620,23 +2229,23 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
@@ -1646,7 +2255,7 @@
                               "r": 0.14901961,
                               "g": 0.19607843,
                               "b": 0.21960784,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1659,23 +2268,23 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
@@ -1685,7 +2294,7 @@
                               "r": 0.14901961,
                               "g": 0.19607843,
                               "b": 0.21960784,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1698,33 +2307,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 15,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1737,23 +2346,23 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
@@ -1763,7 +2372,7 @@
                               "r": 0.14901961,
                               "g": 0.19607843,
                               "b": 0.21960784,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1776,33 +2385,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
                         "alpha": 0.2,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 17,
                           "fill": {
                             "Solid": {
-                              "r": 0.0,
-                              "g": 0.0,
-                              "b": 0.0,
-                              "a": 1.0
+                              "r": 0,
+                              "g": 0,
+                              "b": 0,
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1815,33 +2424,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 18,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1854,23 +2463,23 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
@@ -1880,7 +2489,7 @@
                               "r": 0.14901961,
                               "g": 0.19607843,
                               "b": 0.21960784,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1893,33 +2502,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
                         "alpha": 0.2,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 20,
                           "fill": {
                             "Solid": {
-                              "r": 0.0,
-                              "g": 0.0,
-                              "b": 0.0,
-                              "a": 1.0
+                              "r": 0,
+                              "g": 0,
+                              "b": 0,
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1932,23 +2541,23 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
@@ -1957,8 +2566,8 @@
                             "Solid": {
                               "r": 0.2509804,
                               "g": 0.48235294,
-                              "b": 1.0,
-                              "a": 1.0
+                              "b": 1,
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -1971,23 +2580,23 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
@@ -1996,8 +2605,8 @@
                             "Solid": {
                               "r": 0.2509804,
                               "g": 0.48235294,
-                              "b": 1.0,
-                              "a": 1.0
+                              "b": 1,
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -2010,33 +2619,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 23,
                           "fill": {
                             "Solid": {
-                              "r": 1.0,
+                              "r": 1,
                               "g": 0.54509807,
                               "b": 0.48235294,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -2049,33 +2658,33 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
                         "alpha": 0.2,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
                           "path": 24,
                           "fill": {
                             "Solid": {
-                              "r": 0.0,
-                              "g": 0.0,
-                              "b": 0.0,
-                              "a": 1.0
+                              "r": 0,
+                              "g": 0,
+                              "b": 0,
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -2088,23 +2697,23 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
@@ -2114,7 +2723,7 @@
                               "r": 0.14901961,
                               "g": 0.19607843,
                               "b": 0.21960784,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -2127,23 +2736,23 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
@@ -2153,7 +2762,7 @@
                               "r": 0.14901961,
                               "g": 0.19607843,
                               "b": 0.21960784,
-                              "a": 1.0
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -2166,23 +2775,23 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
@@ -2191,8 +2800,8 @@
                             "Solid": {
                               "r": 0.2509804,
                               "g": 0.48235294,
-                              "b": 1.0,
-                              "a": 1.0
+                              "b": 1,
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -2205,23 +2814,23 @@
                       "name": "",
                       "transform": {
                         "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
+                          1,
+                          0,
+                          0,
+                          1,
+                          -120,
+                          -112
                         ]
                       },
                       "color": {
-                        "alpha": 1.0,
+                        "alpha": 1,
                         "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
                         },
-                        "tint_amount": 0.0
+                        "tint_amount": 0
                       },
                       "kind": {
                         "Shape": {
@@ -2230,593 +2839,8 @@
                             "Solid": {
                               "r": 0.2509804,
                               "g": 0.48235294,
-                              "b": 1.0,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 28,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 29,
-                          "fill": {
-                            "Solid": {
-                              "r": 0.2509804,
-                              "g": 0.48235294,
-                              "b": 1.0,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 29,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 0.2,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 30,
-                          "fill": {
-                            "Solid": {
-                              "r": 0.0,
-                              "g": 0.0,
-                              "b": 0.0,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 30,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 31,
-                          "fill": {
-                            "Solid": {
-                              "r": 0.14901961,
-                              "g": 0.19607843,
-                              "b": 0.21960784,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 31,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 32,
-                          "fill": {
-                            "Solid": {
-                              "r": 0.2509804,
-                              "g": 0.48235294,
-                              "b": 1.0,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 32,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 33,
-                          "fill": {
-                            "Solid": {
-                              "r": 1.0,
-                              "g": 0.54509807,
-                              "b": 0.48235294,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 33,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 34,
-                          "fill": {
-                            "Solid": {
-                              "r": 0.2509804,
-                              "g": 0.48235294,
-                              "b": 1.0,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 34,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 35,
-                          "fill": {
-                            "Solid": {
-                              "r": 0.14901961,
-                              "g": 0.19607843,
-                              "b": 0.21960784,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 35,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 36,
-                          "fill": {
-                            "Solid": {
-                              "r": 0.14901961,
-                              "g": 0.19607843,
-                              "b": 0.21960784,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 36,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 37,
-                          "fill": {
-                            "Solid": {
-                              "r": 1.0,
-                              "g": 0.54509807,
-                              "b": 0.48235294,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 37,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 38,
-                          "fill": {
-                            "Solid": {
-                              "r": 1.0,
-                              "g": 0.54509807,
-                              "b": 0.48235294,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 38,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 39,
-                          "fill": {
-                            "Solid": {
-                              "r": 1.0,
-                              "g": 0.54509807,
-                              "b": 0.48235294,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 39,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 40,
-                          "fill": {
-                            "Solid": {
-                              "r": 0.2509804,
-                              "g": 0.48235294,
-                              "b": 1.0,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 40,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 0.2,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 41,
-                          "fill": {
-                            "Solid": {
-                              "r": 0.0,
-                              "g": 0.0,
-                              "b": 0.0,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 41,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 42,
-                          "fill": {
-                            "Solid": {
-                              "r": 0.14901961,
-                              "g": 0.19607843,
-                              "b": 0.21960784,
-                              "a": 1.0
-                            }
-                          },
-                          "stroke": null,
-                          "fill_rule": "NonZero"
-                        }
-                      }
-                    },
-                    {
-                      "id": 42,
-                      "name": "",
-                      "transform": {
-                        "m": [
-                          1.0,
-                          0.0,
-                          0.0,
-                          1.0,
-                          -120.0,
-                          -112.0
-                        ]
-                      },
-                      "color": {
-                        "alpha": 1.0,
-                        "tint": {
-                          "r": 1.0,
-                          "g": 1.0,
-                          "b": 1.0,
-                          "a": 1.0
-                        },
-                        "tint_amount": 0.0
-                      },
-                      "kind": {
-                        "Shape": {
-                          "path": 43,
-                          "fill": {
-                            "Solid": {
-                              "r": 0.14901961,
-                              "g": 0.19607843,
-                              "b": 0.21960784,
-                              "a": 1.0
+                              "b": 1,
+                              "a": 1
                             }
                           },
                           "stroke": null,
@@ -2840,8 +2864,8 @@
               "color": {
                 "r": 0.30980393,
                 "g": 0.6392157,
-                "b": 1.0,
-                "a": 1.0
+                "b": 1,
+                "a": 1
               },
               "keyframes": [
                 {
