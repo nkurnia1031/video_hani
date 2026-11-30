@@ -1600,12 +1600,102 @@ def build_scene_6(scene):
     txt(backdrop, 112, 398, ["UNDERSTAND", "DESCRIBE", "KNOW YOUR LIMITS"][scene["step"]], 34, WARM_CREAM, 700)
     rect(backdrop, 74, 482, 932, 576, WARM_CREAM, rx=24, stroke=BLACK_CHERRY, sw=3)
     rect(backdrop, 94, 502, 892, 536, step["color"], rx=20)
-    # One existing Storyset illustration fills each step; its source paths stay intact.
-    embed_asset(backdrop, step["asset"], 198, 520, 684, 500,
-                omit_ids={"background-complete"})
+    # Keep the source illustration's furnishings and identity, while separating
+    # 06B's generated pose layers and 06C's animated checklist marks.
+    illustration = embed_asset(backdrop, step["asset"], 198, 520, 684, 500,
+                               omit_ids={"background-complete"})
+    if scene["step"] == 1:
+        character_ids = {
+            "ssocial-freepik--character-1--inject-2",
+            "ssocial-freepik--character-2--inject-2",
+            "ssocial-freepik--character-3--inject-2",
+        }
+        for child in list(illustration):
+            if child.get("id") in character_ids:
+                illustration.remove(child)
+        shadow = next(child for child in illustration if child.get("id") == "ssocial-freepik--Shadow--inject-2")
+        insert_at = list(illustration).index(shadow) + 1
+        keyframes = [
+            ("scene06b-speaker-open", "speaker-open.png", 90, 116, 132, 300, 1),
+            ("scene06b-speaker-lower", "speaker-lower.png", 90, 116, 132, 300, 0),
+            ("scene06b-listener-attentive", "listener-attentive.png", 192, 130, 125, 286, 1),
+            ("scene06b-listener-nod", "listener-nod.png", 192, 130, 125, 286, 0),
+            ("scene06b-reflector-chest", "reflector-chest.png", 290, 134, 124, 282, 1),
+            ("scene06b-reflector-settle", "reflector-settle.png", 290, 134, 124, 282, 0),
+        ]
+        for offset, (image_id, filename, x, y, width, height, opacity) in enumerate(keyframes):
+            png_path = ROOT / "hyperframes" / "scene-06" / "assets" / "scene06b" / filename
+            embedded_png = "data:image/png;base64," + base64.b64encode(png_path.read_bytes()).decode("ascii")
+            image = add(illustration, "image", id=image_id, x=x, y=y, width=width, height=height,
+                        preserveAspectRatio="xMidYMax meet",
+                        href=embedded_png,
+                        opacity=opacity, aria_label=image_id.replace("scene06b-", "").replace("-", " "))
+            illustration.remove(image)
+            illustration.insert(insert_at + offset, image)
+        root.find(tag("metadata")).text = (
+            "Editable 9:16 animation frame. Scene 06B keeps the credited Social Interaction · Rafiki room art "
+            "and uses six generated transparent PNG pose keyframes based on its three character references."
+        )
+    elif scene["step"] == 2:
+        todo_list = next(child for child in illustration if child.get("id") == "stodo-to-do-list")
+        for child in list(todo_list):
+            d = child.get("d", "")
+            if d.startswith(("M360.11,186.1", "M355.1,227.84")):
+                todo_list.remove(child)
+        for check_id, d in [
+            ("scene06-clipboard-check-1", "M350.5 177.4l7.5 7.1 18.2-19.7"),
+            ("scene06-clipboard-check-2", "M347.5 219.8l7.5 7.1 18-19.6"),
+            ("scene06-clipboard-check-3", "M344.6 262.2l7.2 7.1 17.8-19.3"),
+            ("scene06-clipboard-check-4", "M341.7 304.7l7.2 7.1 17.6-19.3"),
+        ]:
+            add(todo_list, "path", id=check_id, d=d, fill="none", stroke="#5F735F", stroke_width=4.5,
+                stroke_linecap="round", stroke_linejoin="round", pathLength=100,
+                stroke_dasharray=100, stroke_dashoffset=0)
+
+        character = next(child for child in illustration if child.get("id") == "stodo-Character")
+        parent_map = {child: parent for parent in character.iter() for child in parent}
+
+        def wrap_character_part(node, group_id):
+            parent = parent_map[node]
+            index = list(parent).index(node)
+            tail = node.tail
+            node.tail = None
+            parent.remove(node)
+            group = ET.Element(tag("g"), {"id": group_id})
+            group.append(node)
+            group.tail = tail
+            parent.insert(index, group)
+
+        arm_path = next(node for node in character.iter(tag("path")) if node.get("d", "").startswith("M181.63,157.85"))
+        wrap_character_part(arm_path, "stodo-pointing-arm-upper")
+        hand_paths = [
+            next(node for node in character.iter(tag("path")) if node.get("d", "").startswith(prefix))
+            for prefix in ("M208.14,183.2", "M218.6,182.9")
+        ]
+        hand_parent = parent_map[hand_paths[0]]
+        hand_index = list(hand_parent).index(hand_paths[0])
+        hand_tail = hand_paths[-1].tail
+        hand = ET.Element(tag("g"), {"id": "stodo-pointing-arm-hand"})
+        aim = ET.SubElement(hand, tag("g"), {"id": "stodo-pointing-arm-hand-aim"})
+        for node in hand_paths:
+            node.tail = None
+            parent_map[node].remove(node)
+            aim.append(node)
+        hand.tail = hand_tail
+        hand_parent.insert(hand_index, hand)
     rect(backdrop, 76, 1100, 928, 152, BLACK_CHERRY, rx=22)
-    txt(backdrop, 540, 1154, step["title"], 27, WARM_CREAM, 700, "middle")
-    txt(backdrop, 540, 1207, step["detail"], 19, BUTTER_YELLOW, 600, "middle")
+    if scene["step"] == 2:
+        checkbox = rect(backdrop, 126, 1130, 58, 58, WARM_CREAM, rx=12, stroke=MUTED_SAGE, sw=4)
+        checkbox.set("id", "scene06-checkpoint-checkbox-06C")
+        add(backdrop, "path", id="scene06-check-tick-06C", d="M139 1159l13 13 25-28", fill="none",
+            stroke=MUTED_SAGE, stroke_width=7, stroke_linecap="round", stroke_linejoin="round",
+            stroke_dasharray=58, stroke_dashoffset=0)
+        summary = add(backdrop, "g", id="scene06-checkpoint-text-06C")
+        txt(summary, 216, 1154, step["title"], 27, WARM_CREAM, 700)
+        txt(summary, 216, 1207, step["detail"], 19, BUTTER_YELLOW, 600)
+    else:
+        txt(backdrop, 540, 1154, step["title"], 27, WARM_CREAM, 700, "middle")
+        txt(backdrop, 540, 1207, step["detail"], 19, BUTTER_YELLOW, 600, "middle")
     if scene["step"] == 2:
         # The VO's normal-emotion coda is a visual payoff, not a fourth checklist.
         coda = add(root, "g", id="normal-emotions-coda", role="normal-human-emotions")
@@ -2005,7 +2095,7 @@ def make_docx(contact):
     keyframe_count = sum(1 if scene["no"] == 1 else len(scene.get("frames", [])) for scene in SCENES)
     r = p.add_run(f"Storyboard produksi · A4 portrait · satu scene per halaman · video Instagram 9:16 · {keyframe_count} keyframe")
     set_run(r, 15, PLUM, True)
-    p = doc.add_paragraph("Arah visual Cherry Cola Editorial: Black Cherry untuk identitas, Cherry Red untuk label keliru/konflik, Butter Yellow untuk insight, Powder Blue untuk ketenangan, Warm Cream untuk ruang baca, dan Muted Sage untuk koreksi. Tipografi: Space Grotesk untuk headline, DM Sans untuk dialog/isi, IBM Plex Mono untuk label kecil. Setiap frame tetap portrait 9:16 (1080 × 1920) dan tersedia sebagai SVG editable. Scene 1 tetap satu presenter dengan empat komentar publik; Scene 3 tetap tiga contoh terpisah; Scene 4 menjadi satu cerita lima beat dengan VO asli. Tidak ada gambar generatif.")
+    p = doc.add_paragraph("Arah visual Cherry Cola Editorial: Black Cherry untuk identitas, Cherry Red untuk label keliru/konflik, Butter Yellow untuk insight, Powder Blue untuk ketenangan, Warm Cream untuk ruang baca, dan Muted Sage untuk koreksi. Tipografi: Space Grotesk untuk headline, DM Sans untuk dialog/isi, IBM Plex Mono untuk label kecil. Setiap frame tetap portrait 9:16 (1080 × 1920) dan tersedia sebagai SVG editable. Scene 1 tetap satu presenter dengan empat komentar publik; Scene 3 tetap tiga contoh terpisah; Scene 4 menjadi satu cerita lima beat dengan VO asli. Scene 06B memakai keyframe PNG generatif yang merujuk ilustrasi Storyset berlisensi.")
     p.paragraph_format.space_after = Pt(10)
     for r in p.runs:
         set_run(r, 10, MUTED)
@@ -2028,7 +2118,7 @@ def make_docx(contact):
         "Scene 5 membuka dengan sampul buku kode etik, lalu membuka spread dengan empat prinsip Pasal 9, 15, 28, dan 31 sesuai urutan VO.",
         "Scene 6 memisahkan tiga checklist ke tiga komposisi portrait penuh dengan ilustrasi Research Paper, Social Interaction, dan To-do List · Rafiki. Feeling Blue menggambarkan coda emosi normal pada 06C; bukan langkah keempat.",
         "Scene 7 memakai ulang cloud hashtag Scene 2, meluruhkannya untuk mengungkap wajah dan tubuh manusia dari ilustrasi Storyset Feeling Blue dan Social Interaction, lalu menutup dengan pesan VO.",
-        "Semua frame storyboard menggunakan format Instagram portrait 9:16. Karakter berasal dari SVG sumber yang dapat diunduh; chat, label, background, post, dan teks adalah layer vektor editable. Tidak ada gambar yang dihasilkan atau karakter yang digambar dari nol.",
+        "Semua frame storyboard menggunakan format Instagram portrait 9:16. Karakter mengikuti ilustrasi Storyset yang dikreditkan; Scene 06B memakai enam keyframe PNG generatif berdasarkan tiga karakter sumber. Chat, label, background, post, dan teks tetap menjadi layer terpisah.",
         "Zona komposisi portrait: teks penting di x=65–1015, y=269–1248; y=1248–1536 hanya untuk ilustrasi sekunder tanpa teks; top 14% dan bottom 20% latar saja. Tujuh scene masing-masing menempati satu halaman A4 portrait di Word, seluruh keyframe scene tetap bersama.",
     ]
     for item in audit:
@@ -2278,7 +2368,8 @@ def make_website():
                 svg_name = f"scene-{frame['slug']}.svg"
                 png_name = f"scene-{frame['slug']}.png"
                 duration = frame_duration(frame)
-                frame_cards.append(f'''<section class="frame-card"><div class="frame-label"><b>{frame['code']} · {frame['title']}</b><span>{frame['time']} · {duration}s</span></div><a href="scenes/{svg_name}" target="_blank" aria-label="Open editable SVG for {frame['code']}"><img src="scenes/{svg_name}" alt="{frame['title']} animation frame"></a><div class="file-links"><a href="scenes/{svg_name}" download>Download editable SVG</a><a href="previews/{png_name}" download>Download PNG preview</a></div></section>''')
+                image_src = f"previews/{png_name}" if frame["code"] == "06B" else f"scenes/{svg_name}"
+                frame_cards.append(f'''<section class="frame-card"><div class="frame-label"><b>{frame['code']} · {frame['title']}</b><span>{frame['time']} · {duration}s</span></div><a href="scenes/{svg_name}" target="_blank" aria-label="Open editable SVG for {frame['code']}"><img src="{image_src}" alt="{frame['title']} animation frame"></a><div class="file-links"><a href="scenes/{svg_name}" download>Download editable SVG</a><a href="previews/{png_name}" download>Download PNG preview</a></div></section>''')
             frame_markup = '<div class="case-frame-grid">' + "".join(frame_cards) + '</div>'
         else:
             svg_name = f"scene-{scene['no']:02d}-{scene['slug']}.svg"
@@ -2318,7 +2409,7 @@ def make_website():
 ''' + "\n".join(rows) + '''
 </section>
 <section class="audit"><div><h2>Visual audit</h2><p>Seluruh frame memakai kanvas portrait 1080 × 1920. Cherry Red menandai asumsi keliru/konflik, Muted Sage menunjukkan koreksi/refleksi, dan Butter Yellow menandai insight. Scene 3 tetap tiga case mandiri. Scene 4 berurutan 4A, 4B, 4B2, 4C, 4D. Scene 5 dimulai dengan sampul buku lalu membuka empat prinsip. Scene 6 memisahkan tiga checklist menjadi tiga adegan penuh. Scene 7 memakai ulang hashtag Scene 2 sebelum mengungkap manusia dan headline. Caption VO kata demi kata mengikuti teks naskah sebagai simulasi timing, bukan transkrip rekaman. Contact sheet memperlihatkan dua puluh frame portrait.</p></div><div><h2>Editing &amp; attribution</h2><p>Buka atau unduh setiap SVG untuk mengedit layer vektor dan teks. Scene 5 menggunakan layer buku yang dirakit dari bentuk vektor; ilustrasi Storyset dikreditkan pada kartu scene terkait. Aset Storyset gratis dengan atribusi. <a href="https://github.com/google/fonts" target="_blank" rel="noreferrer">Google Fonts source and licenses</a>; sumber aset dicantumkan pada scene terkait.</p></div></section>
-<footer class="footer">Semua SVG scene menggunakan viewBox portrait 1080 × 1920, siap disusun sebagai video Instagram Reels 9:16. Scene 1 memakai objek Character dari ilustrasi Storyset yang dikreditkan, tanpa robot, properti luar, pointer, atau bingkai presenter. Tablet kecil yang menyatu dengan pose sumber dipertahankan. Latar, kartu komentar, word cloud, label, kartu, notifikasi, dan teks adalah layer SVG editable. Tidak ada gambar generatif.</footer>
+<footer class="footer">Semua SVG scene menggunakan viewBox portrait 1080 × 1920, siap disusun sebagai video Instagram Reels 9:16. Scene 1 memakai objek Character dari ilustrasi Storyset yang dikreditkan, tanpa robot, properti luar, pointer, atau bingkai presenter. Tablet kecil yang menyatu dengan pose sumber dipertahankan. Gerak karakter Scene 06B memakai keyframe PNG generatif berdasarkan karakter Storyset yang dikreditkan; latar dan properti tetap layer terpisah.</footer>
 </main></body></html>'''
     output = ROOT / "index.html"
     output.write_text(html, encoding="utf-8")

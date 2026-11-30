@@ -16,6 +16,7 @@ This is a single-context repo. See `docs/agents/domain.md`.
 
 - Route every request through the Ask Matt skill first. Follow its recommended flow and skill sequence, and tell the user which sequence applies before doing the work.
 - For work in this repository, use `grill-with-docs` before each revision; outside a working directory, use `grill-me`. Carry the decisions from the interview into the change.
+- During grill interviews, ask one question at a time and wait up to five minutes for the user's answer before continuing. Keep the current question pending if it is unanswered.
 - If Ask Matt is unavailable, install it with `npx skills@latest add mattpocock/skills`, then use it.
 - End every final response with a clickable demo link. Use the [live storyboard demo](https://nkurnia1031.github.io/video_hani/storyboard/); if it is unavailable, link the closest preview and say that no live demo is available.
 

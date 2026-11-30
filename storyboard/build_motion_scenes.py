@@ -129,10 +129,21 @@ def composition_art(frame_svg: Path, comp_id: str, frame_code: str, voice: str, 
         if child.tag in {svg_tag("title"), svg_tag("desc"), svg_tag("metadata")}:
             continue
         art_children.append(deepcopy(child))
+    scene06b_images = {
+        "scene06b-speaker-open": "speaker-open.png",
+        "scene06b-speaker-lower": "speaker-lower.png",
+        "scene06b-listener-attentive": "listener-attentive.png",
+        "scene06b-listener-nod": "listener-nod.png",
+        "scene06b-reflector-chest": "reflector-chest.png",
+        "scene06b-reflector-settle": "reflector-settle.png",
+    }
     for child in art_children:
         for node in child.iter():
             if node.text and "../assets/" in node.text:
                 node.text = node.text.replace("../assets/", "assets/fonts/")
+            image_id = node.get("id")
+            if scene_kind == "scene-06b" and image_id in scene06b_images:
+                node.set("href", f"../assets/scene06b/{scene06b_images[image_id]}")
             if scene_kind == "scene-01" and node.tag == svg_tag("animate"):
                 parent_map = {c: p for p in child.iter() for c in list(p)}
                 parent = parent_map.get(node)
@@ -278,10 +289,45 @@ def scene_motion_js(comp_id: str, scene_kind: str, duration: int, index: int) ->
         step = {"scene-06a": 0, "scene-06b": 1, "scene-06c": 2}[scene_kind]
         life_motion = {
             "scene-06a": """.to('#sresearch-freepik--Character--inject-2',{y:-2.8,duration:1.15,ease:'sine.inOut',yoyo:true,repeat:3},.35)""",
-            "scene-06b": """.to('#ssocial-freepik--character-1--inject-2',{y:-2.5,duration:1.05,ease:'sine.inOut',yoyo:true,repeat:3},.45)
-              .to('#ssocial-freepik--character-2--inject-2',{y:-2.9,duration:1.1,ease:'sine.inOut',yoyo:true,repeat:3},.62)
-              .to('#ssocial-freepik--character-3--inject-2',{y:-2.25,duration:1.12,ease:'sine.inOut',yoyo:true,repeat:3},.82)""",
-            "scene-06c": """.to('#stodo-Character',{y:-2.8,duration:1.18,ease:'sine.inOut',yoyo:true,repeat:3},.38)
+            "scene-06b": """.to('#scene06b-speaker-open',{opacity:0,duration:.32,ease:'sine.inOut'},1.28)
+              .to('#scene06b-speaker-lower',{opacity:1,duration:.32,ease:'sine.inOut'},1.28)
+              .to('#scene06b-speaker-lower',{opacity:0,duration:.3,ease:'sine.inOut'},2.3)
+              .to('#scene06b-speaker-open',{opacity:1,duration:.3,ease:'sine.inOut'},2.3)
+              .to('#scene06b-listener-attentive',{opacity:0,duration:.24,ease:'sine.inOut'},3.05)
+              .to('#scene06b-listener-nod',{opacity:1,duration:.24,ease:'sine.inOut'},3.05)
+              .to('#scene06b-listener-nod',{opacity:0,duration:.24,ease:'sine.inOut'},3.82)
+              .to('#scene06b-listener-attentive',{opacity:1,duration:.24,ease:'sine.inOut'},3.82)
+              .to('#scene06b-listener-attentive',{opacity:0,duration:.22,ease:'sine.inOut'},6.12)
+              .to('#scene06b-listener-nod',{opacity:1,duration:.22,ease:'sine.inOut'},6.12)
+              .to('#scene06b-listener-nod',{opacity:0,duration:.24,ease:'sine.inOut'},6.82)
+              .to('#scene06b-listener-attentive',{opacity:1,duration:.24,ease:'sine.inOut'},6.82)
+              .to('#scene06b-reflector-chest',{opacity:0,duration:.32,ease:'sine.inOut'},6.62)
+              .to('#scene06b-reflector-settle',{opacity:1,duration:.32,ease:'sine.inOut'},6.62)
+              .to('#scene06b-reflector-settle',{opacity:0,duration:.32,ease:'sine.inOut'},7.54)
+              .to('#scene06b-reflector-chest',{opacity:1,duration:.32,ease:'sine.inOut'},7.54)""",
+            "scene-06c": """.to('#stodo-Character',{rotation:.35,svgOrigin:'158 410',duration:1.25,ease:'sine.inOut',yoyo:true,repeat:2},.38)
+              .to('#stodo-to-do-list',{rotation:-1.1,svgOrigin:'314 131',duration:.48,ease:'power2.out'},.95)
+              .to('#stodo-to-do-list',{rotation:.55,svgOrigin:'314 131',duration:.75,ease:'sine.inOut'},1.43)
+              .to('#stodo-to-do-list',{rotation:0,svgOrigin:'314 131',duration:.52,ease:'power2.out'},2.18)
+              .set('#scene06-clipboard-check-1, #scene06-clipboard-check-2, #scene06-clipboard-check-3, #scene06-clipboard-check-4',{attr:{'stroke-dashoffset':100,opacity:0}},0)
+              .to(['#stodo-pointing-arm-upper','#stodo-pointing-arm-hand'],{rotation:-3,svgOrigin:'181.63 157.85',duration:.2,ease:'power2.in'},2.5)
+              .to(['#stodo-pointing-arm-upper','#stodo-pointing-arm-hand'],{rotation:-1.5,svgOrigin:'181.63 157.85',duration:.18,ease:'power2.out'},2.7)
+              .to('#stodo-pointing-arm-hand-aim',{rotation:-3,transformOrigin:'50% 50%',transformBox:'fill-box',duration:.2,ease:'power2.out'},2.5)
+              .to('#scene06-clipboard-check-1',{attr:{'stroke-dashoffset':0,opacity:1},duration:.38,ease:'power2.out'},2.75)
+              .to(['#stodo-pointing-arm-upper','#stodo-pointing-arm-hand'],{rotation:1,svgOrigin:'181.63 157.85',duration:.18,ease:'power2.out'},3.31)
+              .to('#stodo-pointing-arm-hand-aim',{rotation:14,transformOrigin:'50% 50%',transformBox:'fill-box',duration:.18,ease:'power2.out'},3.31)
+              .to('#scene06-clipboard-check-2',{attr:{'stroke-dashoffset':0,opacity:1},duration:.38,ease:'power2.out'},3.37)
+              .to(['#stodo-pointing-arm-upper','#stodo-pointing-arm-hand'],{rotation:3.5,svgOrigin:'181.63 157.85',duration:.18,ease:'power2.out'},3.93)
+              .to('#stodo-pointing-arm-hand-aim',{rotation:28,transformOrigin:'50% 50%',transformBox:'fill-box',duration:.18,ease:'power2.out'},3.93)
+              .to('#scene06-clipboard-check-3',{attr:{'stroke-dashoffset':0,opacity:1},duration:.38,ease:'power2.out'},3.99)
+              .to(['#stodo-pointing-arm-upper','#stodo-pointing-arm-hand'],{rotation:6,svgOrigin:'181.63 157.85',duration:.18,ease:'power2.out'},4.55)
+              .to('#stodo-pointing-arm-hand-aim',{rotation:42,transformOrigin:'50% 50%',transformBox:'fill-box',duration:.18,ease:'power2.out'},4.55)
+              .to('#scene06-clipboard-check-4',{attr:{'stroke-dashoffset':0,opacity:1},duration:.38,ease:'power2.out'},4.61)
+              .to('#stodo-pointing-arm-hand-aim',{rotation:0,transformOrigin:'50% 50%',transformBox:'fill-box',duration:.28,ease:'power2.out'},5.05)
+              .to(['#stodo-pointing-arm-upper','#stodo-pointing-arm-hand'],{rotation:0,svgOrigin:'181.63 157.85',duration:.28,ease:'power2.out'},5.05)
+              .fromTo('#scene06-checkpoint-text-06C',{x:16,opacity:0},{x:0,opacity:1,duration:.52,ease:'power3.out'},5.25)
+              .fromTo('#scene06-check-tick-06C',{attr:{'stroke-dashoffset':58,opacity:0},scale:.75,transformOrigin:'50% 50%'},{attr:{'stroke-dashoffset':0,opacity:1},scale:1,duration:.62,ease:'back.out(1.2)'},7.25)
+              .to('#sfeelingblue-freepik--Character--inject-2',{rotation:-.5,transformOrigin:'50% 92%',transformBox:'fill-box',duration:.9,ease:'sine.inOut',yoyo:true,repeat:2},7.6)
               .to('#sfeelingblue-freepik--Character--inject-2',{y:-2.2,duration:.52,ease:'sine.inOut',yoyo:true,repeat:1},7.8)""",
         }[scene_kind]
         return f"""tl.to(camera,{{scale:1.035,x:0,y:-10,duration:1.2,ease:'power2.out',onUpdate:updateCamera}},.5)
