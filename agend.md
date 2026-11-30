@@ -58,4 +58,6 @@
 - **Temuan repo:** Baseline 35 detik, 9:16, tiga bagian 02A–02C, musik dan enam SFX. Rive CLI lokal 1.11.0; render-audio headless hanya menghasilkan audio processor script, bukan suara dari audio assets.
 - **Hasil:** HyperFrames 1080×1920 dan Rive 720×1280 sama-sama H.264/AAC, 30 fps, 35 detik. Stream AAC identik (SHA-256 `6f43a32829addde9e7415d91f3c0e0892a2024e9ce217094a8d7705cf9331443`). Montase final ditinjau pada 4, 10, 15,5, 21,5, 27,5, dan 32 detik. Halaman pembanding `storyboard/scene-02-comparison.html`; laporan pemeriksaan di `storyboard/hyperframes/REVIEW.md`.
 - **Validasi:** HyperFrames check `ok: true`, tanpa error; dua peringatan ukuran komposisi dan 80 peringatan layout ditinjau (safe-zone, overflow ilustrasi, dan overlap word-cloud). Copy-lint halaman 0 FAIL/0 WARN. Rive verify 0 error/0 warning. Finish gate desain berakhir `GATE: ERROR`, karena Chrome/Chromium tidak tersedia; checker consistency dan layout tidak berjalan dan gate tidak diulang sesuai instruksi skill. Audio dibandingkan lewat stream/hash dan metadata; playback subjektif tidak tersedia di lingkungan ini.
-- **Status:** Implementasi dan ekspor selesai; push ke `main` serta pemeriksaan deploy live masih berjalan.
+- **Deploy:** Commit implementasi `b5dac1b` di-push ke `main`; GitHub Pages deploy sukses. Halaman pembanding dan kedua MP4 publik merespons HTTP 200.
+- **CI:** Workflow HyperFrames browser checks sukses untuk seluruh tujuh scene, termasuk Chromium check dan snapshot Scene 2.
+- **Status:** Selesai.
