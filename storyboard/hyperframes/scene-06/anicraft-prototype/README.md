@@ -8,13 +8,15 @@ The standing speaker from the Storyset `Co-workers` illustration is imported as 
 
 The AniCraft document is `project/anicraft-speaker.anicraft`. AniCraft 0.3.0 was built locally from the upstream source tag and installed for this session at `/tmp/anicraft-install/bin/anicraft-cli` (version verified). The CLI's Lottie exporter wrote a 30 fps, 54-frame (1.8 second) animation at `preview/assets/anicraft-speaker.json`. Its exporter reports that Sine easing is sampled frame by frame because Lottie does not preserve AniCraft's ease curves directly. This keeps the exported motion continuous at 30 fps, rather than switching between a few pose images.
 
-The HyperFrames preview lasts 3 seconds and holds the settled pose after the 1.8 second gesture. The character is rendered in a separate child composition so the Lottie player remains seekable in Chromium.
+The HyperFrames preview lasts 3 seconds and holds the settled pose after the 1.8 second gesture. The character is rendered in a separate child composition so the Lottie player remains seekable in Chromium. The public, responsive player is `demo.html`; it autoplays the gesture and includes play/pause controls.
 
 ## Source credit
 
 Character artwork: [Storyset, Co-workers (Rafiki)](https://storyset.com/illustration/co-workers/rafiki). The prototype reuses the standing character from the downloaded SVG and retains its recognizable shape and colors. No character images were generated.
 
 ## Run the preview
+
+Open [`demo.html`](demo.html) for the standalone animated viewer. The HyperFrames project remains in `preview/` for editing and Studio review.
 
 From `preview/`, with HyperFrames CLI 0.10.1 installed and Chromium dependencies available:
 
