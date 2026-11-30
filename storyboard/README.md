@@ -58,6 +58,8 @@ Three independent cases follow the source script. Each has a Powder Blue field, 
 
 Each case uses Powder Blue `#C7DCE8` behind the illustration. Corrections use Muted Sage with Black Cherry text; incorrect labels use Cherry Red with Warm Cream text. Source credits and links remain in the storyboard. Case 03B reuses the same Co-workers Raka as 4A, 4B, 4B2, and 4C; the target marker remains a separate composition layer.
 
+The illustration layers now use distinct roles from the Scene 2 palette: 03A separates the Sage table and plant pot from the character's blue clothing; 03B uses Powder Blue for the window, Sage for the desk and cabinets, and a softer cool wall tone around Raka; 03C recolors the foliage Sage while preserving both characters. Source shapes, character poses, and proportions remain intact.
+
 ### Scene 4 · Why Does It Matter? · 01:55–02:35
 
 Five consecutive beats show one cause-and-effect story. Raka misreads his own sadness; he misjudges Dina during a work disagreement; he applies an unsupported `NARSISTIK` label; the label spreads through the group; Dina ends alone. Warm Cream grounds each frame; Powder Blue and Muted Sage distinguish Raka and Dina; Cherry Red tracks the label and conflict, while Butter Yellow highlights emotion and context. The visual does not claim that Dina is narcissistic. The original narration is unchanged.
