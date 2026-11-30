@@ -141,11 +141,11 @@ tl.fromTo('#unanswered-group-notifications',{x:60,opacity:0},{x:0,opacity:1,dura
           .to(camera,{scale:1.015,x:0,y:-2,duration:2,ease:'sine.inOut',onUpdate:updateCamera},5.2);
 
 const dinaHeadParts=['#dina-head-neck','#dina-head-brow-left','#dina-head-mouth','#dina-head-eye-left','#dina-head-nose','#dina-head-face','#dina-head-hair-back','#dina-head-hair-top','#dina-head-ear'];
-tl.to('#scoworkers-character-1',{rotation:.45,transformOrigin:'50% 92%',transformBox:'fill-box',duration:1.1,ease:'sine.inOut',yoyo:true,repeat:2},.65)
-  .to(dinaHeadParts,{rotation:-1.5,svgOrigin:'166 155',duration:.75,ease:'sine.out'},1.25)
-  .to('#dina-arm-left-upper, #dina-arm-left-forearm, #dina-arm-left-hand',{rotation:4.2,svgOrigin:'146 181',duration:.48,ease:'power2.out'},2.0)
-  .to(dinaHeadParts,{rotation:-.55,svgOrigin:'166 155',duration:.62,ease:'sine.inOut'},2.0)
-  .to('#dina-arm-left-upper, #dina-arm-left-forearm, #dina-arm-left-hand',{rotation:0,svgOrigin:'146 181',duration:.6,ease:'power2.out'},2.48);
+tl.to('#scoworkers-character-1',{rotation:.2,transformOrigin:'50% 92%',transformBox:'fill-box',duration:1.5,ease:'sine.inOut',yoyo:true,repeat:1},.65)
+  .to(dinaHeadParts,{rotation:-.75,svgOrigin:'166 155',duration:.8,ease:'sine.out'},1.25)
+  .to('#dina-arm-left-upper, #dina-arm-left-forearm, #dina-arm-left-hand',{rotation:2.4,svgOrigin:'146 181',duration:.58,ease:'power2.out'},2.0)
+  .to(dinaHeadParts,{rotation:-.3,svgOrigin:'166 155',duration:.72,ease:'sine.inOut'},2.0)
+  .to('#dina-arm-left-upper, #dina-arm-left-forearm, #dina-arm-left-hand',{rotation:0,svgOrigin:'146 181',duration:.8,ease:'power2.out'},2.58);
 const captionGroups=Array.from(document.querySelectorAll('#caption-box .caption-group'));
 tl.fromTo('#caption-box',{opacity:0,y:18},{opacity:1,y:0,duration:.35,ease:'power3.out'},.12);
 captionGroups.forEach(group=>{

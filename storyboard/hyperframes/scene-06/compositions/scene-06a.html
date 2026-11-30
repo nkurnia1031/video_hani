@@ -277,9 +277,11 @@ svg{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:hidd
             <path d="M286.86,368.21a8,8,0,0,1,5.33,2.05,20,20,0,0,0-1.51,3.89l-102.3.8,102.07.25a13.76,13.76,0,0,0-.25,2.5,13.24,13.24,0,0,0,.35,3l-68.91,1.5,69.55.81a25.38,25.38,0,0,0,2.31,4.75,12,12,0,0,0-6.8-21.85H184.39v2.34Z" style="isolation:isolate;opacity:0.2" />
             <path d="M297.73,377.71a10.86,10.86,0,0,1-10.85,10.84H182.67a.8.8,0,0,0-.8.8v.85a.8.8,0,0,0,.8.8H287.48a13.28,13.28,0,0,0,13.3-13.4,13.52,13.52,0,0,0-13.64-13.21H182.67a.8.8,0,0,0-.8.8v.86a.8.8,0,0,0,.8.8H286.56A11.15,11.15,0,0,1,297.73,377.71Z" style="fill:#263238" />
             <polygon points="286.36 374.67 286.36 384.28 282.88 380.8 279.51 384.17 279.51 374.67 286.36 374.67" style="fill:#C7DCE8" />
-            <path d="M313.39,239.59l-2.5,0a2.92,2.92,0,0,0-2.35,1.27l-2.48,3.62a5.42,5.42,0,0,0-.62,4.95l.38,1c4.15.2,8.79-2.64,8.79-2.64l1.42-.66a2.42,2.42,0,0,0,1.24-3.21L316,241.17A2.81,2.81,0,0,0,313.39,239.59Z" style="fill:#eec1bb" />
-            <path d="M266,244c6.42,5.19,13.35,10.19,21,13.25l-.95-.2c.7.17,2.54-.53,3.5-1,5.34-2.6,10.4-6.5,15.2-10.06a2.54,2.54,0,0,1,3.53,3.57c-4.79,6-15.57,18.19-24.11,16.41-9.36-2.79-17.63-8-25-14.37C254.39,247,260.8,239.81,266,244Z" style="fill:#ebc0bb" />
-            <path d="M252.53,236.93c-2.34,6.52,1.43,13,10.5,20.63,4.51-.67,10.6-9.92,10.6-9.92S260.87,234.88,252.53,236.93Z" style="fill:#C7DCE8" />
+            <g id="scene06a-gesture-arm">
+              <path id="scene06a-gesture-hand" d="M313.39,239.59l-2.5,0a2.92,2.92,0,0,0-2.35,1.27l-2.48,3.62a5.42,5.42,0,0,0-.62,4.95l.38,1c4.15.2,8.79-2.64,8.79-2.64l1.42-.66a2.42,2.42,0,0,0,1.24-3.21L316,241.17A2.81,2.81,0,0,0,313.39,239.59Z" style="fill:#eec1bb" />
+              <path id="scene06a-gesture-forearm" d="M266,244c6.42,5.19,13.35,10.19,21,13.25l-.95-.2c.7.17,2.54-.53,3.5-1,5.34-2.6,10.4-6.5,15.2-10.06a2.54,2.54,0,0,1,3.53,3.57c-4.79,6-15.57,18.19-24.11,16.41-9.36-2.79-17.63-8-25-14.37C254.39,247,260.8,239.81,266,244Z" style="fill:#ebc0bb" />
+              <path id="scene06a-gesture-sleeve" d="M252.53,236.93c-2.34,6.52,1.43,13,10.5,20.63,4.51-.67,10.6-9.92,10.6-9.92S260.87,234.88,252.53,236.93Z" style="fill:#C7DCE8" />
+            </g>
             <path d="M260.33,196.43s-8.93-9.14-20.57,2.33-13.91,49.47-13.91,49.47l30.38,5.9s3.93-4.51,5.95-17.52,3.09-25.45,5.65-28.35S260.33,196.43,260.33,196.43Z" style="fill:#263238" />
             <polygon points="286.42 388.87 279.84 386.25 282.41 376.66 284.78 367.86 293.1 369.7 289.57 379.85 286.42 388.87" style="fill:#eec1bb" />
             <polygon points="289.49 380.06 282.34 376.84 284.75 367.95 293.08 369.75 289.49 380.06" style="isolation:isolate;opacity:0.2" />
@@ -357,7 +359,7 @@ tl.fromTo('#art-camera',{opacity:0},{opacity:1,duration:.25,ease:'power1.out'},0
   .fromTo('#entry-wipe',{attr:{width:1080}},{attr:{width:0},duration:.56,ease:'power3.inOut'},0);
 tl.to(camera,{scale:1.035,x:0,y:-10,duration:1.2,ease:'power2.out',onUpdate:updateCamera},.5)
           .fromTo('#scene06-step-06A',{y:34,opacity:0},{y:0,opacity:1,duration:.58,ease:'back.out(1.25)'},.22)
-          .to('#sresearch-freepik--Character--inject-2',{rotation:.55,svgOrigin:'252 314',duration:1.4,ease:'sine.inOut',yoyo:true,repeat:4},.55)
+          .to('#sresearch-freepik--Character--inject-2',{rotation:1.2,svgOrigin:'252 314',duration:1.15,ease:'sine.inOut',yoyo:true,repeat:3},.55)
           .fromTo('#scene06-checklist-card-06A',{y:30,opacity:0},{y:0,opacity:1,duration:.58,ease:'back.out(1.2)'},4.7)
           .fromTo('#scene06-checkpoint-text-06A',{x:16,opacity:0},{x:0,opacity:1,duration:.52,ease:'power3.out'},5.18)
           .fromTo('#scene06-check-tick-06A',{attr:{'stroke-dashoffset':58,opacity:0},scale:.75,transformOrigin:'50% 50%'},{attr:{'stroke-dashoffset':0,opacity:1},scale:1,duration:.62,ease:'back.out(1.2)'},8.5);
@@ -366,6 +368,14 @@ tl.to(camera,{scale:1.035,x:0,y:-10,duration:1.2,ease:'power2.out',onUpdate:upda
             .to('#scene06a-gear-mid',{rotation:450,svgOrigin:'255.21 305.65',duration:10,ease:'none'},0)
             .to('#scene06a-plant-leaf-a, #scene06a-plant-leaf-a-shade',{rotation:4.5,svgOrigin:'405 390',duration:1.27,ease:'sine.inOut',repeat:7,yoyo:true},.2)
             .to('#scene06a-plant-leaf-b',{rotation:-3.5,svgOrigin:'405 390',duration:1.42,ease:'sine.inOut',repeat:6,yoyo:true},.38);
+          tl.to('#scene06a-gesture-arm',{rotation:-10,svgOrigin:'252.53 236.93',duration:.42,ease:'power2.out'},1.35)
+            .to('#scene06a-gesture-hand',{rotation:-3,svgOrigin:'306 247',duration:.22,ease:'power2.out'},1.52)
+            .to('#scene06a-gesture-arm',{rotation:-3,svgOrigin:'252.53 236.93',duration:.48,ease:'power2.out'},2.02)
+            .to('#scene06a-gesture-hand',{rotation:0,svgOrigin:'306 247',duration:.42,ease:'power2.out'},2.08)
+            .to('#scene06a-gesture-arm',{rotation:-7,svgOrigin:'252.53 236.93',duration:.34,ease:'power2.out'},6.1)
+            .to('#scene06a-gesture-hand',{rotation:-2,svgOrigin:'306 247',duration:.2,ease:'power2.out'},6.24)
+            .to('#scene06a-gesture-arm',{rotation:0,svgOrigin:'252.53 236.93',duration:.5,ease:'power2.out'},6.9)
+            .to('#scene06a-gesture-hand',{rotation:0,svgOrigin:'306 247',duration:.4,ease:'power2.out'},6.9);
 
 const captionGroups=Array.from(document.querySelectorAll('#caption-box .caption-group'));
 tl.fromTo('#caption-box',{opacity:0,y:18},{opacity:1,y:0,duration:.35,ease:'power3.out'},.12);

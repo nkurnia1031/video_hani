@@ -227,18 +227,18 @@ tl.fromTo('#art-camera',{opacity:0},{opacity:1,duration:.25,ease:'power1.out'},0
 tl.to(camera,{scale:1.05,x:8,y:-12,duration:1.25,ease:'power2.inOut',onUpdate:updateCamera},1.1)
           .fromTo('#raka-quote',{x:-72,opacity:0,scale:.96},{x:0,opacity:1,scale:1,duration:.58,ease:'power3.out'},.35)
           .fromTo('#dina-quote',{x:72,opacity:0,scale:.96},{x:0,opacity:1,scale:1,duration:.6,ease:'power3.out'},1.55)
-          .to('#raka-quote',{x:-4,duration:.22,ease:'sine.inOut',yoyo:true,repeat:1},3.1);
+          .to('#raka-quote',{x:-9,duration:.16,ease:'power1.inOut',yoyo:true,repeat:3},3.1);
 
 const rakaHeadParts=['#raka-head-neck','#raka-head-neckline','#raka-head-shade','#raka-head-hair-01','#raka-head-face','#raka-head-hair-02','#raka-head-hair-03','#raka-head-hair-04','#raka-head-hair-05','#raka-head-ear','#raka-head-nose','#raka-head-brow-left','#raka-head-brow-right','#raka-head-eye-left','#raka-head-eye-right','#raka-head-mouth'];
 const dinaHeadParts=['#dina-head-neck','#dina-head-brow-left','#dina-head-mouth','#dina-head-eye-left','#dina-head-nose','#dina-head-face','#dina-head-hair-back','#dina-head-hair-top','#dina-head-ear'];
-tl.to('#raka-back-torso',{rotation:1.4,svgOrigin:'334 288',duration:.52,ease:'power2.out'},.58)
-  .to(rakaHeadParts,{rotation:-1.1,svgOrigin:'344 218',duration:.48,ease:'sine.out'},.68)
-  .to('#raka-arm-near-sleeve, #raka-arm-near-sleeve-shade',{rotation:-5.5,svgOrigin:'320 225',duration:.34,ease:'power2.out'},.65)
-  .to('#raka-arm-near-forearm, #raka-arm-near-hand, #raka-arm-near-hand-detail',{rotation:7,svgOrigin:'303 242',duration:.4,ease:'back.out(1.2)'},.82)
+tl.to('#raka-back-torso',{rotation:2.35,svgOrigin:'334 288',duration:.42,ease:'power2.out'},.58)
+  .to(rakaHeadParts,{rotation:-1.8,svgOrigin:'344 218',duration:.42,ease:'sine.out'},.68)
+  .to('#raka-arm-near-sleeve, #raka-arm-near-sleeve-shade',{rotation:-8,svgOrigin:'320 225',duration:.3,ease:'power2.out'},.65)
+  .to('#raka-arm-near-forearm, #raka-arm-near-hand, #raka-arm-near-hand-detail',{rotation:10,svgOrigin:'303 242',duration:.34,ease:'back.out(1.2)'},.82)
   .to('#raka-arm-near-sleeve, #raka-arm-near-sleeve-shade',{rotation:0,svgOrigin:'320 225',duration:.48,ease:'power2.out'},1.15)
   .to('#raka-arm-near-forearm, #raka-arm-near-hand, #raka-arm-near-hand-detail',{rotation:0,svgOrigin:'303 242',duration:.5,ease:'power2.out'},1.22)
-  .to('#dina-arm-left-upper, #dina-arm-left-forearm, #dina-arm-left-hand',{rotation:-5.8,svgOrigin:'146 181',duration:.4,ease:'power2.out'},1.76)
-  .to(dinaHeadParts,{rotation:1.2,svgOrigin:'166 155',duration:.5,ease:'sine.out'},1.86)
+  .to('#dina-arm-left-upper, #dina-arm-left-forearm, #dina-arm-left-hand',{rotation:-8.5,svgOrigin:'146 181',duration:.34,ease:'power2.out'},1.76)
+  .to(dinaHeadParts,{rotation:1.8,svgOrigin:'166 155',duration:.42,ease:'sine.out'},1.86)
   .to('#dina-arm-left-upper, #dina-arm-left-forearm, #dina-arm-left-hand',{rotation:0,svgOrigin:'146 181',duration:.52,ease:'power2.out'},2.2)
   .to(dinaHeadParts,{rotation:0,svgOrigin:'166 155',duration:.55,ease:'power2.out'},2.42);
 const captionGroups=Array.from(document.querySelectorAll('#caption-box .caption-group'));
