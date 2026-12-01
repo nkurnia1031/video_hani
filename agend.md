@@ -181,4 +181,5 @@
 - **Keputusan grill:** Salin persis dari sumber: `gua ngerasa lg “toxic” bgt.`; jangan mengosongkan, memparafrase, atau mengganti tanda kutip.
 - **Rangkaian skill Ask Matt:** Ask Matt → grill-with-docs (grilling + domain-modeling) → diagnosing-bugs → storyboard-motion-camera + HyperFrames.
 - **Pemeriksaan sumber:** Komposisi Scene 1 dan project gabungan saat ini memuat salinan persis tersebut.
-- **Status:** Wording telah dipastikan di komposisi dan tiket #6. Debug kamera Scene 5 masih berjalan; tidak ada render MP4 penuh.
+- **Scene 5:** Penyebab framing ditemukan pada transform pivot `50% 50%` yang meninggalkan translate `-495px` di grup buku. Tween buka sekarang memakai matriks SVG eksplisit yang kembali ke identitas; sample 14s/25s menampilkan Pasal 9/15 pada halaman kiri, 38s menampilkan Pasal 28 pada halaman kanan, dan 60.2s menampilkan buku penuh. Overflow halaman yang keluar bingkai saat pan ditandai eksplisit; log `[DEBUG-bookcam]` dibersihkan.
+- **Status:** Wording Bagas terjaga; CI final dan deploy versi bersih sedang berjalan. Tidak ada render MP4 penuh.
