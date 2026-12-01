@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Analisis feedback video, interpretasi, dan jalur respons yang menunggu review untuk Therapy Speak Gone Wrong.">
+  <meta name="theme-color" content="#f8f3ea">
+  <title>Analisis Feedback · Therapy Speak Gone Wrong</title>
+  <style>
+    @font-face{font-family:"Space Grotesk";src:url("assets/SpaceGrotesk-Variable.ttf") format("truetype");font-weight:300 700;font-display:swap}
+    @font-face{font-family:"DM Sans";src:url("assets/DMSans-Variable.ttf") format("truetype");font-weight:300 700;font-display:swap}
+    @font-face{font-family:"IBM Plex Mono";src:url("assets/IBMPlexMono-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+    :root{color-scheme:light;--ink:#351e2a;--red:#a83f55;--yellow:#f2d98d;--blue:#c7dce8;--sage:#a8b5a0;--cream:#f8f3ea;--paper:#fffdf8;--muted:#66535d;--line:#dfd2d1;--soft-shadow:0 14px 36px rgba(53,30,42,.08)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;background:var(--cream);color:var(--ink);font-family:"DM Sans",Arial,sans-serif}
+    body{margin:0}
+    a{color:inherit}
+    a:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+    .wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+    .topline{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;border-bottom:1px solid var(--line);font:11px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+    .topline a{font:700 13px "DM Sans",sans-serif;letter-spacing:0;text-decoration:none}
+    .topline a:hover{text-decoration:underline;text-underline-offset:4px}
+    .hero{padding:72px 0 48px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(230px,.55fr);gap:48px;align-items:end}
+    .eyebrow,.kicker{font:11px "IBM Plex Mono",monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--red)}
+    h1,h2,h3,p{margin-top:0}
+    h1{max-width:820px;margin:14px 0 20px;font:600 clamp(42px,6.5vw,78px)/.98 "Space Grotesk",sans-serif;letter-spacing:-.06em}
+    .intro{max-width:720px;margin:0;color:var(--muted);font-size:18px;line-height:1.55}
+    .hero-side{border-left:3px solid var(--yellow);padding:4px 0 4px 20px}
+    .hero-side strong{display:block;margin-bottom:8px;font:600 21px/1.15 "Space Grotesk",sans-serif}
+    .hero-side p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 15px;border:1px solid var(--ink);border-radius:999px;background:var(--ink);color:var(--cream);font-size:13px;font-weight:700;text-decoration:none;transition:transform .18s ease,background .18s ease}
+    .button.secondary{background:transparent;color:var(--ink)}
+    .button:hover{transform:translateY(-2px)}
+    .status{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;margin:0 0 44px;padding:22px 24px;border:1px solid #d2c39c;border-radius:14px;background:#fbf2d5}
+    .status-badge{padding:7px 10px;border-radius:999px;background:var(--ink);color:var(--cream);font:10px "IBM Plex Mono",monospace;letter-spacing:.08em}
+    .status h2{margin:0 0 5px;font:600 20px "Space Grotesk",sans-serif}
+    .status p{margin:0;color:#574a3c;font-size:14px;line-height:1.5}
+    .overview{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:70px}
+    .overview article{min-height:116px;padding:17px 18px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+    .overview .label{display:block;margin-bottom:9px;color:var(--muted);font:10px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+    .overview strong{font:600 16px/1.25 "Space Grotesk",sans-serif}
+    section{margin:0 0 72px;scroll-margin-top:20px}
+    .section-head{display:grid;grid-template-columns:1fr minmax(220px,.55fr);gap:30px;align-items:end;margin-bottom:20px}
+    .section-head h2{margin:8px 0 0;font:600 clamp(28px,4vw,42px)/1.05 "Space Grotesk",sans-serif;letter-spacing:-.04em}
+    .section-head p{margin:0;color:var(--muted);font-size:14px;line-height:1.55}
+    .items{display:grid;gap:14px}
+    .item{padding:22px;border:1px solid var(--line);border-radius:15px;background:var(--paper);box-shadow:var(--soft-shadow)}
+    .item-head{display:grid;grid-template-columns:90px 1fr auto;gap:16px;align-items:start;margin-bottom:18px}
+    .time{display:inline-block;padding:7px 9px;border-radius:5px;background:var(--ink);color:var(--cream);font:10px "IBM Plex Mono",monospace;text-align:center;line-height:1.35}
+    .item h3{margin:0 0 5px;font:600 21px/1.15 "Space Grotesk",sans-serif;letter-spacing:-.02em}
+    .scene-ref{color:var(--muted);font-size:12px}
+    .state{padding:6px 9px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font:10px "IBM Plex Mono",monospace;white-space:nowrap}
+    .state.review{border-color:#d2c39c;background:#fbf2d5;color:#5b4b2a}
+    .state.approved{border-color:#b4c0ae;background:#edf1e9;color:#344331}
+    .state.withdrawn{border-color:#ddc0c6;background:#f7e9ec;color:#793747}
+    .item-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px}
+    .item-grid section{margin:0}
+    .item-grid h4{margin:0 0 6px;color:var(--red);font:10px "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+    .item-grid p{margin:0;color:#4f424a;font-size:14px;line-height:1.55}
+    .quote{padding-left:12px;border-left:2px solid var(--yellow);font-style:italic}
+    .caveat{margin-top:10px;color:var(--muted);font-size:12px!important}
+    .refs{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px;padding-top:13px;border-top:1px solid var(--line)}
+    .refs a{font-size:12px;font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px}
+    .plan{counter-reset:step;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .step{position:relative;min-height:150px;padding:20px 20px 18px 58px;border:1px solid var(--line);border-radius:13px;background:var(--paper)}
+    .step::before{counter-increment:step;content:counter(step,decimal-leading-zero);position:absolute;left:18px;top:20px;color:var(--red);font:12px "IBM Plex Mono",monospace}
+    .step h3{margin:0 0 8px;font:600 18px "Space Grotesk",sans-serif}
+    .step p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+    .inventory{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .inventory-card{padding:21px;border:1px solid var(--line);border-radius:13px;background:var(--paper)}
+    .inventory-card h3{margin:0 0 10px;font:600 19px "Space Grotesk",sans-serif}
+    .inventory-card p,.inventory-card li{color:var(--muted);font-size:13px;line-height:1.55}
+    .inventory-card ul{margin:0;padding-left:18px}
+    .asset-list{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 16px}
+    .asset-list a{font-size:12px;overflow-wrap:anywhere}
+    details{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+    summary{cursor:pointer;color:var(--ink);font-size:13px;font-weight:700}
+    details ul{margin:12px 0 0;padding-left:18px}
+    details li{margin:5px 0;font:11px "IBM Plex Mono",monospace;overflow-wrap:anywhere}
+    .method{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:24px;border-radius:15px;background:var(--blue)}
+    .method h3{margin:0 0 8px;font:600 19px "Space Grotesk",sans-serif}
+    .method p{margin:0;color:#34444b;font-size:13px;line-height:1.6}
+    .footer{padding:26px 0 38px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.6}
+    .footer a{font-weight:700}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:25px;padding-top:52px}.hero-side{max-width:550px}.overview{grid-template-columns:repeat(2,1fr)}.section-head{grid-template-columns:1fr;gap:10px}.inventory{grid-template-columns:1fr}}
+    @media(max-width:580px){.wrap{width:min(100% - 30px,1160px)}.topline{align-items:flex-start;flex-direction:column;gap:10px}.hero{padding:42px 0 30px}h1{font-size:clamp(40px,13vw,60px)}.intro{font-size:16px}.status{grid-template-columns:1fr;gap:10px;padding:18px}.overview{gap:8px;margin-bottom:54px}.overview article{min-height:100px;padding:14px}.item{padding:16px}.item-head{grid-template-columns:75px 1fr;gap:11px}.state{grid-column:2;justify-self:start}.item-grid,.plan,.method{grid-template-columns:1fr}.item-grid{gap:14px}.time{font-size:9px}.asset-list{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}.button:hover{transform:none}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="topline" aria-label="Navigasi laporan">
+      <span>Therapy Speak Gone Wrong · Catatan review</span>
+      <a href="index.html">Kembali ke storyboard ↗</a>
+    </nav>
+
+    <header class="hero">
+      <div>
+        <div class="eyebrow">Video feedback · 10 menit 40 detik · 1 Desember 2026</div>
+        <h1>Masukan, makna, dan langkah berikutnya.</h1>
+        <p class="intro">Laporan ini memisahkan apa yang terdengar sebagai feedback, cara saya menafsirkannya, dan respons yang saya sarankan pada jalur implementasi. Semua perubahan visual dan caption menunggu review Anda.</p>
+        <div class="actions">
+          <a class="button" href="feedback%20revisi.mp4">Buka video feedback ↗</a>
+          <a class="button secondary" href="motion.html">Lihat demo storyboard ↗</a>
+        </div>
+      </div>
+      <aside class="hero-side">
+        <strong>Hasil saat ini: bahan review</strong>
+        <p>Belum ada komposisi, VO, atau caption yang diubah. Permintaan penghapusan auto-caption dicatat sebagai tertunda.</p>
+      </aside>
+    </header>
+
+    <aside class="status" aria-labelledby="status-title">
+      <span class="status-badge">MENUNGGU REVIEW</span>
+      <div>
+        <h2 id="status-title">Tidak ada implementasi scene sebelum Anda meninjau laporan ini.</h2>
+        <p>Setelah review, masukan yang disetujui bisa diubah menjadi langkah visual yang terukur. Penghapusan auto-caption di seluruh scene juga baru dilakukan setelah Anda menyetujui analisis.</p>
+      </div>
+    </aside>
+
+    <section class="overview" aria-label="Ringkasan hasil baca">
+      <article><span class="label">Arah visual</span><strong>Uji variasi latar yang lebih terang</strong></article>
+      <article><span class="label">Eksplorasi</span><strong>Bandingkan kertas putih dan Warm Cream</strong></article>
+      <article><span class="label">Sudah disetujui</span><strong>Scene 6 disebut sudah oke</strong></article>
+      <article><span class="label">Dicabut</span><strong>Perubahan sebaran hashtag tidak diteruskan</strong></article>
+    </section>
+
+    <section id="feedback">
+      <header class="section-head">
+        <div><div class="kicker">01 · Pembacaan feedback</div><h2>Yang saya tangkap</h2></div>
+        <p>Timecode bertanda “perkiraan” dan kutipan bertanda “fragmen” berasal dari pembacaan Agy yang tidak selesai. Saya pisahkan tingkat kepastiannya agar interpretasi tidak terlihat seperti persetujuan final.</p>
+      </header>
+
+      <div class="items">
+        <article class="item">
+          <div class="item-head">
+            <time class="time">≈ 00:15–01:11<br>recap ≈ 09:30</time>
+            <div><h3>Warna latar gelap dan variasi antar-scene</h3><div class="scene-ref">Scene 1, 2B, 5A, 7A–7B · pembacaan awal, target persis masih perlu dicek</div></div>
+            <span class="state review">PERLU REVIEW</span>
+          </div>
+          <div class="item-grid">
+            <section><h4>Feedback / bukti</h4><p class="quote">Fragmen Agy: “Black Cherry … aku nggak …”</p><p class="caveat">Agy juga menangkap kata “vibrant” sekitar 02:50, tetapi objek yang dirujuk belum jelas. Kutipan dan pemetaan scene belum diverifikasi dengan transkrip penuh.</p></section>
+            <section><h4>Interpretasi saya</h4><p>Masukan tampaknya mengarah pada latar Black Cherry yang terasa terlalu dominan di beberapa frame. Kalimat tentang warna caption Scene 2C yang sudah oke menunjukkan bahwa persetujuan atau koreksi warna bisa berlaku khusus pada satu elemen, bukan otomatis untuk semua latar.</p></section>
+            <section><h4>Respons setelah review</h4><p>Buat pratinjau warna untuk frame yang Anda tunjuk: pertahankan sumber ilustrasi, lalu bandingkan latar Powder Blue, Muted Sage, dan Warm Cream. Saya tidak akan mengganti semua latar sekaligus sebelum target frame dipastikan.</p></section>
+            <section><h4>Validasi</h4><p>Periksa siluet karakter dan keterbacaan teks di kanvas 9:16, lalu bandingkan SVG, PNG preview, contact sheet, dan playback HyperFrames.</p></section>
+          </div>
+          <div class="refs"><a href="scenes/scene-01-the-hook.svg">Frame 01</a><a href="scenes/scene-02b-hashtag-cloud.svg">Frame 02B</a><a href="scenes/scene-05a-ethics-book-cover.svg">Frame 05A</a><a href="scenes/scene-07a-hashtags-fade-to-people.svg">Frame 07A</a><a href="scenes/scene-07b-think-before-you-label.svg">Frame 07B</a></div>
+        </article>
+
+        <article class="item">
+          <div class="item-head">
+            <time class="time">≈ 05:52–05:58</time>
+            <div><h3>Warna caption Black Cherry di Scene 2C</h3><div class="scene-ref">Persetujuan warna lokal, terpisah dari permintaan penghapusan auto-caption</div></div>
+            <span class="state approved">WARNA DISETUJUI</span>
+          </div>
+          <div class="item-grid">
+            <section><h4>Feedback / bukti</h4><p class="quote">Fragmen Agy: “…caption… aku udah oke sih pakai warna Black Cherry.”</p><p class="caveat">Kutipan ini masih perlu diputar ulang untuk memastikan kata dan scene yang sedang dibahas.</p></section>
+            <section><h4>Interpretasi saya</h4><p>Ini terdengar sebagai persetujuan pada warna caption yang terlihat saat itu. Persetujuan warna tidak membatalkan instruksi Anda yang lebih baru untuk menunda penghapusan auto-caption di semua scene sampai laporan direview.</p></section>
+            <section><h4>Respons setelah review</h4><p>Untuk sekarang tidak mengubah Scene 2C. Jika Anda mengonfirmasi penghapusan, hapus track auto-caption di seluruh komposisi; teks yang memang menjadi bagian dari ilustrasi atau kartu cerita tetap ditinjau sebagai konten scene.</p></section>
+            <section><h4>Validasi</h4><p>Pencarian baca-saja menemukan markup caption di 19 komposisi. Sesudah nanti disetujui: periksa tiap player scene dan snapshot awal, tengah, serta akhir agar tidak ada caption tertinggal.</p></section>
+          </div>
+          <div class="refs"><a href="scenes/scene-02c-on-screen-text.svg">Frame 02C</a><a href="hyperframes/compositions/scene-02c.html">Komposisi 02C</a></div>
+        </article>
+
+        <article class="item">
+          <div class="item-head">
+            <time class="time">Bagian hashtag<br>timecode belum pasti</time>
+            <div><h3>Usulan sebaran hashtag kemudian dicabut</h3><div class="scene-ref">Scene 2B / pemakaian ulang di Scene 7A</div></div>
+            <span class="state withdrawn">DICABUT</span>
+          </div>
+          <div class="item-grid">
+            <section><h4>Feedback / bukti</h4><p>Analisis Agy menangkap usulan awal untuk menyebarkan word cloud lebih lebar, lalu mencatat bahwa usulan itu ditarik kembali.</p></section>
+            <section><h4>Interpretasi saya</h4><p>Instruksi terakhir untuk bagian ini adalah jangan mengubah distribusi hashtag. Catatan awal tidak menjadi item pekerjaan.</p></section>
+            <section><h4>Respons setelah review</h4><p>Tidak mengubah posisi, ukuran, atau animasi hashtag kecuali Anda membuka kembali poin ini.</p></section>
+            <section><h4>Validasi</h4><p>Tidak ada validasi perubahan yang perlu dijalankan untuk poin yang dicabut.</p></section>
+          </div>
+          <div class="refs"><a href="scenes/scene-02b-hashtag-cloud.svg">Frame 02B</a><a href="scenes/scene-07a-hashtags-fade-to-people.svg">Frame 07A</a></div>
+        </article>
+
+        <article class="item">
+          <div class="item-head">
+            <time class="time">≈ 03:22–03:45<br>recap ≈ 10:10</time>
+            <div><h3>Uji kertas putih pada buku Scene 5</h3><div class="scene-ref">Scene 5A sampul buku · Scene 5B halaman terbuka</div></div>
+            <span class="state review">USULAN A/B</span>
+          </div>
+          <div class="item-grid">
+            <section><h4>Feedback / bukti</h4><p class="quote">Fragmen Agy: “gimana kalau warna kertasnya tuh putih kayak gini, I just wanna find out.”</p><p class="caveat">Ini terbaca sebagai eksplorasi, belum sebagai pilihan warna final.</p></section>
+            <section><h4>Interpretasi saya</h4><p>Anda ingin melihat apakah kertas putih memberi pembeda yang lebih jelas terhadap latar dan ilustrasi buku.</p></section>
+            <section><h4>Respons setelah review</h4><p>Siapkan perbandingan 05A dan 05B: putih dan Warm Cream. Pertahankan margin, detail halaman, dan kontras teks; keputusan final mengikuti pilihan Anda setelah melihat preview.</p></section>
+            <section><h4>Validasi</h4><p>Bandingkan dua versi pada ukuran frame Reels, lalu pastikan warna halaman tetap konsisten antara sampul dan buku terbuka.</p></section>
+          </div>
+          <div class="refs"><a href="scenes/scene-05a-ethics-book-cover.svg">Frame 05A</a><a href="scenes/scene-05b-ethics-book-open.svg">Frame 05B</a></div>
+        </article>
+
+        <article class="item">
+          <div class="item-head">
+            <time class="time">≈ 10:10<br>bagian recap</time>
+            <div><h3>Scene 6 diterima; variasinya mungkin dipakai di scene lain</h3><div class="scene-ref">Persetujuan eksplisit untuk Scene 6 · arahan lanjutan masih umum</div></div>
+            <span class="state approved">SCENE 6 OKE</span>
+          </div>
+          <div class="item-grid">
+            <section><h4>Feedback / bukti</h4><p class="quote">Fragmen Agy: “Terus ini oke [Scene 6], ini udah oke. Dan mungkin untuk scene lain…”</p></section>
+            <section><h4>Interpretasi saya</h4><p>Scene 6 adalah contoh variasi warna yang diterima. Saran untuk scene lain belum menetapkan satu warna atau daftar frame final.</p></section>
+            <section><h4>Respons setelah review</h4><p>Biarkan Scene 6. Setelah Anda menyetujui arah warna, gunakan pembeda antarlatar yang sudah ada sebagai acuan bagi frame yang Anda pilih.</p></section>
+            <section><h4>Validasi</h4><p>Bandingkan scene terkait dengan Scene 6 dalam contact sheet; cek keterbacaan, warna kulit, dan kesinambungan antarkartu.</p></section>
+          </div>
+          <div class="refs"><a href="scenes/scene-06-use-therapy-speak-wisely.svg">Frame Scene 6</a><a href="motion.html">Playback storyboard</a></div>
+        </article>
+
+        <article class="item">
+          <div class="item-head">
+            <time class="time">Bagian Scene 4<br>timecode belum pasti</time>
+            <div><h3>Warna teks dan bubble Scene 4 perlu dipetakan ulang</h3><div class="scene-ref">Interpretasi berkeyakinan rendah; jangan samakan label konflik dengan teks penutup</div></div>
+            <span class="state review">PERLU KONFIRMASI</span>
+          </div>
+          <div class="item-grid">
+            <section><h4>Feedback / bukti</h4><p class="quote">Fragmen Agy: “…kalau untuk kayak tulisan gini [4D] okelah.”</p><p class="caveat">Belum jelas apakah komentar ini menyetujui badge 4D, bubble 4B, atau hanya contoh teks.</p></section>
+            <section><h4>Interpretasi saya</h4><p>Ada penerimaan pada sebagian perlakuan teks Scene 4, tetapi sasaran warna yang dimaksud tidak cukup jelas untuk langsung mengubah seluruh dialog.</p></section>
+            <section><h4>Respons setelah review</h4><p>Tunjukkan kembali 4B dan 4D berdampingan. Jika Anda mengonfirmasi, terapkan Cherry Red hanya pada label konflik yang dimaksud dan pertahankan warna penutup 4D.</p></section>
+            <section><h4>Validasi</h4><p>Pastikan teks tetap terbaca pada latar frame dan tidak mengubah makna label atau dialog.</p></section>
+          </div>
+          <div class="refs"><a href="scenes/scene-4b-conflict-in-the-meeting.svg">Frame 4B</a><a href="scenes/scene-4d-dina-alone-closing-text.svg">Frame 4D</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="jalur">
+      <header class="section-head">
+        <div><div class="kicker">02 · Jalur respons</div><h2>Urutan kerja setelah review</h2></div>
+        <p>Ini rencana respons yang bisa dijalankan setelah poin yang disetujui dipisahkan dari poin yang dicabut atau masih terbuka.</p>
+      </header>
+      <div class="plan">
+        <article class="step"><h3>Anda memilih poin yang diteruskan</h3><p>Konfirmasi target scene untuk variasi latar, pilihan putih vs Warm Cream untuk Scene 5, serta maksud komentar warna Scene 4. Poin hashtag yang dicabut tetap tertutup.</p></article>
+        <article class="step"><h3>Perbarui sumber SVG terlebih dahulu</h3><p>Ubah file master pada <code>storyboard/scenes/</code>, lalu perbarui PNG preview dan contact sheet agar storyboard statis tetap sejalan.</p></article>
+        <article class="step"><h3>Samakan hasilnya di playback</h3><p>Jika perubahan juga disetujui untuk animasi, bawa warna ke komposisi HyperFrames terkait dan inspeksi momen masuk, puncak, serta hold pada playback.</p></article>
+        <article class="step"><h3>Hapus auto-caption pada tahap terpisah</h3><p>Setelah Anda meninjau dan mengonfirmasi, hapus markup track auto-caption dari seluruh komposisi. Inventaris baca-saja saat ini menemukan 19 komposisi; pemeriksaan berikutnya memastikan tidak ada yang tertinggal.</p></article>
+        <article class="step"><h3>Gunakan VO baru untuk timing</h3><p>VO Scene 3A–3C dan Scene 4–6 sekarang tersedia. Setelah perubahan disetujui, gunakan durasi sumbernya untuk menyelaraskan beat dan transisi, bukan mengubah durasi secara perkiraan.</p></article>
+        <article class="step"><h3>Periksa ulang semua scene</h3><p>Setelah implementasi nanti, jalankan pemeriksaan HyperFrames, ambil snapshot pada momen kunci, lalu bandingkan seluruh frame 9:16. Tidak ada pemeriksaan atau perubahan scene yang dijalankan sekarang.</p></article>
+      </div>
+    </section>
+
+    <section id="bahan">
+      <header class="section-head">
+        <div><div class="kicker">03 · Bahan yang masuk</div><h2>File baru dari pull</h2></div>
+        <p>File-file ini menjadi referensi untuk tindak lanjut. Tidak ada VO yang dipotong atau dipasang ulang pada tahap analisis.</p>
+      </header>
+      <div class="inventory">
+        <article class="inventory-card">
+          <h3>Video review dan referensi</h3>
+          <ul>
+            <li><a href="feedback%20revisi.mp4">feedback revisi.mp4</a> — 10:40, 480 × 368, dengan audio.</li>
+            <li><a href="scenes/video%20scene%201.mp4">video scene 1.mp4</a> — 42,48 detik, 1280 × 720 (16:9).</li>
+          </ul>
+          <p>Catatan format: storyboard Scene 1 ditetapkan 9:16 dengan rentang 00:00–00:30. File 16:9 ini belum saya anggap sebagai pengganti final; perlu konfirmasi apakah hanya referensi atau akan dipotong/direkam ulang untuk output vertikal.</p>
+        </article>
+        <article class="inventory-card">
+          <h3>VO yang tersedia</h3>
+          <ul>
+            <li><a href="Vo/vo3a-enhanced-v2.mp3">Scene 3A</a> — 20,112 dtk.</li>
+            <li><a href="Vo/vo3b-enhanced-v2.mp3">Scene 3B</a> — 19,464 dtk.</li>
+            <li><a href="Vo/vo3c-enhanced-v2.mp3">Scene 3C</a> — 20,064 dtk.</li>
+            <li><a href="Vo/vo4-enhanced-v2.mp3">Scene 4</a> — 49,800 dtk.</li>
+            <li><a href="Vo/vo5-enhanced-v2.mp3">Scene 5</a> — 76,800 dtk.</li>
+            <li><a href="Vo/vo6-enhanced-v2.mp3">Scene 6</a> — 47,616 dtk.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="caption-scope">
+      <header class="section-head">
+        <div><div class="kicker">04 · Catatan tertunda</div><h2>Auto-caption belum dihapus</h2></div>
+        <p>Ini mengikuti instruksi terakhir Anda: catat dulu, jalankan setelah Anda review analisis.</p>
+      </header>
+      <div class="inventory-card">
+        <h3>Inventaris baca-saja</h3>
+        <p>Pencarian menemukan elemen auto-caption pada 19 komposisi HyperFrames di Scene 1–7. Saya belum mengedit satu pun. Setelah Anda menyetujui langkah ini, responsnya akan menghapus caption otomatis pada semua komposisi yang tercantum dan memeriksa playback setiap scene.</p>
+        <details>
+          <summary>Lihat 19 komposisi yang terdeteksi</summary>
+          <ul>
+            <li>Scene 1 — <a href="hyperframes/scene-01/compositions/scene-01.html">scene-01.html</a></li>
+            <li>Scene 2 — <a href="hyperframes/compositions/scene-02a.html">scene-02a.html</a>, <a href="hyperframes/compositions/scene-02b.html">scene-02b.html</a>, <a href="hyperframes/compositions/scene-02c.html">scene-02c.html</a></li>
+            <li>Scene 3 — <a href="hyperframes/scene-03/compositions/scene-03a.html">scene-03a.html</a>, <a href="hyperframes/scene-03/compositions/scene-03b.html">scene-03b.html</a>, <a href="hyperframes/scene-03/compositions/scene-03c-slow-heart-dina-sway.html">scene-03c-slow-heart-dina-sway.html</a></li>
+            <li>Scene 4 — <a href="hyperframes/scene-04/compositions/scene-04a.html">scene-04a.html</a>, <a href="hyperframes/scene-04/compositions/scene-04b.html">scene-04b.html</a>, <a href="hyperframes/scene-04/compositions/scene-04b2.html">scene-04b2.html</a>, <a href="hyperframes/scene-04/compositions/scene-04c.html">scene-04c.html</a>, <a href="hyperframes/scene-04/compositions/scene-04d.html">scene-04d.html</a></li>
+            <li>Scene 5 — <a href="hyperframes/scene-05/compositions/scene-05a.html">scene-05a.html</a>, <a href="hyperframes/scene-05/compositions/scene-05b.html">scene-05b.html</a></li>
+            <li>Scene 6 — <a href="hyperframes/scene-06/compositions/scene-06a.html">scene-06a.html</a>, <a href="hyperframes/scene-06/compositions/scene-06b.html">scene-06b.html</a>, <a href="hyperframes/scene-06/compositions/scene-06c.html">scene-06c.html</a></li>
+            <li>Scene 7 — <a href="hyperframes/scene-07/compositions/scene-07a.html">scene-07a.html</a>, <a href="hyperframes/scene-07/compositions/scene-07b.html">scene-07b.html</a></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section id="metode">
+      <header class="section-head">
+        <div><div class="kicker">05 · Tingkat kepastian</div><h2>Bagian yang perlu Anda cek</h2></div>
+        <p>Supaya keputusan tetap mengikuti maksud Anda, bukan inferensi saya.</p>
+      </header>
+      <div class="method">
+        <article><h3>Metode dan batas</h3><p>Video feedback dan video referensi dipindai secara visual. Agy dijalankan pada salinan sementara yang terisolasi, tetapi sesi dihentikan setelah lebih dari empat menit dengan pemakaian CPU tinggi; transkrip penuh tidak selesai. Kutipan parsial dan beberapa timecode di atas karena itu perlu dipastikan saat Anda memutar sumber.</p></article>
+        <article><h3>Yang belum menjadi keputusan</h3><p>Warna final untuk setiap latar, target tepat komentar Scene 4, penggunaan video 16:9 sebagai output Scene 1, dan semua penghapusan caption. Hal-hal tersebut tetap menunggu review Anda. Nama pada slot CREATOR / CHANNEL juga tidak saya isi berdasarkan dugaan.</p></article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Laporan review untuk Therapy Speak Gone Wrong. Materi produksi tidak diubah pada tahap ini. Sumber: <a href="feedback%20revisi.mp4">video feedback</a>, <a href="scenes/video%20scene%201.mp4">referensi Scene 1</a>, dan <a href="README.md">panduan storyboard</a>. Demo storyboard tersedia di <a href="https://nkurnia1031.github.io/video_hani/storyboard/">halaman demo live</a>.
+    </footer>
+  </main>
+</body>
+</html>
