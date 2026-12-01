@@ -186,3 +186,12 @@
 - **Catatan CI:** Setiap job matrix GitHub memakai VM baru sehingga Node/browser/FFmpeg dipasang berulang. Mengikuti arahan efisiensi, workflow kini menjalankan satu job: install pinned HyperFrames + browser dan FFmpeg sekali, lalu memeriksa semua project berurutan. `scripts/check_hyperframes_projects.sh` dapat dijalankan lokal setelah Node, HyperFrames 0.9.106, Chromium, dan FFmpeg dipasang sekali. Workspace ini sendiri belum memiliki Node/`npx`/Chromium.
 - **Project gabungan:** Lint menemukan generator mengubah `#root` menjadi class root; generator kini mempertahankan `#root` agar scoper HyperFrames mengenalinya. CI satu-job pada commit `99d15a9` sukses untuk project Scene 1–7 dan full-film; Pages deploy sukses. Setup global CLI/browser dan FFmpeg hanya berlangsung sekali per run.
 - **Render:** Tidak ada render MP4 penuh.
+
+
+## Koreksi layout caption seluruh film — 1 Desember 2026
+
+- **Request:** Kembalikan background caption; yang harus dihilangkan adalah bidang kosong lebar saat teks/frasa caption belum memenuhi panel. Pastikan caption dan konten inti memakai layout short video; terapkan pada seluruh Scene 1–7/project gabungan tanpa preview satu per satu.
+- **Rangkaian skill Ask Matt:** Ask Matt → grill-with-docs (grilling + domain-modeling) → HyperFrames → storyboard-motion-camera. Keputusan telah jelas dari arahan pengguna; pertanyaan grill tambahan tidak diperlukan.
+- **Keputusan:** Kapsul Black Cherry mengikuti lebar kata/frasa yang tampil, dengan padding seperlunya. Letakkan caption dalam area baca aman vertikal short video; Scene 3 tetap di atas ilustrasi. Teks/timing VO tidak diubah. Terapkan ke semua 19 komposisi dan project film gabungan; MP4 penuh tetap ditunda.
+- **Perbaikan teknis:** Hapus kalkulasi padding-left yang bergantung pada deklarasi `line` yang sudah tidak ada; kurangi margin statis kata tersembunyi agar kapsul tidak menyimpan ruang. Selaraskan generator Scene 2.
+- **Status:** Implementasi lokal; check seluruh project dan snapshot gabungan full-film saja menyusul; preview per scene dilewati sesuai arahan.

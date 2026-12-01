@@ -9,10 +9,10 @@
 svg{display:block;width:100%;height:100%;overflow:hidden}
 #caption-box{left:4%;right:48%}
 
-.caption-box{position:absolute;z-index:8;left:5%;right:5%;bottom:17%;height:116px;min-height:116px;max-height:116px;display:flex;align-items:center;justify-content:center;padding:0;border:0;border-radius:0;background:transparent;color:#F8F3EA;opacity:0;overflow:visible;box-shadow:none;text-shadow:0 2px 6px rgba(53,30,42,.98),0 0 1px #351E2A;-webkit-text-stroke:.7px #351E2A;paint-order:stroke fill;pointer-events:none;}
+.caption-box{position:absolute;z-index:8;left:5%;right:5%;bottom:35%;height:116px;min-height:116px;max-height:116px;display:flex;align-items:center;justify-content:center;padding:0;border:0;border-radius:0;background:transparent;color:#F8F3EA;opacity:0;overflow:visible;box-shadow:none;text-shadow:0 2px 6px rgba(53,30,42,.98),0 0 1px #351E2A;-webkit-text-stroke:.7px #351E2A;paint-order:stroke fill;pointer-events:none;}
 .caption-group{position:absolute;inset:10px 20px;display:flex;align-items:center;justify-content:center;width:auto;opacity:0}
-.caption-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;width:100%;max-height:82px;overflow:hidden;font:700 27px/1.18 'DM Sans',sans-serif;letter-spacing:-.015em}
-.caption-word{display:inline-block;flex:0 0 auto;width:0;max-width:900px;margin:0 7px 4px 0;overflow:hidden;white-space:nowrap;opacity:0}
+.caption-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;width:fit-content;max-height:82px;overflow:hidden;font:700 27px/1.18 'DM Sans',sans-serif;letter-spacing:-.015em;max-width:100%;padding:6px 16px;background:rgba(53,30,42,.94);border:1px solid rgba(248,243,234,.32);border-radius:14px;box-shadow:0 4px 14px rgba(20,12,18,.25)}
+.caption-word{display:inline-block;flex:0 0 auto;width:0;max-width:900px;margin:0 0 4px;overflow:hidden;white-space:nowrap;opacity:0}
 .word-ink{display:inline-block;white-space:nowrap;transform-origin:50% 50%}
 
 #scene02a-comment-spotlight{transform-box:fill-box;transform-origin:50% 50%}</style>
@@ -557,10 +557,7 @@ tl.fromTo('#caption-box',{opacity:0,y:18},{opacity:1,y:0,duration:.35,ease:'powe
 captionGroups.forEach(group=>{
   const start=Number(group.dataset.captionStart), duration=Number(group.dataset.captionDuration);
   const words=Array.from(group.querySelectorAll('.caption-word'));
-  const line=group.querySelector('.caption-line');
   const widths=words.map(word=>Math.ceil(word.querySelector('.word-ink').getBoundingClientRect().width)+16);
-  const whole=widths.reduce((a,b)=>a+b,0)-10;
-  line.style.paddingLeft=Math.max(0,(line.clientWidth-whole)/2)+'px';
   const wordWeights=words.map(word=>{const text=(word.dataset.word||word.textContent||"").replace(/[^a-z]/gi,"").toLowerCase();return Math.max(1,(text.match(/[aeiouy]+/g)||[]).length);});
 const totalWordWeight=wordWeights.reduce((sum,value)=>sum+value,0)||1;
 const revealLead=Math.min(.05,duration*.06),revealTail=Math.min(.18,duration*.14);

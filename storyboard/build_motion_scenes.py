@@ -82,12 +82,12 @@ def add_caption_markup(prefix: str, text: str, duration: float) -> str:
     return "".join(markup)
 
 
-def caption_css(bottom: str = "17%") -> str:
+def caption_css(bottom: str = "35%") -> str:
     return f"""
-.caption-box{{position:absolute;z-index:8;left:5%;right:5%;bottom:{bottom};min-height:116px;max-height:116px;display:flex;align-items:center;justify-content:center;padding:8px 22px;border:2px solid rgb(248 243 234 / 30%);border-radius:22px;background:rgb(53 30 42 / 96%);color:#F8F3EA;opacity:0;overflow:hidden}}
+.caption-box{{position:absolute;z-index:8;left:5%;right:5%;bottom:{bottom};height:116px;min-height:116px;max-height:116px;display:flex;align-items:center;justify-content:center;padding:0;border:0;border-radius:0;background:transparent;color:#F8F3EA;opacity:0;overflow:visible;box-shadow:none}}
 .caption-group{{position:absolute;inset:10px 20px;display:flex;align-items:center;justify-content:center;width:auto;opacity:0}}
-.caption-line{{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;width:100%;max-height:82px;overflow:hidden;font:700 27px/1.18 'DM Sans',sans-serif;letter-spacing:-.015em}}
-.caption-word{{display:inline-block;flex:0 0 auto;width:0;max-width:900px;margin:0 7px 4px 0;overflow:hidden;white-space:nowrap;opacity:0}}
+.caption-line{{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;width:fit-content;max-width:100%;max-height:82px;overflow:hidden;padding:6px 16px;border:1px solid rgba(248,243,234,.32);border-radius:14px;background:rgba(53,30,42,.94);box-shadow:0 4px 14px rgba(20,12,18,.25);font:700 27px/1.18 'DM Sans',sans-serif;letter-spacing:-.015em}}
+.caption-word{{display:inline-block;flex:0 0 auto;width:0;max-width:900px;margin:0 0 4px;overflow:hidden;white-space:nowrap;opacity:0}}
 .word-ink{{display:inline-block;white-space:nowrap;transform-origin:50% 50%}}
 """
 
@@ -99,10 +99,7 @@ tl.fromTo('#caption-box',{{opacity:0,y:18}},{{opacity:1,y:0,duration:.35,ease:'p
 captionGroups.forEach(group=>{{
   const start=Number(group.dataset.captionStart), duration=Number(group.dataset.captionDuration);
   const words=Array.from(group.querySelectorAll('.caption-word'));
-  const line=group.querySelector('.caption-line');
   const widths=words.map(word=>Math.ceil(word.querySelector('.word-ink').getBoundingClientRect().width)+16);
-  const whole=widths.reduce((a,b)=>a+b,0)-10;
-  line.style.paddingLeft=Math.max(0,(line.clientWidth-whole)/2)+'px';
   const step=duration/Math.max(words.length,1);
   tl.fromTo(group,{{opacity:0,y:9}},{{opacity:1,y:0,duration:.14,ease:'power2.out'}},start);
   words.forEach((word,index)=>{{
@@ -196,7 +193,7 @@ def composition_art(frame_svg: Path, comp_id: str, frame_code: str, voice: str, 
     ET.indent(artwork, space="  ")
     artwork_html = ET.tostring(artwork, encoding="unicode")
 
-    extra_css = caption_css("17%" if comp_id.startswith("scene-02") else "23%")
+    extra_css = caption_css("35%")
     if scene_kind == "scene-01":
         entry_camera_js = "tl.to(camera,{scale:1,x:0,y:0,duration:.7,ease:'power3.out',onUpdate:updateCamera},0);"
     else:
@@ -474,7 +471,7 @@ def add_scene2_captions() -> None:
         if css_end in original:
             extra_css = ""
             if ".caption-box" not in original:
-                extra_css += caption_css("17%")
+                extra_css += caption_css("35%")
             if comp_id == "scene-02a" and "#caption-box{left:4%;right:48%}" not in original:
                 # Keep this caption in the open lower-left band, below the comment card
                 # and clear of the seated person on the right throughout the camera move.

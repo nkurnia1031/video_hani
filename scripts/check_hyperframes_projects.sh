@@ -33,12 +33,16 @@ while IFS='|' read -r scene project snapshots; do
     failed=1
   fi
 
-  if (cd "$repo_root/$project" && hyperframes snapshot --at "$snapshots" >"$snapshot_log" 2>&1); then
-    printf 'snapshots: PASS\n'
+  if [[ "$scene" == "full-film" ]]; then
+    if (cd "$repo_root/$project" && hyperframes snapshot --at "$snapshots" >"$snapshot_log" 2>&1); then
+      printf 'full-film snapshots: PASS\n'
+    else
+      printf 'full-film snapshots: FAIL (see %s)\n' "$snapshot_log"
+      tail -n 80 "$snapshot_log"
+      failed=1
+    fi
   else
-    printf 'snapshots: FAIL (see %s)\n' "$snapshot_log"
-    tail -n 80 "$snapshot_log"
-    failed=1
+    printf 'snapshots: skipped; visual review uses the combined full-film project\n'
   fi
 
   source_artifacts="$repo_root/$project/.hyperframes/artifacts"
