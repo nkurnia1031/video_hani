@@ -223,6 +223,9 @@ svg{display:block;width:100%;height:100%;overflow:hidden}
     .fromTo("#wrong-label-bubble",{opacity:0,x:70,y:-18,scale:.84,rotation:-2},{opacity:1,x:0,y:0,scale:1,rotation:0,duration:.62,ease:"back.out(1.45)"},5.0)
     .fromTo("#sage-correction-card",{opacity:0,y:44,scale:.93},{opacity:1,y:0,scale:1,duration:.62,ease:"back.out(1.3)"},6.1)
     .to("#scene-03c-exit-wipe",{attr:{width:1080},duration:.34,ease:"power3.inOut"},14.64);
+  tl.to("#short-video-safe-composition",{scale:1.04,x:-16,y:-8,duration:1.25,ease:"power2.out",transformOrigin:"50% 50%"},1.35)
+    .to("#short-video-safe-composition",{x:16,y:0,duration:1.65,ease:"sine.inOut",transformOrigin:"50% 50%"},3.25)
+    .to("#short-video-safe-composition",{scale:1.005,x:0,y:0,duration:1.05,ease:"power2.inOut",transformOrigin:"50% 50%"},5.95);
   tl.to("#scene03c-plant-left-foliage",{rotation:10,svgOrigin:"102 383",duration:.99,ease:"sine.inOut",repeat:14,yoyo:true},.08)
     .to("#scene03c-plant-right-foliage",{rotation:-9,svgOrigin:"406 383",duration:1.05,ease:"sine.inOut",repeat:13,yoyo:true},.21)
     .to("#scouple-freepik--character-1--inject-2",{rotation:1.1,transformOrigin:"50% 95%",transformBox:"fill-box",duration:1.25,ease:"sine.inOut",repeat:5,yoyo:true},1.7)
@@ -245,12 +248,12 @@ svg{display:block;width:100%;height:100%;overflow:hidden}
           const textWidth = lineWords.reduce((sum, word) => sum + Math.ceil(word.querySelector(".word-ink").getBoundingClientRect().width) + 9, 0) - 9;
           line.style.paddingLeft = Math.max(0, (line.clientWidth - textWidth) / 2) + "px";
         });
-        const step = duration / Math.max(words.length, 1);
+        const step = Math.min(0.025, duration / Math.max(words.length, 1));
         tl.fromTo(group, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.18, ease: "power3.out" }, start);
         words.forEach((word, index) => {
           const at = start + step * index;
           const ink = word.querySelector(".word-ink");
-          tl.to(word, { width: widths[index], opacity: 1, duration: Math.min(0.17, step * 0.78), ease: "power3.out" }, at);
+          tl.to(word, { width: widths[index], opacity: 1, duration: Math.min(0.15, Math.max(0.075, step * 3)), ease: "power3.out" }, at);
           tl.fromTo(ink, { color: "#F2D98D", scale: 1.12 }, { color: "#F8F3EA", scale: 1, duration: 0.22, ease: "back.out(1.45)" }, at + 0.1);
         });
         tl.to(group, { opacity: 0, y: -8, duration: 0.16, ease: "power2.in" }, start + duration)
@@ -258,6 +261,13 @@ svg{display:block;width:100%;height:100%;overflow:hidden}
       });
       tl.to("#scene-03c-caption-box", { opacity: 0, y: -10, duration: 0.2, ease: "power2.in" }, 14.76)
         .set("#scene-03c-caption-box", { opacity: 0, visibility: "hidden" }, 14.98);
-  window.__timelines["scene-03c"] = tl;
+  function scaleTimelineChildren(timeline,factor){
+  timeline.getChildren(false,true,false).forEach(animation=>{
+    animation.startTime(animation.startTime()*factor);
+    animation.duration(animation.duration()*factor);
+  });
+}
+scaleTimelineChildren(tl,1.01920000);
+window.__timelines["scene-03c"] = tl;
 </script>
 </template>

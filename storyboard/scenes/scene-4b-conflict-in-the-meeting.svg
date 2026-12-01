@@ -173,8 +173,8 @@
       </g>
     </svg>
     <g id="raka-quote">
-      <rect x="68" y="282" width="944" height="128" fill="#351E2A" rx="26" />
-      <path d="M700,408 L778,408 L748,452 Z" fill="#351E2A" />
+      <rect x="68" y="282" width="944" height="128" fill="#A83F55" rx="26" />
+      <path d="M700,408 L778,408 L748,452 Z" fill="#A83F55" />
       <text x="96" y="315" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.2">
         <tspan x="96" dy="0">RAKA</tspan>
       </text>

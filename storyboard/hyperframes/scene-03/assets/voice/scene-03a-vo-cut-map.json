@@ -1,0 +1,91 @@
+{
+  "source": "storyboard/Vo/vo3a-enhanced-v2.mp3",
+  "output": "storyboard/hyperframes/scene-03/assets/voice/scene-03a-vo-trimmed.mp3",
+  "source_duration_s": 20.112,
+  "edited_duration_s": 15.504,
+  "silence_detection": {
+    "threshold_db": -38,
+    "minimum_s": 0.12,
+    "merged_ranges": [
+      [
+        0.0,
+        0.3671
+      ],
+      [
+        1.1876,
+        1.897
+      ],
+      [
+        4.3529,
+        4.9663
+      ],
+      [
+        5.3947,
+        5.7988
+      ],
+      [
+        8.8336,
+        9.543
+      ],
+      [
+        10.1548,
+        10.621
+      ],
+      [
+        11.743,
+        12.2392
+      ],
+      [
+        12.8835,
+        13.3923
+      ],
+      [
+        15.172,
+        15.826
+      ],
+      [
+        19.2299,
+        20.0747
+      ]
+    ]
+  },
+  "kept_segments": [
+    [
+      0.3471,
+      1.3076
+    ],
+    [
+      1.877,
+      4.4729
+    ],
+    [
+      4.9463,
+      5.5147
+    ],
+    [
+      5.7788,
+      8.9536
+    ],
+    [
+      9.523,
+      10.2748
+    ],
+    [
+      10.601,
+      11.863
+    ],
+    [
+      12.2192,
+      13.0035
+    ],
+    [
+      13.3723,
+      15.292
+    ],
+    [
+      15.806,
+      19.2499
+    ]
+  ],
+  "method": "Remove leading/trailing silence and low-level breath/silence ranges detected below -38 dB for >=120 ms. Keep 120 ms at the start of internal pauses and 20 ms before the next onset; preserve short natural quiet pauses at that reduced length. Video and audio cuts share identical segment boundaries."
+}
