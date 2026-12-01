@@ -243,7 +243,7 @@ const revealLead=Math.min(.05,duration*.06),revealTail=Math.min(.18,duration*.14
 const revealSpan=Math.max(0,duration-revealLead-revealTail);let elapsedWeight=0;
         tl.fromTo(group, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.18, ease: "power3.out" }, start);
         words.forEach((word, index) => {
-          const wordSpan=revealSpan*wordWeights[index]/totalWordWeight;const at=start+revealLead+revealSpan*elapsedWeight/totalWordWeight;elapsedWeight+=wordWeights[index];const ink=word.querySelector(".word-ink");;
+          const wordSpan=revealSpan*wordWeights[index]/totalWordWeight;const at=start+revealLead+revealSpan*elapsedWeight/totalWordWeight;elapsedWeight+=wordWeights[index];
           const ink = word.querySelector(".word-ink");
           tl.to(word, { width: widths[index], opacity: 1, duration:Math.max(.035,Math.min(.18,wordSpan*.78)), ease: "power3.out" }, at);
           tl.fromTo(ink, { color: "#F2D98D", scale: 1.12 }, { color: "#F8F3EA", scale: 1, duration: 0.22, ease: "back.out(1.45)" }, at + 0.1);
