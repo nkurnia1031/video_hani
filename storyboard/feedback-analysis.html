@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Analisis feedback video, interpretasi, dan jalur respons yang menunggu review untuk Therapy Speak Gone Wrong.">
+  <meta name="description" content="Analisis feedback video dan arahan review pengguna untuk Therapy Speak Gone Wrong.">
   <meta name="theme-color" content="#f8f3ea">
   <title>Analisis Feedback · Therapy Speak Gone Wrong</title>
   <style>
@@ -36,6 +36,16 @@
     .status-badge{padding:7px 10px;border-radius:999px;background:var(--ink);color:var(--cream);font:10px "IBM Plex Mono",monospace;letter-spacing:.08em}
     .status h2{margin:0 0 5px;font:600 20px "Space Grotesk",sans-serif}
     .status p{margin:0;color:#574a3c;font-size:14px;line-height:1.5}
+    .user-review{margin:-2px 0 42px;padding:24px;border:1px solid #a8b5a0;border-radius:16px;background:var(--paper);box-shadow:var(--soft-shadow)}
+    .user-review-head{display:flex;justify-content:space-between;align-items:start;gap:18px;margin-bottom:18px}
+    .user-review-head h2{margin:6px 0 0;font:600 clamp(25px,3.5vw,36px)/1.05 "Space Grotesk",sans-serif;letter-spacing:-.035em}
+    .review-pill{flex:none;padding:7px 10px;border-radius:999px;background:#edf1e9;color:#344331;font:10px "IBM Plex Mono",monospace;letter-spacing:.06em}
+    .review-intro{max-width:780px;margin:0 0 18px;color:var(--muted);font-size:14px;line-height:1.55}
+    .review-list{counter-reset:review;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0;padding:0;list-style:none}
+    .review-list li{position:relative;min-height:114px;padding:17px 18px 16px 52px;border:1px solid var(--line);border-radius:12px;background:#fffdf8;color:#4f424a;font-size:13px;line-height:1.55}
+    .review-list li::before{counter-increment:review;content:counter(review,decimal-leading-zero);position:absolute;left:17px;top:17px;color:var(--red);font:12px "IBM Plex Mono",monospace}
+    .review-list strong{display:block;margin-bottom:5px;color:var(--ink);font:600 15px/1.25 "Space Grotesk",sans-serif}
+    .review-hold{margin:16px 0 0;padding:12px 14px;border-left:3px solid var(--yellow);background:#fbf2d5;color:#574a3c;font-size:13px;line-height:1.5}
     .overview{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:70px}
     .overview article{min-height:116px;padding:17px 18px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
     .overview .label{display:block;margin-bottom:9px;color:var(--muted);font:10px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
@@ -84,7 +94,7 @@
     .footer{padding:26px 0 38px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.6}
     .footer a{font-weight:700}
     @media(max-width:800px){.hero{grid-template-columns:1fr;gap:25px;padding-top:52px}.hero-side{max-width:550px}.overview{grid-template-columns:repeat(2,1fr)}.section-head{grid-template-columns:1fr;gap:10px}.inventory{grid-template-columns:1fr}}
-    @media(max-width:580px){.wrap{width:min(100% - 30px,1160px)}.topline{align-items:flex-start;flex-direction:column;gap:10px}.hero{padding:42px 0 30px}h1{font-size:clamp(40px,13vw,60px)}.intro{font-size:16px}.status{grid-template-columns:1fr;gap:10px;padding:18px}.overview{gap:8px;margin-bottom:54px}.overview article{min-height:100px;padding:14px}.item{padding:16px}.item-head{grid-template-columns:75px 1fr;gap:11px}.state{grid-column:2;justify-self:start}.item-grid,.plan,.method{grid-template-columns:1fr}.item-grid{gap:14px}.time{font-size:9px}.asset-list{grid-template-columns:1fr}}
+    @media(max-width:580px){.wrap{width:min(100% - 30px,1160px)}.topline{align-items:flex-start;flex-direction:column;gap:10px}.hero{padding:42px 0 30px}h1{font-size:clamp(40px,13vw,60px)}.intro{font-size:16px}.status{grid-template-columns:1fr;gap:10px;padding:18px}.user-review{padding:18px}.user-review-head{display:block}.review-pill{display:inline-block;margin-top:12px}.review-list{grid-template-columns:1fr}.overview{gap:8px;margin-bottom:54px}.overview article{min-height:100px;padding:14px}.item{padding:16px}.item-head{grid-template-columns:75px 1fr;gap:11px}.state{grid-column:2;justify-self:start}.item-grid,.plan,.method{grid-template-columns:1fr}.item-grid{gap:14px}.time{font-size:9px}.asset-list{grid-template-columns:1fr}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}.button:hover{transform:none}}
   </style>
 </head>
@@ -99,37 +109,55 @@
       <div>
         <div class="eyebrow">Video feedback · 10 menit 40 detik · 1 Desember 2026</div>
         <h1>Masukan, makna, dan langkah berikutnya.</h1>
-        <p class="intro">Laporan ini memisahkan apa yang terdengar sebagai feedback, cara saya menafsirkannya, dan respons yang saya sarankan pada jalur implementasi. Semua perubahan visual dan caption menunggu review Anda.</p>
+        <p class="intro">Laporan ini memisahkan apa yang terdengar sebagai feedback, cara saya menafsirkannya, dan respons pada jalur implementasi. Review terbaru Anda dirangkum di bagian teratas.</p>
         <div class="actions">
           <a class="button" href="feedback%20revisi.mp4">Buka video feedback ↗</a>
           <a class="button secondary" href="motion.html">Lihat demo storyboard ↗</a>
         </div>
       </div>
       <aside class="hero-side">
-        <strong>Hasil saat ini: bahan review</strong>
-        <p>Belum ada komposisi, VO, atau caption yang diubah. Permintaan penghapusan auto-caption dicatat sebagai tertunda.</p>
+        <strong>Hasil saat ini: arahan diterima, menunggu grill</strong>
+        <p>Belum ada komposisi, VO, atau caption yang diubah. Caption dipertahankan untuk retiming per frasa.</p>
       </aside>
     </header>
 
     <aside class="status" aria-labelledby="status-title">
-      <span class="status-badge">MENUNGGU REVIEW</span>
+      <span class="status-badge">REVIEW DITERIMA</span>
       <div>
-        <h2 id="status-title">Tidak ada implementasi scene sebelum Anda meninjau laporan ini.</h2>
-        <p>Setelah review, masukan yang disetujui bisa diubah menjadi langkah visual yang terukur. Penghapusan auto-caption di seluruh scene juga baru dilakukan setelah Anda menyetujui analisis.</p>
+        <h2 id="status-title">Arahan review sudah dicatat; revisi scene menunggu grill.</h2>
+        <p>Ringkasan review Anda ada di bawah ini, di atas analisa awal. Caption tidak dihapus; timingnya akan diselaraskan per frasa.</p>
       </div>
     </aside>
 
+    <section class="user-review" aria-labelledby="user-review-title">
+      <div class="user-review-head">
+        <div><div class="kicker">Review pengguna · arahan terbaru</div><h2 id="user-review-title">Perubahan yang diminta</h2></div>
+        <span class="review-pill">MENUNGGU GRILL</span>
+      </div>
+      <p class="review-intro">Catatan ini menambahkan hasil review Anda di atas analisa awal. Jika ada perbedaan, arahan review terbaru ini menjadi sumber keputusan.</p>
+      <ol class="review-list">
+        <li><strong>Warna hashtag scene 2 dan 7</strong>Ganti latar Black Cherry dengan warna paling pas dari rekomendasi feedback: Powder Blue, Muted Sage, atau Warm Cream. Sebaran hashtag boleh melewati safe area UI karena kepadatan itu memang membangun rasa overwhelmed.</li>
+        <li><strong>Panel scene 4</strong>Ganti hanya latar Black Cherry pada kolom/kotak dengan warna yang sesuai komposisi, misalnya Cherry Red. Elemen warna lain tidak ikut berubah tanpa alasan visual.</li>
+        <li><strong>Buku scene 5</strong>Gunakan warna putih untuk latar kertas/halaman buku.</li>
+        <li><strong>SFX buka buku</strong>Tambahkan efek suara yang sinkron dengan momen buku dibuka.</li>
+        <li><strong>SFX transisi</strong>Tambahkan efek suara pada transisi antar-scene dengan variasi yang cocok untuk karakter tiap scene; jaga agar tidak menutupi VO.</li>
+        <li><strong>Video scene 1</strong>Ganti ilustrasi dengan video yang sudah tersedia. Pertahankan potongan komentar tanpa menutupi orang yang berbicara, lalu tata video 16:9 ke kanvas 9:16 tanpa peregangan atau crop yang janggal.</li>
+        <li><strong>Caption</strong>Pertahankan caption dan selaraskan kemunculannya per frasa dengan suara sebaik mungkin. Tidak perlu timing kata per kata; jangan jalankan Whisper atau model lambat untuk ini.</li>
+      </ol>
+      <p class="review-hold"><strong>Belum diterapkan:</strong> poin-poin ini menunggu grill. Caption tetap ada dan akan diselaraskan manual per frasa terhadap VO; tidak ada transkripsi model yang dijalankan.</p>
+    </section>
+
     <section class="overview" aria-label="Ringkasan hasil baca">
-      <article><span class="label">Arah visual</span><strong>Uji variasi latar yang lebih terang</strong></article>
-      <article><span class="label">Eksplorasi</span><strong>Bandingkan kertas putih dan Warm Cream</strong></article>
+      <article><span class="label">Arah visual</span><strong>Ganti Black Cherry dengan palet feedback</strong></article>
+      <article><span class="label">Scene 5</span><strong>Kertas buku putih + SFX buka halaman</strong></article>
       <article><span class="label">Sudah disetujui</span><strong>Scene 6 disebut sudah oke</strong></article>
-      <article><span class="label">Dicabut</span><strong>Perubahan sebaran hashtag tidak diteruskan</strong></article>
+      <article><span class="label">Hashtag</span><strong>Melampaui safe area untuk efek overwhelmed</strong></article>
     </section>
 
     <section id="feedback">
       <header class="section-head">
         <div><div class="kicker">01 · Pembacaan feedback</div><h2>Yang saya tangkap</h2></div>
-        <p>Timecode bertanda “perkiraan” dan kutipan bertanda “fragmen” berasal dari pembacaan Agy yang tidak selesai. Saya pisahkan tingkat kepastiannya agar interpretasi tidak terlihat seperti persetujuan final.</p>
+        <p>Bagian ini merekam analisa sebelum review Anda. Arahan terbaru di atas mengesampingkan kesimpulan awal yang berbeda; kutipan Agy yang belum terverifikasi tetap ditandai sebagai fragmen.</p>
       </header>
 
       <div class="items">
@@ -137,12 +165,12 @@
           <div class="item-head">
             <time class="time">≈ 00:15–01:11<br>recap ≈ 09:30</time>
             <div><h3>Warna latar gelap dan variasi antar-scene</h3><div class="scene-ref">Scene 1, 2B, 5A, 7A–7B · pembacaan awal, target persis masih perlu dicek</div></div>
-            <span class="state review">PERLU REVIEW</span>
+            <span class="state approved">ARAHAN DITERIMA</span>
           </div>
           <div class="item-grid">
             <section><h4>Feedback / bukti</h4><p class="quote">Fragmen Agy: “Black Cherry … aku nggak …”</p><p class="caveat">Agy juga menangkap kata “vibrant” sekitar 02:50, tetapi objek yang dirujuk belum jelas. Kutipan dan pemetaan scene belum diverifikasi dengan transkrip penuh.</p></section>
             <section><h4>Interpretasi saya</h4><p>Masukan tampaknya mengarah pada latar Black Cherry yang terasa terlalu dominan di beberapa frame. Kalimat tentang warna caption Scene 2C yang sudah oke menunjukkan bahwa persetujuan atau koreksi warna bisa berlaku khusus pada satu elemen, bukan otomatis untuk semua latar.</p></section>
-            <section><h4>Respons setelah review</h4><p>Buat pratinjau warna untuk frame yang Anda tunjuk: pertahankan sumber ilustrasi, lalu bandingkan latar Powder Blue, Muted Sage, dan Warm Cream. Saya tidak akan mengganti semua latar sekaligus sebelum target frame dipastikan.</p></section>
+            <section><h4>Koreksi review</h4><p>Black Cherry memang diganti untuk latar hashtag Scene 2B dan 7A. Pilih Powder Blue, Muted Sage, atau Warm Cream sesuai kontras komposisi; hashtag boleh melewati batas safe area UI untuk membangun efek overwhelmed.</p></section>
             <section><h4>Validasi</h4><p>Periksa siluet karakter dan keterbacaan teks di kanvas 9:16, lalu bandingkan SVG, PNG preview, contact sheet, dan playback HyperFrames.</p></section>
           </div>
           <div class="refs"><a href="scenes/scene-01-the-hook.svg">Frame 01</a><a href="scenes/scene-02b-hashtag-cloud.svg">Frame 02B</a><a href="scenes/scene-05a-ethics-book-cover.svg">Frame 05A</a><a href="scenes/scene-07a-hashtags-fade-to-people.svg">Frame 07A</a><a href="scenes/scene-07b-think-before-you-label.svg">Frame 07B</a></div>
@@ -151,14 +179,14 @@
         <article class="item">
           <div class="item-head">
             <time class="time">≈ 05:52–05:58</time>
-            <div><h3>Warna caption Black Cherry di Scene 2C</h3><div class="scene-ref">Persetujuan warna lokal, terpisah dari permintaan penghapusan auto-caption</div></div>
+            <div><h3>Warna caption Black Cherry di Scene 2C</h3><div class="scene-ref">Persetujuan warna lokal; caption dipertahankan dan diselaraskan per frasa</div></div>
             <span class="state approved">WARNA DISETUJUI</span>
           </div>
           <div class="item-grid">
             <section><h4>Feedback / bukti</h4><p class="quote">Fragmen Agy: “…caption… aku udah oke sih pakai warna Black Cherry.”</p><p class="caveat">Kutipan ini masih perlu diputar ulang untuk memastikan kata dan scene yang sedang dibahas.</p></section>
-            <section><h4>Interpretasi saya</h4><p>Ini terdengar sebagai persetujuan pada warna caption yang terlihat saat itu. Persetujuan warna tidak membatalkan instruksi Anda yang lebih baru untuk menunda penghapusan auto-caption di semua scene sampai laporan direview.</p></section>
-            <section><h4>Respons setelah review</h4><p>Untuk sekarang tidak mengubah Scene 2C. Jika Anda mengonfirmasi penghapusan, hapus track auto-caption di seluruh komposisi; teks yang memang menjadi bagian dari ilustrasi atau kartu cerita tetap ditinjau sebagai konten scene.</p></section>
-            <section><h4>Validasi</h4><p>Pencarian baca-saja menemukan markup caption di 19 komposisi. Sesudah nanti disetujui: periksa tiap player scene dan snapshot awal, tengah, serta akhir agar tidak ada caption tertinggal.</p></section>
+            <section><h4>Interpretasi saya</h4><p>Ini terdengar sebagai persetujuan pada warna caption yang terlihat saat itu. Keputusan terbaru adalah mempertahankan caption di semua scene dan menyelaraskan timingnya per frasa.</p></section>
+            <section><h4>Respons setelah review</h4><p>Pertahankan teks dan warna caption Scene 2C yang telah disetujui; atur kelompok frasanya agar mengikuti VO tanpa timing kata demi kata.</p></section>
+            <section><h4>Validasi</h4><p>Inventaris baca-saja menemukan kelompok caption di 19 komposisi. Setelah retiming, dengarkan VO sambil melihat caption pada player scene terkait.</p></section>
           </div>
           <div class="refs"><a href="scenes/scene-02c-on-screen-text.svg">Frame 02C</a><a href="hyperframes/compositions/scene-02c.html">Komposisi 02C</a></div>
         </article>
@@ -166,14 +194,14 @@
         <article class="item">
           <div class="item-head">
             <time class="time">Bagian hashtag<br>timecode belum pasti</time>
-            <div><h3>Usulan sebaran hashtag kemudian dicabut</h3><div class="scene-ref">Scene 2B / pemakaian ulang di Scene 7A</div></div>
-            <span class="state withdrawn">DICABUT</span>
+            <div><h3>Kepadatan hashtag memang dibuat overwhelming</h3><div class="scene-ref">Scene 2B / pemakaian ulang di Scene 7A</div></div>
+            <span class="state approved">DIKONFIRMASI REVIEW</span>
           </div>
           <div class="item-grid">
-            <section><h4>Feedback / bukti</h4><p>Analisis Agy menangkap usulan awal untuk menyebarkan word cloud lebih lebar, lalu mencatat bahwa usulan itu ditarik kembali.</p></section>
-            <section><h4>Interpretasi saya</h4><p>Instruksi terakhir untuk bagian ini adalah jangan mengubah distribusi hashtag. Catatan awal tidak menjadi item pekerjaan.</p></section>
-            <section><h4>Respons setelah review</h4><p>Tidak mengubah posisi, ukuran, atau animasi hashtag kecuali Anda membuka kembali poin ini.</p></section>
-            <section><h4>Validasi</h4><p>Tidak ada validasi perubahan yang perlu dijalankan untuk poin yang dicabut.</p></section>
+            <section><h4>Review pengguna</h4><p>Hashtag di Scene 2 dan 7 boleh melampaui batas aman UI karena tujuan visualnya memang menciptakan rasa overwhelmed.</p></section>
+            <section><h4>Keputusan</h4><p>Pertahankan kepadatan dan sebaran yang membangun overload. Batas aman UI tidak dipakai sebagai batas untuk word cloud ini.</p></section>
+            <section><h4>Respons berikutnya</h4><p>Ganti warna latar Black Cherry dengan salah satu warna yang disebut feedback, dipilih agar hashtag tetap terbaca.</p></section>
+            <section><h4>Validasi</h4><p>Periksa komposisi penuh 9:16 dan keterbacaan hashtag pada puncak tumpukan, termasuk bagian yang sengaja keluar dari safe area UI.</p></section>
           </div>
           <div class="refs"><a href="scenes/scene-02b-hashtag-cloud.svg">Frame 02B</a><a href="scenes/scene-07a-hashtags-fade-to-people.svg">Frame 07A</a></div>
         </article>
@@ -181,13 +209,13 @@
         <article class="item">
           <div class="item-head">
             <time class="time">≈ 03:22–03:45<br>recap ≈ 10:10</time>
-            <div><h3>Uji kertas putih pada buku Scene 5</h3><div class="scene-ref">Scene 5A sampul buku · Scene 5B halaman terbuka</div></div>
-            <span class="state review">USULAN A/B</span>
+            <div><h3>Kertas buku Scene 5 putih</h3><div class="scene-ref">Scene 5A sampul buku · Scene 5B halaman terbuka</div></div>
+            <span class="state approved">ARAHAN DITERIMA</span>
           </div>
           <div class="item-grid">
-            <section><h4>Feedback / bukti</h4><p class="quote">Fragmen Agy: “gimana kalau warna kertasnya tuh putih kayak gini, I just wanna find out.”</p><p class="caveat">Ini terbaca sebagai eksplorasi, belum sebagai pilihan warna final.</p></section>
-            <section><h4>Interpretasi saya</h4><p>Anda ingin melihat apakah kertas putih memberi pembeda yang lebih jelas terhadap latar dan ilustrasi buku.</p></section>
-            <section><h4>Respons setelah review</h4><p>Siapkan perbandingan 05A dan 05B: putih dan Warm Cream. Pertahankan margin, detail halaman, dan kontras teks; keputusan final mengikuti pilihan Anda setelah melihat preview.</p></section>
+            <section><h4>Review pengguna</h4><p>Gunakan putih untuk latar kertas/halaman buku.</p></section>
+            <section><h4>Interpretasi saya</h4><p>Halaman putih perlu konsisten antara frame sampul dan buku terbuka agar prop tersebut terbaca sebagai satu buku.</p></section>
+            <section><h4>Respons berikutnya</h4><p>Terapkan putih pada area kertas, pertahankan garis tepi dan teks agar bentuk halaman tetap terbaca, lalu tambahkan SFX lembut tepat saat buku dibuka.</p></section>
             <section><h4>Validasi</h4><p>Bandingkan dua versi pada ukuran frame Reels, lalu pastikan warna halaman tetap konsisten antara sampul dan buku terbuka.</p></section>
           </div>
           <div class="refs"><a href="scenes/scene-05a-ethics-book-cover.svg">Frame 05A</a><a href="scenes/scene-05b-ethics-book-open.svg">Frame 05B</a></div>
@@ -211,13 +239,13 @@
         <article class="item">
           <div class="item-head">
             <time class="time">Bagian Scene 4<br>timecode belum pasti</time>
-            <div><h3>Warna teks dan bubble Scene 4 perlu dipetakan ulang</h3><div class="scene-ref">Interpretasi berkeyakinan rendah; jangan samakan label konflik dengan teks penutup</div></div>
-            <span class="state review">PERLU KONFIRMASI</span>
+            <div><h3>Ganti hanya latar Black Cherry pada kolom/kotak Scene 4</h3><div class="scene-ref">Pilih warna baru sesuai kontras dan isi panel</div></div>
+            <span class="state approved">ARAHAN DITERIMA</span>
           </div>
           <div class="item-grid">
-            <section><h4>Feedback / bukti</h4><p class="quote">Fragmen Agy: “…kalau untuk kayak tulisan gini [4D] okelah.”</p><p class="caveat">Belum jelas apakah komentar ini menyetujui badge 4D, bubble 4B, atau hanya contoh teks.</p></section>
-            <section><h4>Interpretasi saya</h4><p>Ada penerimaan pada sebagian perlakuan teks Scene 4, tetapi sasaran warna yang dimaksud tidak cukup jelas untuk langsung mengubah seluruh dialog.</p></section>
-            <section><h4>Respons setelah review</h4><p>Tunjukkan kembali 4B dan 4D berdampingan. Jika Anda mengonfirmasi, terapkan Cherry Red hanya pada label konflik yang dimaksud dan pertahankan warna penutup 4D.</p></section>
+            <section><h4>Review pengguna</h4><p>Yang diganti hanya warna latar Black Cherry pada panel berbentuk kolom/kotak. Warna lain dapat dipilih dari Cherry Red atau opsi yang lebih pas secara komposisi.</p></section>
+            <section><h4>Interpretasi saya</h4><p>Permintaan ini mengenai bidang latar panel, bukan teks, bubble lain, atau latar keseluruhan scene.</p></section>
+            <section><h4>Respons berikutnya</h4><p>Petakan panel Black Cherry yang ada di frame Scene 4; ubah bidangnya saja dan jaga kontras teks serta ilustrasi.</p></section>
             <section><h4>Validasi</h4><p>Pastikan teks tetap terbaca pada latar frame dan tidak mengubah makna label atau dialog.</p></section>
           </div>
           <div class="refs"><a href="scenes/scene-4b-conflict-in-the-meeting.svg">Frame 4B</a><a href="scenes/scene-4d-dina-alone-closing-text.svg">Frame 4D</a></div>
@@ -227,16 +255,16 @@
 
     <section id="jalur">
       <header class="section-head">
-        <div><div class="kicker">02 · Jalur respons</div><h2>Urutan kerja setelah review</h2></div>
-        <p>Ini rencana respons yang bisa dijalankan setelah poin yang disetujui dipisahkan dari poin yang dicabut atau masih terbuka.</p>
+        <div><div class="kicker">02 · Jalur respons</div><h2>Urutan kerja setelah grill</h2></div>
+        <p>Review sudah memberi arah visual dan audio. Grill berikutnya menuntaskan cakupan terakhir sebelum perubahan produksi.</p>
       </header>
       <div class="plan">
-        <article class="step"><h3>Anda memilih poin yang diteruskan</h3><p>Konfirmasi target scene untuk variasi latar, pilihan putih vs Warm Cream untuk Scene 5, serta maksud komentar warna Scene 4. Poin hashtag yang dicabut tetap tertutup.</p></article>
-        <article class="step"><h3>Perbarui sumber SVG terlebih dahulu</h3><p>Ubah file master pada <code>storyboard/scenes/</code>, lalu perbarui PNG preview dan contact sheet agar storyboard statis tetap sejalan.</p></article>
-        <article class="step"><h3>Samakan hasilnya di playback</h3><p>Jika perubahan juga disetujui untuk animasi, bawa warna ke komposisi HyperFrames terkait dan inspeksi momen masuk, puncak, serta hold pada playback.</p></article>
-        <article class="step"><h3>Hapus auto-caption pada tahap terpisah</h3><p>Setelah Anda meninjau dan mengonfirmasi, hapus markup track auto-caption dari seluruh komposisi. Inventaris baca-saja saat ini menemukan 19 komposisi; pemeriksaan berikutnya memastikan tidak ada yang tertinggal.</p></article>
-        <article class="step"><h3>Gunakan VO baru untuk timing</h3><p>VO Scene 3A–3C dan Scene 4–6 sekarang tersedia. Setelah perubahan disetujui, gunakan durasi sumbernya untuk menyelaraskan beat dan transisi, bukan mengubah durasi secara perkiraan.</p></article>
-        <article class="step"><h3>Periksa ulang semua scene</h3><p>Setelah implementasi nanti, jalankan pemeriksaan HyperFrames, ambil snapshot pada momen kunci, lalu bandingkan seluruh frame 9:16. Tidak ada pemeriksaan atau perubahan scene yang dijalankan sekarang.</p></article>
+        <article class="step"><h3>Tuntaskan grill</h3><p>Pastikan warna per hashtag scene, kotak Scene 4, framing scene 1, serta cakupan transisi yang mendapat SFX.</p></article>
+        <article class="step"><h3>Perbarui sumber storyboard</h3><p>Ubah SVG Scene 2, 4, 5, dan 7; perbarui preview dan contact sheet agar aset storyboard sejalan.</p></article>
+        <article class="step"><h3>Ganti pembuka dengan footage</h3><p>Susun video scene 1 ke kanvas 9:16, letakkan komentar pada ruang kosong, dan jaga pembicara tetap terlihat tanpa distorsi.</p></article>
+        <article class="step"><h3>Selaraskan caption dengan VO</h3><p>Pertahankan caption yang ada dan atur timing per frasa secara manual berdasarkan suara; tidak memakai Whisper atau model transkripsi lambat.</p></article>
+        <article class="step"><h3>Tambah dan variasikan SFX</h3><p>Sinkronkan bunyi buka buku dan transisi dengan gerak visual. Pakai variasi sesuai karakter scene dan jaga VO tetap jelas.</p></article>
+        <article class="step"><h3>Inspeksi hasil</h3><p>Sesudah implementasi, lihat snapshot pada momen kunci dan dengarkan transisi serta pembukaan buku di playback sebelum menerbitkan demo.</p></article>
       </div>
     </section>
 
@@ -270,12 +298,13 @@
 
     <section id="caption-scope">
       <header class="section-head">
-        <div><div class="kicker">04 · Catatan tertunda</div><h2>Auto-caption belum dihapus</h2></div>
-        <p>Ini mengikuti instruksi terakhir Anda: catat dulu, jalankan setelah Anda review analisis.</p>
+        <div><div class="kicker">04 · Caption dan timing</div><h2>Caption dipertahankan</h2></div>
+        <p>Arahan terbaru menggantikan rencana penghapusan sebelumnya: pertahankan caption dan selaraskan per frasa tanpa Whisper atau model lambat.</p>
       </header>
       <div class="inventory-card">
-        <h3>Inventaris baca-saja</h3>
-        <p>Pencarian menemukan elemen auto-caption pada 19 komposisi HyperFrames di Scene 1–7. Saya belum mengedit satu pun. Setelah Anda menyetujui langkah ini, responsnya akan menghapus caption otomatis pada semua komposisi yang tercantum dan memeriksa playback setiap scene.</p>
+        <h3>Inventaris untuk retiming</h3>
+        <p>Pencarian menemukan kelompok caption pada 19 komposisi HyperFrames di Scene 1–7. Tidak ada yang akan dihapus. Saat revisi dimulai, teks yang ada akan dipertahankan dan timing kelompok frasa diselaraskan manual terhadap VO yang tersedia, dengan jeda sesuai suara.</p>
+        <p>Alignment memakai audio dan teks yang sudah ada; tidak menjalankan Whisper, OpenCut, atau model transkripsi lain.</p>
         <details>
           <summary>Lihat 19 komposisi yang terdeteksi</summary>
           <ul>
@@ -298,7 +327,7 @@
       </header>
       <div class="method">
         <article><h3>Metode dan batas</h3><p>Video feedback dan video referensi dipindai secara visual. Agy dijalankan pada salinan sementara yang terisolasi, tetapi sesi dihentikan setelah lebih dari empat menit dengan pemakaian CPU tinggi; transkrip penuh tidak selesai. Kutipan parsial dan beberapa timecode di atas karena itu perlu dipastikan saat Anda memutar sumber.</p></article>
-        <article><h3>Yang belum menjadi keputusan</h3><p>Warna final untuk setiap latar, target tepat komentar Scene 4, penggunaan video 16:9 sebagai output Scene 1, dan semua penghapusan caption. Hal-hal tersebut tetap menunggu review Anda. Nama pada slot CREATOR / CHANNEL juga tidak saya isi berdasarkan dugaan.</p></article>
+        <article><h3>Yang masih menunggu grill</h3><p>Pemetaan warna final per latar hashtag, kotak Scene 4 yang perlu diganti, framing potongan video Scene 1, dan cakupan SFX transisi. Caption dipertahankan untuk retiming per frasa. Nama pada slot CREATOR / CHANNEL juga tidak saya isi berdasarkan dugaan.</p></article>
       </div>
     </section>
 

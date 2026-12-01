@@ -88,3 +88,12 @@
 - **Laporan:** `storyboard/feedback-analysis.html` memisahkan feedback yang terbaca, interpretasi, langkah respons, status persetujuan, dan validasi yang kelak diperlukan. Kutipan parsial serta timecode belum pasti ditandai.
 - **URL laporan:** https://nkurnia1031.github.io/video_hani/storyboard/feedback-analysis.html
 - **Status:** Penghapusan caption dan respons visual lainnya menunggu review laporan HTML oleh pengguna.
+
+## Tindak lanjut review video feedback
+
+- **Request:** Tambahkan review pengguna di bagian atas `storyboard/feedback-analysis.html`, lalu lakukan grill sebelum revisi produksi.
+- **Rangkaian skill Ask Matt:** Ask Matt → grill-with-docs (grilling + domain-modeling) → HyperFrames + media-use/audio → storyboard-motion-camera untuk timing, framing, SFX, dan gerak/transisi → review halaman.
+- **Keputusan review:** Ganti latar Black Cherry hashtag Scene 2B dan 7A dengan warna yang paling sesuai dari rekomendasi feedback Powder Blue, Muted Sage, atau Warm Cream. Hashtag boleh melewati safe area UI untuk efek overwhelmed. Pada Scene 4, ganti hanya Black Cherry pada latar kolom/kotak dengan warna yang sesuai komposisi (Cherry Red adalah salah satu opsi). Jadikan kertas/halaman buku Scene 5 putih dan tambahkan SFX saat buku dibuka.
+- **Keputusan audio dan footage:** Tambahkan variasi SFX untuk transisi scene tanpa menutupi VO. Ganti ilustrasi Scene 1 dengan `storyboard/scenes/video scene 1.mp4`; pertahankan potongan komentar di layar tanpa menutup pembicara dan sesuaikan video 16:9 ke kanvas 9:16 tanpa distorsi atau crop yang janggal.
+- **Koreksi caption:** Caption tidak dihapus. Selaraskan timing per frasa sebaik mungkin terhadap VO yang ada; timing kata per kata tidak diperlukan. Jangan menjalankan Whisper, OpenCut, atau model transkripsi lambat.
+- **Status:** Halaman analisa diperbarui dengan review terbaru. Revisi scene, caption, dan SFX masih menunggu grill. Instruksi terbaru ini menggantikan catatan awal tentang penghapusan caption dan hashtag yang dicabut.
