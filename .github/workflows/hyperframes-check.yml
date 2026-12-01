@@ -50,6 +50,11 @@ jobs:
           npm install --global hyperframes@0.9.106
           hyperframes browser ensure
 
+      - name: Install FFmpeg tools once
+        run: |
+          sudo apt-get install --yes --no-install-recommends ffmpeg
+          ffprobe -version
+
       - name: Check every project and capture motion samples
         run: scripts/check_hyperframes_projects.sh
 
