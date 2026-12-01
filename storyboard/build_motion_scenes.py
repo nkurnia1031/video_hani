@@ -193,7 +193,16 @@ def composition_art(frame_svg: Path, comp_id: str, frame_code: str, voice: str, 
     ET.indent(artwork, space="  ")
     artwork_html = ET.tostring(artwork, encoding="unicode")
 
-    extra_css = caption_css("35%")
+    caption_bottom = {
+        "scene-05a": "33.2%", "scene-05b": "33.2%",
+        "scene-06a": "33.2%", "scene-06b": "33.2%", "scene-06c": "37%",
+        "scene-07b": "48.2%",
+    }.get(comp_id, "35%")
+    extra_css = caption_css(caption_bottom)
+    if comp_id in {"scene-06a", "scene-06b"}:
+        extra_css += "\n#caption-box .caption-line{padding:4px 16px}\n"
+    if comp_id == "scene-07b":
+        extra_css += "\n#caption-box .caption-line{font-size:26px;line-height:1.08;padding:4px 14px}\n"
     if scene_kind == "scene-01":
         entry_camera_js = "tl.to(camera,{scale:1,x:0,y:0,duration:.7,ease:'power3.out',onUpdate:updateCamera},0);"
     else:
