@@ -21,7 +21,7 @@ Typography uses Space Grotesk for headlines, DM Sans for dialogue and body copy,
 
 ### Editorial visual language
 
-The storyboard now uses an editorial composition system as well as the Cherry Cola colors: one clear focal point per frame, asymmetrical placement, variable card scale, large headline type, and restrained paper layers such as offset mats, narrow rules, and small color tabs. Scene 1 staggers the public-comment crops around the presenter; Scene 2C contrasts two offset statement panels; Scene 3 pairs each independent source illustration with a red label sticker and a sage correction card; Scene 5 uses a hero article plus compact and wide cards; Scene 6 alternates larger illustration panels. The same content stays editable as SVG layers.
+The storyboard now uses an editorial composition system as well as the Cherry Cola colors: one clear focal point per frame, asymmetrical placement, variable card scale, large headline type, and restrained paper layers such as offset mats, narrow rules, and small color tabs. Scene 1 centers the complete 16:9 user-provided footage on matched charcoal padding, with comments placed in the open areas above and below; Scene 2C contrasts two offset statement panels; Scene 3 pairs each independent source illustration with a red label sticker and a sage correction card; Scene 5 uses a hero article plus compact and wide cards; Scene 6 alternates larger illustration panels. The same content stays editable as SVG layers.
 
 Source SVGs may be recolored or adapted as needed. There is no percentage cap; keep character anatomy, proportions, pose, silhouette, and joints visually natural, and revise edits that look awkward at portrait playback size. No character art is generated or drawn from scratch.
 
@@ -37,9 +37,9 @@ Its cuts now follow the Scene 2 voice-over: 02A · 00:30–00:45 carries the ope
 
 ### Scene 1 · The Hook · 00:00–00:30
 
-One continuous Black Cherry composition isolates the woman’s `Character` object from Storyset’s *People Creating Robot · Rafiki* illustration. She is centered in a half-body crop; the robot, panels, background, pointer, and presenter frame are removed. The small tablet integrated with her hand pose stays. Four Warm Cream comment cards appear in sequence with Butter Yellow, Powder Blue, and Cherry Red accents; they use pseudonyms (Naya, Bagas, Rani, and Dito), generic avatars, and no platform marks.
+The user-provided Scene 1 footage keeps its complete 16:9 framing, centered on the portrait canvas without cropping. Charcoal padding follows the footage background. Four Warm Cream comment cards appear in sequence in the open areas above and below the video; they use pseudonyms (Naya, Bagas, Rani, and Dito), generic avatars, and no platform marks.
 
-The presenter source is [People Creating Robot · Storyset / Rafiki](https://storyset.com/illustration/people-creating-robot/rafiki), free with attribution. The woman is isolated from the `Character` object and cropped to a half-body view; her integrated tablet stays to preserve the source pose. Other illustration objects are excluded. Three short safe excerpts come from public Reddit comments. The narcissistic example is marked `TIRUAN (bukan komentar asli)` in the source audit because a safe matching public excerpt was not found. Every source lists its platform, URL, and access date in the Word and web boards. The names shown on the comment cards are pseudonyms, not the original account names.
+Scene 1 uses the complete user-provided video in its original 16:9 framing. The charcoal padding matches the video background; no replacement presenter illustration is used. Three short safe excerpts come from public Reddit comments. The narcissistic example is marked `TIRUAN (bukan komentar asli)` in the source audit because a safe matching public excerpt was not found. Every source lists its platform, URL, and access date in the Word and web boards. The names shown on the comment cards are pseudonyms, not the original account names.
 
 ### Scene 2B · Hashtag cloud
 
@@ -93,7 +93,7 @@ Scene 7 pairs the existing Storyset Feeling Blue and Social Interaction illustra
 
 ## Assets, attribution, and visual audit
 
-- [People Creating Robot · Storyset / Rafiki](https://storyset.com/illustration/people-creating-robot/rafiki) supplies the Scene 1 presenter. It is free with attribution. The half-body crop, recolored clothing, and preserved integrated tablet keep her recognizable in the centered placeholder framing. Other source objects are not included in the scene.
+- Scene 1 uses the full user-provided 16:9 footage centered on a portrait canvas without cropping; the charcoal padding matches the video background.
 - [Co-workers · Storyset / Rafiki](https://storyset.com/illustration/co-workers/rafiki) supplies the office illustration for 4A–4C; Dina's character object is omitted in 4A and 4C, and both characters appear in 4B–4B2. It also supplies Dina's 4D composition. Adapted characters retain recognizable proportions, pose, silhouette, and anatomy.
 - [Co-workers · Storyset / Rafiki](https://storyset.com/illustration/co-workers/rafiki) supplies the Raka character used in 03B; the missed-target marker and correction are separate overlays.
 - Scene 3 illustration sources are credited in the scene artwork and on the web and Word boards. Storyset assets are free with attribution; review the [Storyset terms](https://storyset.com/terms) for publishing.

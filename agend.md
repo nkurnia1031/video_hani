@@ -97,3 +97,63 @@
 - **Keputusan audio dan footage:** Tambahkan variasi SFX untuk transisi scene tanpa menutupi VO. Ganti ilustrasi Scene 1 dengan `storyboard/scenes/video scene 1.mp4`; pertahankan potongan komentar di layar tanpa menutup pembicara dan sesuaikan video 16:9 ke kanvas 9:16 tanpa distorsi atau crop yang janggal.
 - **Koreksi caption:** Caption tidak dihapus. Selaraskan timing per frasa sebaik mungkin terhadap VO yang ada; timing kata per kata tidak diperlukan. Jangan menjalankan Whisper, OpenCut, atau model transkripsi lambat.
 - **Status:** Halaman analisa diperbarui dengan review terbaru. Revisi scene, caption, dan SFX masih menunggu grill. Instruksi terbaru ini menggantikan catatan awal tentang penghapusan caption dan hashtag yang dicabut.
+
+## Implementasi hasil review dan grill storyboard
+
+- **Request:** Setelah mengonfirmasi ringkasan grill, buat tiket lalu implementasikan review pengguna pada storyboard dan player scene terkait.
+- **Rangkaian skill Ask Matt:** Ask Matt → grill-with-docs (grilling + domain-modeling) → storyboard-motion-camera → hyperframes + media-use/audio → review.
+- **Tiket:** [#6 Implement approved storyboard feedback across scenes 1–7](https://github.com/nkurnia1031/video_hani/issues/6).
+- **Keputusan final:** Scene 2B dan 7A memakai Powder Blue yang sama; hanya teks hashtag berkontras rendah digelapkan, sedangkan isi/sebaran/overflow tetap. Scene 4 mengganti fill Black Cherry pada box 4A–4D saja (Cherry Red untuk konflik/post, Muted Sage untuk penutup). Halaman buku Scene 5 putih mengikuti sampul; buku berengsel membuka, halaman bergerak sekali, empat prinsip masuk bertahap.
+- **Keputusan tool dan hasil gerak:** Rive disetujui untuk rig organik bila membantu; HyperFrames mengatur kamera, teks/caption, transisi, dan SFX. Produksi akhir mempertahankan timeline seekable GSAP/SVG di HyperFrames; tidak ada runtime/asset Rive baru yang disematkan ke scene 3–7 (prototipe Rive tetap terpisah). Scene 3: ketukan ponsel/pesan settle; Raka bergeser dan melirik target; pasangan bereaksi berbeda saat garis kusut mengencang lalu melonggar. Scene 4: Raka memimpin konflik/post, Dina merespons lalu menarik diri; label mendarat seperti cap dan notifikasi menyebar bertahap. Scene 5: buku benar-benar berengsel. Scene 6: gerak riset 6A; karakter 6B punya peran/tempo berbeda dengan postur berpijak; empat kotak 6C mulai kosong lalu dicentang satu per satu sambil karakter menunjuk. Scene 7: hashtag luruh, satu gestur utama dan dua respons berbeda.
+- **Kamera:** Gerak punya target serta hold yang cukup. Scene 1 push-in lembut lalu hold. Scene 3: ponsel→kartu realita, target→Raka, garis→pasangan lalu pull-back saat koreksi. Scene 4: push Raka→pan Dina→push label/post→pull-back Dina 4D. Scene 5: push judul→pull-back buku terbuka→pan prinsip kiri ke kanan. Scene 6: push riset→pan pembicara/pendengar→ikuti centang ke bawah→pull-back rangkuman. Scene 7: pull-back hashtag→push pembicara→pan respons→pull-back headline. SFX buku dan variasi pada semua pergantian komposisi yang memiliki gerak jelas; jaga dialog tetap utama.
+- **Scene 1 dan caption:** Gunakan footage 42,48 detik yang tersedia, crop tengah portrait; komentar boleh sedikit menutup tangan/badan, tidak wajah. Pangkas napas/dead-air dan jeda panjang yang jelas tetapi pertahankan ucapan dan jeda pendek natural. Caption tetap ada dan diselaraskan manual per frasa terhadap audio; jangan gunakan Whisper, OpenCut, atau model lambat.
+- **Laporan:** `storyboard/feedback-analysis.html` diperbarui dengan keputusan final, cakupan gerak/kamera, dan tautan tiket; URL live `https://nkurnia1031.github.io/video_hani/storyboard/feedback-analysis.html`.
+- **Status:** Tiket dibuka; implementasi berjalan.
+
+
+## Revisi tiket #6 — trimming VO
+
+- **Request:** Terapkan pembersihan napas/jeda Scene 2 ke semua VO yang tersedia dan footage ber-audio Scene 1; perbarui tiket pelaksanaan.
+- **Rangkaian skill Ask Matt:** Ask Matt → grill-with-docs (grilling + domain-modeling) → media-use/audio → HyperFrames.
+- **Keputusan grill:** Potong semua napas yang terdengar jelas, termasuk napas pendek, serta dead air dan diam panjang. Pertahankan jeda singkat tanpa napas bila diperlukan supaya ucapan tetap natural; jangan memotong kata atau kalimat. Caption diselaraskan setelah trimming. Tanpa Whisper, OpenCut, atau model transkripsi lambat.
+- **Cakupan file:** Scene 1 footage dan VO Scene 3A–3C, Scene 4, Scene 5, Scene 6; audio Scene 2 yang sudah dipotong menjadi acuan. VO Scene 7 diproses saat tersedia.
+- **Tiket:** Issue #6 diperbarui dengan batas trimming napas pendek dan jeda.
+- **Status:** Scope disetujui; pemindaian dan implementasi lokal berlangsung.
+
+
+## Ekspor demo penuh sebagai MP4 unduhan
+
+- **Request:** Sediakan hasil akhir seluruh scene sebagai satu file MP4 yang dapat diunduh.
+- **Rangkaian skill Ask Matt:** Ask Matt → grill-with-docs (grilling + domain-modeling) → hyperframes-cli → media-use/audio.
+- **Keputusan:** Gabungkan Scene 1–7 dalam urutan storyboard, portrait, dengan footage/caption/musik/SFX dan VO yang tersedia setelah trimming. VO Scene 7 saat itu belum diterima; catatan tersebut digantikan oleh bagian “VO Scene 7 diterima” di bawah.
+- **Tiket:** Issue #6 diperbarui dengan kriteria ekspor MP4 satu file dan tautan unduh dari demo.
+- **Status:** Menyiapkan komposisi final, ekspor, dan tautan unduh.
+
+
+## VO Scene 7 diterima
+
+- **Request:** Pull file VO Scene 7 yang baru di-push dan masukkan ke cakupan trimming serta ekspor akhir.
+- **Rangkaian skill Ask Matt:** Ask Matt → grill-with-docs (grilling + domain-modeling) → media-use/audio → HyperFrames.
+- **Hasil pull:** Fast-forward `main` ke `bbf47d2`; file `storyboard/Vo/vo7-enhanced-v2.mp3` (20,496 detik) tersedia.
+- **Tiket:** Issue #6 diperbarui untuk memproses VO 7 dan memasukkannya ke MP4 akhir.
+- **Status:** VO7 dipull dari main (commit `bbf47d2`), durasi 20,496 detik. Hasil trim manual berbasis waveform menjadi 15,984 detik; file dan cut map ditautkan pada player Scene 7.
+
+
+## Ekspor storyboard penuh dan validasi akhir
+
+- **Perbaikan player:** Scene 2 di scrubber demo kini memakai batas subscene aktual `[0, 15.52, 27.353]`; referensi SFX check ketiga Scene 6 diarahkan ke folder `impact` yang benar.
+- **Ekspor visual:** Karena screencast player gabungan berubah tinggi setelah player berganti, tiap scene direkam dari player tunggal agar seluruh frame portrait terjaga. Durasi setiap bagian dinormalkan ke timeline storyboard. Sumber tangkapan 360×640, dikemas sebagai MP4 720×1280, H.264, 30 fps.
+- **Mix audio:** 54 track (audio footage Scene 1, VO Scene 2–7, musik, SFX) dicampur sesuai volume, fade, dan cue; panjang final 271,276 detik. Sumber VO memakai file hasil trim lokal, tanpa Whisper/OpenCut/model transkripsi.
+- **Tautan unduh:** Halaman storyboard, motion demo, dan analisis feedback mengarah ke `storyboard/exports/therapy-speak-gone-wrong-final.mp4`.
+- **Validasi:** MP4 akhir H.264/AAC, portrait 720×1280, 30 fps, durasi wadah 271,300 detik (audio 271,276 detik). Sumber capture 360×640 lalu di-upscale ke 720×1280. HyperFrames check Scene 5 lulus dengan 0 error; tersisa peringatan non-blocking untuk safe zone teks, tween kamera, dan tempo caption/hold. Sample frame Scene 5 diperiksa pada awal pan, fokus halaman, dan settle akhir.
+- **Deploy dan tautan:** Commit `45d7e23` sudah di-push ke `main`; GitHub Pages deploy sukses. Demo, halaman analisis, dan MP4 final merespons HTTP 200. Issue #6 diberi komentar hasil implementasi; GitHub browser-check tujuh scene masih berjalan saat pencatatan.
+
+## Koreksi framing Scene 1 — render gabungan ditunda
+
+- **Request:** Pertahankan video Scene 1 dalam framing sumber 16:9 (tanpa crop), isi ruang atas/bawah dengan warna yang menyatu dengan latar footage, dan tempatkan komentar pada area yang nyaman. Pengguna meminta agar render seluruh video ditunda.
+- **Rangkaian skill Ask Matt:** Ask Matt → grill-with-docs (grilling + domain-modeling) → storyboard-motion-camera → HyperFrames + media-use/operations.
+- **Keputusan grill internal sesuai arahan tanpa pertanyaan:** Latar padding charcoal `#20212A` dipilih setelah memeriksa footage. Video tetap utuh, dipusatkan pada kanvas portrait, tanpa zoom yang memotong bingkai sumber. Dua komentar ditempatkan di area atas dan dua di bawah; pertanyaan penutup dan caption tetap di area bawah. Trimming napas/jeda yang sudah disepakati tetap dipertahankan.
+- **Perubahan lokal:** Aset Scene 1 dibuat ulang pada rasio asli 1280×720 dengan potongan audio/video yang sama. Player, frame SVG/PNG, contact sheet, Word storyboard, README, dan analisis feedback diperbarui. Caption tetap ada dan muncul serentak per frasa. Bagian penutup Scene 1 dipisah menjadi tiga beat yang berbeda (pertanyaan, judul acara, ajakan) dengan timing manual yang mendekati VO.
+- **Render:** Render ulang gabungan Scene 1–7 ditunda sesuai instruksi pengguna. Tautan MP4 demo masih menunjuk ke ekspor sebelumnya dan diberi label demikian; file tersebut belum memuat koreksi framing terbaru.
+- **Pemeriksaan visual:** Snapshot Scene 1 pada 2,5; 8; 13,2; 18; 24; 25,5; 27,5; 28; dan 29 detik menunjukkan footage utuh, padding charcoal, komentar bertahap di ruang atas/bawah, caption frasa terpisah, dan wajah tetap terlihat. File source 1280×720, 25 fps; player mempertahankan durasi trim 29,196 detik.
+- **Status:** Perubahan sudah di-push ke `main` (commit `4bf9aa0`) dan demo Scene 1 live setelah GitHub Pages deploy sukses. Render akhir gabungan tetap ditunda sampai diminta; tautan MP4 tetap ekspor sebelumnya.

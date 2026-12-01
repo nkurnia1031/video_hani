@@ -13,8 +13,8 @@
     <g id="open-ethics-book" role="open-book">
       <path d="M40,462 Q275,420 535,470 L535,1152 Q285,1102 40,1152 Z" fill="#C7DCE8" stroke="#351E2A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
       <path d="M540,470 Q800,420 1040,462 L1040,1152 Q795,1102 540,1152 Z" fill="#C7DCE8" stroke="#351E2A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-      <path d="M54,440 Q284,400 535,450 L535,1128 Q292,1084 54,1128 Z" fill="#F8F3EA" stroke="#351E2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-      <path d="M540,450 Q793,400 1026,440 L1026,1128 Q782,1084 540,1128 Z" fill="#F8F3EA" stroke="#351E2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="scene05-left-page" d="M54,440 Q284,400 535,450 L535,1128 Q292,1084 54,1128 Z" fill="#FFFFFF" stroke="#351E2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <path id="scene05-right-page" d="M540,450 Q793,400 1026,440 L1026,1128 Q782,1084 540,1128 Z" fill="#FFFFFF" stroke="#351E2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
       <path d="M535,450 Q540,440 545,450 L545,1128 Q540,1136 535,1128 Z" fill="#A83F55" />
       <text x="106" y="520" fill="#A83F55" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.1">
         <tspan x="106" dy="0">KODE ETIK PSIKOLOGI INDONESIA</tspan>

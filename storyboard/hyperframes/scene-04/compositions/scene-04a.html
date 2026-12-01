@@ -165,15 +165,15 @@ svg{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:hidd
         </text>
       </g>
       <g id="raka-small-thought-cloud" data-role="animatable-thought-label">
-        <rect x="680" y="330" width="320" height="210" fill="#351E2A" rx="24" />
-        <circle cx="704" cy="340" r="18" fill="#351E2A" />
-        <circle cx="738" cy="326" r="21" fill="#351E2A" />
-        <circle cx="774" cy="326" r="21" fill="#351E2A" />
-        <circle cx="812" cy="332" r="20" fill="#351E2A" />
-        <circle cx="846" cy="338" r="16" fill="#351E2A" />
-        <circle cx="666" cy="550" r="10" fill="#351E2A" />
-        <circle cx="649" cy="566" r="7" fill="#351E2A" />
-        <circle cx="633" cy="580" r="4" fill="#351E2A" />
+        <rect x="680" y="330" width="320" height="210" fill="#A83F55" rx="24" />
+        <circle cx="704" cy="340" r="18" fill="#A83F55" />
+        <circle cx="738" cy="326" r="21" fill="#A83F55" />
+        <circle cx="774" cy="326" r="21" fill="#A83F55" />
+        <circle cx="812" cy="332" r="20" fill="#A83F55" />
+        <circle cx="846" cy="338" r="16" fill="#A83F55" />
+        <circle cx="666" cy="550" r="10" fill="#A83F55" />
+        <circle cx="649" cy="566" r="7" fill="#A83F55" />
+        <circle cx="633" cy="580" r="4" fill="#A83F55" />
         <text x="840" y="392" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="0">
           <tspan x="840" dy="0">Aku depresi.</tspan>
         </text>
@@ -221,11 +221,11 @@ captionGroups.forEach(group=>{
   const widths=words.map(word=>Math.ceil(word.querySelector('.word-ink').getBoundingClientRect().width)+16);
   const whole=widths.reduce((a,b)=>a+b,0)-10;
   line.style.paddingLeft=Math.max(0,(line.clientWidth-whole)/2)+'px';
-  const step=duration/Math.max(words.length,1);
+  const step = Math.min(0.025, duration / Math.max(words.length, 1));
   tl.fromTo(group,{opacity:0,y:9},{opacity:1,y:0,duration:.14,ease:'power2.out'},start);
   words.forEach((word,index)=>{
     const at=start+step*index, ink=word.querySelector('.word-ink');
-    tl.to(word,{width:widths[index],opacity:1,duration:Math.min(.16,step*.7),ease:'power2.out'},at);
+    tl.to(word,{width:widths[index],opacity:1,duration: Math.min(0.15, Math.max(0.075, step * 3)),ease:'power2.out'},at);
     tl.fromTo(ink,{color:'#F2D98D',y:4,scale:1.04},{color:'#F8F3EA',y:0,scale:1,duration:.18,ease:'back.out(1.3)'},at+.05);
   });
   const end=start+duration;
@@ -235,6 +235,13 @@ captionGroups.forEach(group=>{
 });
 tl.to('#caption-box',{opacity:0,duration:.15,ease:'power1.in'},Math.max(.2,12.00-.18));
 
+function scaleTimelineChildren(timeline,factor){
+  timeline.getChildren(false,true,false).forEach(animation=>{
+    animation.startTime(animation.startTime()*factor);
+    animation.duration(animation.duration()*factor);
+  });
+}
+scaleTimelineChildren(tl,1.02240000);
 window.__timelines['scene-04a']=tl;
 </script>
 </template>
