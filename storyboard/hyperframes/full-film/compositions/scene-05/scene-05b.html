@@ -171,7 +171,7 @@ scaleTimelineChildren(tl,1.41863077);
   ['scene-25s',19.871],['scene-38s',32.871],['scene-60.2s',55.077],
 ].forEach(([label,at])=>tl.call(()=>{
   const cameraNode=document.querySelector('#scene05b-art-camera');
-  console.log(`[DEBUG-bookcam] ${label} focus=${camera.focusX} scale=${camera.scale} transform=${cameraNode?.getAttribute('transform')}`);
+  console.warn(`[DEBUG-bookcam] ${label} focus=${camera.focusX} scale=${camera.scale} transform=${cameraNode?.getAttribute('transform')}`);
 },null,at));
 window.__timelines['scene-05b']=tl;
 </script>
