@@ -146,4 +146,4 @@
 - **Mix audio:** 54 track (audio footage Scene 1, VO Scene 2–7, musik, SFX) dicampur sesuai volume, fade, dan cue; panjang final 271,276 detik. Sumber VO memakai file hasil trim lokal, tanpa Whisper/OpenCut/model transkripsi.
 - **Tautan unduh:** Halaman storyboard, motion demo, dan analisis feedback mengarah ke `storyboard/exports/therapy-speak-gone-wrong-final.mp4`.
 - **Validasi:** MP4 akhir H.264/AAC, portrait 720×1280, 30 fps, durasi wadah 271,300 detik (audio 271,276 detik). Sumber capture 360×640 lalu di-upscale ke 720×1280. HyperFrames check Scene 5 lulus dengan 0 error; tersisa peringatan non-blocking untuk safe zone teks, tween kamera, dan tempo caption/hold. Sample frame Scene 5 diperiksa pada awal pan, fokus halaman, dan settle akhir.
-- **Status:** Render dan pemeriksaan lokal selesai; pembaruan issue #6, commit/push ke `main`, dan verifikasi deploy GitHub Pages masih berlangsung.
+- **Deploy dan tautan:** Commit `45d7e23` sudah di-push ke `main`; GitHub Pages deploy sukses. Demo, halaman analisis, dan MP4 final merespons HTTP 200. Issue #6 diberi komentar hasil implementasi; GitHub browser-check tujuh scene masih berjalan saat pencatatan.
