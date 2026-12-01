@@ -113,9 +113,7 @@ def root_composition(project: Path, index: Path, scene: str, common_paths: set[s
     if not all((root_match, duration_match, width_match, height_match)):
         raise ValueError(f"Missing root metadata in {index}")
     composition_id = root_match.group(1)
-    root_open = re.sub(r"\bid=[\"']root[\"']", f'id="root" class="scene-root scene-{scene}-motion-root"', root_open, count=1)
     root_open = re.sub(r"\sdata-start=[\"'][^\"']*[\"']", "", root_open)
-    styles = styles.replace("#root{", f".scene-{scene}-motion-root{{")
     styles = rewrite_assets(styles, scene, common_paths)
     content = rewrite_assets("\n".join(line.rstrip() for line in content.splitlines()).strip(), scene, common_paths)
     for match in list(re.finditer(r'data-composition-src=["\']([^"\']+)["\']', content)):
