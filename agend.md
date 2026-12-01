@@ -174,3 +174,11 @@
 - **Validasi/publikasi:** Python compile serta generator storyboard berhasil; project ZIP dibuat. Workflow Chromium HyperFrames ditambah matrix gabungan untuk check dan snapshot 16 titik lintas scene. Validasi lokal ZIP dan tautan unduhan lulus; pemeriksaan Chromium HyperFrames dan deploy menunggu push perubahan.
 - **URL halaman:** analisis `https://nkurnia1031.github.io/video_hani/storyboard/feedback-analysis.html`; demo `https://nkurnia1031.github.io/video_hani/storyboard/`.
 - **Status:** Implementasi lokal siap diperiksa; belum di-push/deploy. Full MP4 tidak dirender.
+
+## Klarifikasi wording Bagas — 1 Desember 2026
+
+- **Request:** Pengguna menegaskan bahwa makna/wording Bagas tidak diubah.
+- **Keputusan grill:** Salin persis dari sumber: `gua ngerasa lg “toxic” bgt.`; jangan mengosongkan, memparafrase, atau mengganti tanda kutip.
+- **Rangkaian skill Ask Matt:** Ask Matt → grill-with-docs (grilling + domain-modeling) → diagnosing-bugs → storyboard-motion-camera + HyperFrames.
+- **Pemeriksaan sumber:** Komposisi Scene 1 dan project gabungan saat ini memuat salinan persis tersebut.
+- **Status:** Wording telah dipastikan di komposisi dan tiket #6. Debug kamera Scene 5 masih berjalan; tidak ada render MP4 penuh.
