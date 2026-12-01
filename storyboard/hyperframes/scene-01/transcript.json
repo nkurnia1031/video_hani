@@ -1,11 +1,248 @@
 {
   "language": "id-en",
+  "method": "Manual phrase timing aligned to FFmpeg waveform silence boundaries on the fixed video; words are revealed sequentially within each phrase. No ASR or transcription model used.",
+  "source": "storyboard/scenes/video scene 1 fixed.mp4",
+  "mediaDurationSeconds": 28.6,
+  "waveformPhraseWindows": [
+    {
+      "phrase": 1,
+      "start": 0.0,
+      "end": 5.0
+    },
+    {
+      "phrase": 2,
+      "start": 5.0,
+      "end": 7.24
+    },
+    {
+      "phrase": 3,
+      "start": 7.24,
+      "end": 11.48
+    },
+    {
+      "phrase": 4,
+      "start": 11.48,
+      "end": 18.16
+    },
+    {
+      "phrase": 5,
+      "start": 18.16,
+      "end": 24.88
+    },
+    {
+      "phrase": 6,
+      "start": 24.88,
+      "end": 28.6
+    }
+  ],
   "captions": [
     {
       "code": "01",
-      "text": "Guys, pernah nggak sih, cuma karena seseorang nggak membalas chat, kita langsung bilang, 'Dia avoidant!' Teman nggak jadi datang, kita sebut toxic. Lagi sedih beberapa hari, langsung merasa depresi. Atau ketika seseorang nggak sesuai ekspektasi, tiba-tiba kita bilang, 'That's narcissistic!' Wait. Are we actually understanding psychology, or are we just throwing psychological terms everywhere? Welcome to Therapy Speak Gone Wrong. Let's talk about it!",
-      "estimatedStart": 0,
-      "duration": 30
+      "text": "Guys, pernah nggak sih, cuma",
+      "estimatedStart": 0.04,
+      "duration": 1.23,
+      "words": [
+        "scene-01-word-001",
+        "scene-01-word-002",
+        "scene-01-word-003",
+        "scene-01-word-004",
+        "scene-01-word-005"
+      ],
+      "waveformSentence": 1
+    },
+    {
+      "code": "02",
+      "text": "karena seseorang nggak membalas chat,",
+      "estimatedStart": 1.27,
+      "duration": 1.933,
+      "words": [
+        "scene-01-word-006",
+        "scene-01-word-007",
+        "scene-01-word-008",
+        "scene-01-word-009",
+        "scene-01-word-010"
+      ],
+      "waveformSentence": 1
+    },
+    {
+      "code": "03",
+      "text": "kita langsung bilang, 'Dia avoidant!'",
+      "estimatedStart": 3.203,
+      "duration": 1.757,
+      "words": [
+        "scene-01-word-011",
+        "scene-01-word-012",
+        "scene-01-word-013",
+        "scene-01-word-014",
+        "scene-01-word-015"
+      ],
+      "waveformSentence": 1
+    },
+    {
+      "code": "04",
+      "text": "Teman nggak jadi",
+      "estimatedStart": 5.04,
+      "duration": 0.831,
+      "words": [
+        "scene-01-word-016",
+        "scene-01-word-017",
+        "scene-01-word-018"
+      ],
+      "waveformSentence": 2
+    },
+    {
+      "code": "05",
+      "text": "datang, kita sebut toxic.",
+      "estimatedStart": 5.871,
+      "duration": 1.329,
+      "words": [
+        "scene-01-word-019",
+        "scene-01-word-020",
+        "scene-01-word-021",
+        "scene-01-word-022"
+      ],
+      "waveformSentence": 2
+    },
+    {
+      "code": "06",
+      "text": "Lagi sedih beberapa hari,",
+      "estimatedStart": 7.28,
+      "duration": 2.311,
+      "words": [
+        "scene-01-word-023",
+        "scene-01-word-024",
+        "scene-01-word-025",
+        "scene-01-word-026"
+      ],
+      "waveformSentence": 3
+    },
+    {
+      "code": "07",
+      "text": "langsung merasa depresi.",
+      "estimatedStart": 9.591,
+      "duration": 1.849,
+      "words": [
+        "scene-01-word-027",
+        "scene-01-word-028",
+        "scene-01-word-029"
+      ],
+      "waveformSentence": 3
+    },
+    {
+      "code": "08",
+      "text": "Atau ketika seseorang nggak",
+      "estimatedStart": 11.52,
+      "duration": 2.121,
+      "words": [
+        "scene-01-word-030",
+        "scene-01-word-031",
+        "scene-01-word-032",
+        "scene-01-word-033"
+      ],
+      "waveformSentence": 4
+    },
+    {
+      "code": "09",
+      "text": "sesuai ekspektasi, tiba-tiba kita",
+      "estimatedStart": 13.641,
+      "duration": 2.829,
+      "words": [
+        "scene-01-word-034",
+        "scene-01-word-035",
+        "scene-01-word-036",
+        "scene-01-word-037"
+      ],
+      "waveformSentence": 4
+    },
+    {
+      "code": "10",
+      "text": "bilang, 'That's narcissistic!'",
+      "estimatedStart": 16.47,
+      "duration": 1.65,
+      "words": [
+        "scene-01-word-038",
+        "scene-01-word-039",
+        "scene-01-word-040"
+      ],
+      "waveformSentence": 4
+    },
+    {
+      "code": "11",
+      "text": "Wait. Are we actually",
+      "estimatedStart": 18.2,
+      "duration": 1.408,
+      "words": [
+        "scene-01-word-041",
+        "scene-01-word-042",
+        "scene-01-word-043",
+        "scene-01-word-044"
+      ],
+      "waveformSentence": 5
+    },
+    {
+      "code": "12",
+      "text": "understanding psychology, or are",
+      "estimatedStart": 19.608,
+      "duration": 2.213,
+      "words": [
+        "scene-01-word-045",
+        "scene-01-word-046",
+        "scene-01-word-047",
+        "scene-01-word-048"
+      ],
+      "waveformSentence": 5
+    },
+    {
+      "code": "13",
+      "text": "we just throwing psychological terms everywhere?",
+      "estimatedStart": 21.822,
+      "duration": 3.018,
+      "words": [
+        "scene-01-word-049",
+        "scene-01-word-050",
+        "scene-01-word-051",
+        "scene-01-word-052",
+        "scene-01-word-053",
+        "scene-01-word-054"
+      ],
+      "waveformSentence": 5
+    },
+    {
+      "code": "14",
+      "text": "Welcome to Therapy Speak",
+      "estimatedStart": 24.92,
+      "duration": 1.82,
+      "words": [
+        "scene-01-word-055",
+        "scene-01-word-056",
+        "scene-01-word-057",
+        "scene-01-word-058"
+      ],
+      "waveformSentence": 6
+    },
+    {
+      "code": "15",
+      "text": "Gone Wrong. Let's",
+      "estimatedStart": 26.74,
+      "duration": 0.91,
+      "words": [
+        "scene-01-word-059",
+        "scene-01-word-060",
+        "scene-01-word-061"
+      ],
+      "waveformSentence": 6
+    },
+    {
+      "code": "16",
+      "text": "talk about it!",
+      "estimatedStart": 27.65,
+      "duration": 0.91,
+      "words": [
+        "scene-01-word-062",
+        "scene-01-word-063",
+        "scene-01-word-064"
+      ],
+      "waveformSentence": 6
     }
   ]
 }

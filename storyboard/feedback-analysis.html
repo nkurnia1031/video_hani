@@ -107,17 +107,17 @@
 
     <header class="hero">
       <div>
-        <div class="eyebrow">Video feedback · 10 menit 40 detik · 1 Desember 2026</div>
+        <div class="eyebrow">Video feedback v2 · 5 menit 08 detik · 1 Desember 2026</div>
         <h1>Masukan, makna, dan langkah berikutnya.</h1>
         <p class="intro">Laporan ini memisahkan apa yang terdengar sebagai feedback, cara saya menafsirkannya, dan respons pada jalur implementasi. Review terbaru Anda dirangkum di bagian teratas.</p>
         <div class="actions">
-          <a class="button" href="feedback%20revisi.mp4">Buka video feedback ↗</a>
+          <a class="button" href="feedback%20revisi%20v2.mp4">Buka video feedback v2 ↗</a>
           <a class="button secondary" href="motion.html">Lihat demo storyboard ↗</a>
         </div>
       </div>
       <aside class="hero-side">
-        <strong>Scene 1 diperbarui · tiket #6</strong> <a href="exports/therapy-speak-gone-wrong-final.mp4" download>Unduh MP4 ekspor sebelumnya ↗</a><span>Render ulang seluruh video ditunda sesuai instruksi pengguna.</span>
-        <p>Rive menangani gerak organik; HyperFrames menangani kamera, caption, teks, transisi, dan audio.</p>
+        <strong>Satu project HyperFrames · Scene 1 diperbarui</strong> <a href="hyperframes/full-film-hyperframes-project.zip" download>Unduh project editable ↗</a><span>MP4 gabungan belum dirender sesuai instruksi.</span>
+        <p>Semua scene ada dalam satu timeline; Anda dapat membuka, mengedit, dan mengekspor project lokal.</p>
       </aside>
     </header>
 
@@ -125,9 +125,27 @@
       <span class="status-badge">REVIEW DITERIMA</span>
       <div>
         <h2 id="status-title">Arahan review dan motion grill sudah disetujui.</h2>
-        <p>Implementasi dicatat pada <a href="https://github.com/nkurnia1031/video_hani/issues/6">tiket #6</a>. Caption tetap ada dan diselaraskan manual per frasa.</p>
+        <p>Implementasi dicatat pada <a href="https://github.com/nkurnia1031/video_hani/issues/6">tiket #6</a>. Caption tampil kata demi kata tanpa bar kosong; timing frasa manual mengikuti waveform, tanpa Whisper atau model transkripsi lambat.</p>
       </div>
     </aside>
+
+    <section class="user-review" id="latest-feedback" aria-labelledby="latest-feedback-title">
+      <div class="user-review-head">
+        <div><div class="kicker">Pull terbaru · feedback revisi v2</div><h2 id="latest-feedback-title">Temuan yang diterjemahkan ke implementasi</h2></div>
+        <span class="review-pill">5:08 · VISUAL REVIEW</span>
+      </div>
+      <p class="review-intro">File v2 berdurasi 5:07,92. Saya memeriksa cuplikan layar sepanjang video: rekaman menampilkan review storyboard dan preview beberapa scene. Catatan tertulis Anda menjadi sumber keputusan untuk perubahan di bawah; saya tidak menjalankan ASR atau model transkripsi.</p>
+      <ol class="review-list">
+        <li><strong>Scene 1 · video fixed dan komentar</strong>Ganti dengan `video scene 1 fixed.mp4`; pertahankan seluruh rasio 16:9 di tengah kanvas 9:16, isi ruang atas/bawah dengan charcoal serasi, dan letakkan komentar pada ruang yang nyaman. Napas jelas termasuk pendek dan jeda kosong panjang dipotong dari audio/video.</li>
+        <li><strong>Wordings Scene 1</strong>Naya, Rani, dan Dito memakai kalimat yang Anda berikan. Teks Bagas tetap persis seperti sebelumnya: “gua ngerasa lg ‘toxic’ bgt.”</li>
+        <li><strong>Caption</strong>Tampilkan kata satu per satu di dalam kelompok frasa yang mengikuti waveform VO. Hilangkan bidang kosong/bar di belakang teks dan pertahankan outline/shadow tipis agar terbaca di footage.</li>
+        <li><strong>Scene 5 · fokus halaman</strong>Benahi fokus kamera agar saat VO membahas sisi kanan, kamera menampilkan halaman kanan; saat membahas sisi kiri, kamera kembali ke halaman kiri dan mempertahankan buku tetap terlihat.</li>
+        <li><strong>Scene 6C · timing</strong>Majukan kemunculan composition 6C dan cue checklist agar kartu sudah terlihat saat VO mulai, lalu centang masuk satu per satu.</li>
+        <li><strong>Satu project untuk Scene 1–7</strong>Susun tiap scene dalam satu timeline HyperFrames dengan komposisi dan aset tetap bisa diedit. Paket project dapat diunduh, dibuka, dan diekspor lokal; ekspor MP4 gabungan tetap ditunda.</li>
+        <li><strong>Kontrol unduhan</strong>Hilangkan tombol unduhan MP4 final dari halaman. File ekspor lama tetap tersimpan di repo tetapi tidak ditawarkan sebagai hasil yang sudah mencakup revisi ini.</li>
+      </ol>
+      <p class="review-hold"><strong>Interpretasi v2:</strong> Cuplikan visual memperlihatkan pengguna membandingkan preview storyboard, khususnya Scene 1, Scene 5, Scene 6, dan beberapa halaman catatan. Karena audio feedback tidak ditranskripsi, rincian verbalnya tidak saya kutip; saya mengikuti daftar koreksi tertulis Anda dan memakai video v2 sebagai referensi visual.</p>
+    </section>
 
     <section class="user-review" aria-labelledby="user-review-title">
       <div class="user-review-head">
@@ -145,7 +163,7 @@
         <li><strong>SFX buka buku dan transisi</strong>Tambahkan SFX saat buku dibuka dan variasi pada setiap pergantian komposisi yang punya gerak jelas, termasuk subscene; jaga agar tidak menutupi VO.</li>
         <li><strong>Footage dan caption Scene 1</strong>Gunakan video penuh 16:9 tanpa crop di tengah kanvas portrait. Isi ruang kosong atas/bawah dengan warna charcoal yang menyatu dengan latar footage; letakkan dua komentar di atas dan dua di bawah tanpa menutupi wajah. Pangkas napas yang jelas, termasuk napas pendek, dead air, serta jeda panjang; pertahankan jeda pendek tanpa napas bila membantu alur dan jaga semua kata/kalimat. Selaraskan caption manual per frasa; jangan gunakan Whisper, OpenCut, atau model transkripsi lambat.</li>
       </ol>
-      <p class="review-hold"><strong>Ruang lingkup tiket:</strong> keputusan di atas diterapkan pada sumber storyboard serta player HyperFrames/Rive. Semua napas yang jelas terdengar (termasuk yang pendek) dan diam panjang akan dipotong dari VO yang tersedia; jeda pendek tanpa napas tetap bila membuat alur natural. Caption disetel manual ke audio hasil trimming tanpa transkripsi model. Tautan MP4 saat ini menunjuk ke ekspor sebelumnya; render ulang semua scene ditunda.</p>
+      <p class="review-hold"><strong>Status implementasi:</strong> footage fixed Scene 1, wordings (Bagas tidak diubah), caption tanpa bar, koreksi fokus buku, dan timing 6C diterapkan. Semua scene tersedia dalam satu project HyperFrames editable. Tombol MP4 final dihapus dari halaman; render gabungan tetap ditunda.</p>
     </section>
 
     <section class="overview" aria-label="Ringkasan hasil baca">
@@ -158,7 +176,7 @@
     <section id="feedback">
       <header class="section-head">
         <div><div class="kicker">01 · Pembacaan feedback</div><h2>Yang saya tangkap</h2></div>
-        <p>Bagian ini merekam analisa sebelum review Anda. Arahan terbaru di atas mengesampingkan kesimpulan awal yang berbeda; kutipan Agy yang belum terverifikasi tetap ditandai sebagai fragmen.</p>
+        <p>Bagian ini merekam analisa awal dari feedback versi sebelumnya. Arahan tertulis serta video v2 di bagian atas menjadi acuan implementasi terbaru; kutipan Agy lama tetap ditandai sebagai fragmen yang belum diverifikasi.</p>
       </header>
 
       <div class="items">
@@ -265,23 +283,24 @@
         <article class="step"><h3>Ganti pembuka dengan footage</h3><p>Gunakan video Scene 1 dalam framing asli 16:9, tanpa crop. Padding atas dan bawah memakai warna charcoal dari latar footage; komentar dibagi di ruang atas/bawah dan wajah tetap terlihat.</p></article>
         <article class="step"><h3>Selaraskan caption dengan VO</h3><p>Pertahankan caption dan atur timing per frasa secara manual berdasarkan suara; tidak memakai Whisper, OpenCut, atau model transkripsi lambat.</p></article>
         <article class="step"><h3>Kamera dan audio</h3><p>Tambahkan kamera bertarget dengan hold di tiap beat yang disepakati, SFX buka buku, serta variasi SFX pada pergantian komposisi bergerak tanpa menutupi VO.</p></article>
-        <article class="step"><h3>Ekspor dan inspeksi</h3><p>Gabungkan seluruh scene menjadi satu MP4 portrait yang bisa diunduh. Periksa pose awal, puncak gerak, settle, keterbacaan caption, dan campuran audio pada hasil akhir sebelum demo live diperbarui.</p></article>
+        <article class="step"><h3>Project gabungan dan ekspor lokal</h3><p>Semua scene disusun dalam satu project HyperFrames editable. Unduh ZIP project untuk membuka, menyunting, dan mengekspor satu MP4 penuh secara lokal saat siap; render gabungan di sini tetap ditunda.</p></article>
       </div>
     </section>
 
     <section id="bahan">
       <header class="section-head">
         <div><div class="kicker">03 · Bahan yang masuk</div><h2>File baru dari pull</h2></div>
-        <p>File-file ini menjadi referensi untuk tindak lanjut. Tidak ada VO yang dipotong atau dipasang ulang pada tahap analisis.</p>
+        <p>Video v2 dan footage fixed menjadi referensi terbaru. Caption dan trimming Scene 1 kini sudah diselaraskan manual dari waveform tanpa model transkripsi.</p>
       </header>
       <div class="inventory">
         <article class="inventory-card">
           <h3>Video review dan referensi</h3>
           <ul>
-            <li><a href="feedback%20revisi.mp4">feedback revisi.mp4</a> — 10:40, 480 × 368, dengan audio.</li>
-            <li><a href="scenes/video%20scene%201.mp4">video scene 1.mp4</a> — 42,48 detik, 1280 × 720 (16:9); disetujui sebagai footage Scene 1 dan akan dipangkas pada napas/jeda panjang yang jelas.</li>
+            <li><a href="feedback%20revisi%20v2.mp4">feedback revisi v2.mp4</a> — 5:07,92, 480 × 368, dengan audio; diperiksa secara visual.</li>
+            <li><a href="scenes/video%20scene%201%20fixed.mp4">video scene 1 fixed.mp4</a> — 41,08 detik, 1280 × 720 (16:9); kini menjadi sumber player dan dipangkas berbasis waveform.</li>
+            <li><a href="scenes/video%20scene%201.mp4">video scene 1.mp4</a> — footage sebelumnya, dipertahankan sebagai arsip sumber.</li>
           </ul>
-          <p>Koreksi framing terbaru: video 16:9 dibiarkan utuh dan dipusatkan; ruang atas/bawah mengikuti warna latar footage. Komentar menempati ruang kosong tanpa menutup wajah. Trimming napas/dead-air dan jeda natural tetap seperti keputusan sebelumnya.</p>
+          <p>Koreksi framing terbaru: video 16:9 dibiarkan utuh dan dipusatkan; ruang atas/bawah mengikuti warna latar footage. Komentar menempati ruang nyaman tanpa menutup wajah. Napas jelas termasuk pendek serta hening panjang dipotong, sedangkan jeda natural dipertahankan.</p>
         </article>
         <article class="inventory-card">
           <h3>VO yang tersedia</h3>

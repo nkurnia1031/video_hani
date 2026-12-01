@@ -106,11 +106,11 @@ ASSETS = {
 
 SCENE1_COMMENT_SOURCES = [
     {
-        "id": "avoidant", "quote": "pengalaman gue pacaran sama orang avoidant sih",
-        "lines": ["pengalaman gue pacaran", "sama orang avoidant sih"], "sequence": 1,
+        "id": "avoidant", "quote": "wajar overthinking terus, namanya juga anxious. kalo banyak bingungnya, coba tanya avoidant.",
+        "lines": ["wajar overthinking terus,", "namanya juga anxious.", "kalo banyak bingungnya,", "coba tanya avoidant."], "sequence": 1,
         "alias": "Naya",
-        "platform": "Reddit · r/r4rindonesia", "url": "https://www.reddit.com/r/r4rindonesia/comments/1oi543a/dealing_with_avoidant_partner_with_possible_ptsd/",
-        "posted": "2025-10-28", "accessed": "2026-11-26", "kind": "ASLI",
+        "platform": "Teks dari pengguna", "url": "",
+        "posted": "Diberikan 2026-12-01", "accessed": "2026-12-01", "kind": "KATA-KATA PENGGUNA",
     },
     {
         "id": "toxic", "quote": "gua ngerasa lg “toxic” bgt.",
@@ -120,18 +120,18 @@ SCENE1_COMMENT_SOURCES = [
         "posted": "2021-05-08", "accessed": "2026-11-26", "kind": "ASLI",
     },
     {
-        "id": "depresi", "quote": "depresi dikira sedih dll",
-        "lines": ["depresi dikira sedih dll"], "sequence": 3,
+        "id": "depresi", "quote": "guys, gue sedih terus nih belakangan ini. fix depresi deh...",
+        "lines": ["guys, gue sedih terus nih", "belakangan ini. fix", "depresi deh..."], "sequence": 3,
         "alias": "Rani",
-        "platform": "Reddit · r/indonesiabebas", "url": "https://www.reddit.com/r/indonesiabebas/comments/1wje4q0/jangan_sepelekan_stress/",
-        "posted": "2026-09-18", "accessed": "2026-11-26", "kind": "ASLI",
+        "platform": "Teks dari pengguna", "url": "",
+        "posted": "Diberikan 2026-12-01", "accessed": "2026-12-01", "kind": "KATA-KATA PENGGUNA",
     },
     {
-        "id": "narcissistic", "quote": "Nggak sesuai ekspektasi dikit, langsung dibilang narcissistic.",
-        "lines": ["Nggak sesuai ekspektasi", "dikit, langsung dibilang", "narcissistic."], "sequence": 4,
+        "id": "narcissistic", "quote": "males banget ketemu atasan gue, narsistik dia orgnya.",
+        "lines": ["males banget ketemu atasan", "gue, narsistik dia orgnya."], "sequence": 4,
         "alias": "Dito",
-        "platform": "Tiruan · tidak berasal dari platform atau akun nyata", "url": "",
-        "posted": "Tiruan, ditulis 2026-11-26", "accessed": "2026-11-26", "kind": "TIRUAN (bukan komentar asli)",
+        "platform": "Teks dari pengguna", "url": "",
+        "posted": "Diberikan 2026-12-01", "accessed": "2026-12-01", "kind": "KATA-KATA PENGGUNA",
     },
 ]
 
@@ -318,7 +318,7 @@ SCENES[0].update({
     "screen": "Are we using psychology terms correctly?",
     "motion": "Satu scene berlanjut tanpa pemotongan keyframe: empat kartu komentar masuk bertahap—dua di area atas dan dua di bawah footage—mengikuti dialog ‘Dia avoidant!’ → ‘toxic’ → ‘depresi’ → ‘That's narcissistic!’. Framing video tetap utuh dan wajah tidak tertutup. Pertanyaan penutup dan caption berada di ruang bawah sebelum transisi menuju scene smartphone.",
     "assets": [],
-    "roles": ["Footage presenter berasal dari video yang diberikan pengguna dan dipertahankan dalam framing sumber 16:9. Padding diisi warna charcoal yang serasi dengan latar video.", "Empat kartu komentar memakai nama samaran Naya, Bagas, Rani, dan Dito; nama akun sumber, foto profil, serta logo platform tidak ditampilkan. Tiga komentar berlabel ASLI dengan tautan; komentar narcissistic berlabel TIRUAN (bukan komentar asli) pada audit sumber.", "Kartu komentar dan pertanyaan penutup tetap menjadi layer SVG editable. Tidak ada ilustrasi pengganti, pointer, atau bingkai presenter."],
+    "roles": ["Footage presenter berasal dari video tetap yang diberikan pengguna, dipertahankan utuh dalam framing sumber 16:9. Padding diisi warna charcoal yang serasi dengan latar video.", "Empat kartu memakai nama samaran Naya, Bagas, Rani, dan Dito. Naya, Rani, dan Dito memakai wording yang diberikan pengguna; wording Bagas tetap persis seperti sumber yang sudah ada.", "Kartu komentar dan pertanyaan penutup tetap menjadi layer SVG editable. Tidak ada ilustrasi pengganti, pointer, atau bingkai presenter."],
     "credits": [],
     "background": "Charcoal #20212A yang diselaraskan dengan latar footage 16:9. Kartu komentar Warm Cream dengan teks Black Cherry, Butter Yellow highlight, Cherry Red istilah keliru, dan Powder Blue aksen.",
     "frames": [
@@ -597,12 +597,17 @@ def draw_public_comment(root, comment, x, y, width=432, height=174):
     txt(group, x + 63, y + 38, comment["alias"].upper(), 15, PLUM, 700, letter=0.9)
     line(group, x + 22, y + 60, x + width - 22, y + 60, PEACH, 2)
     lines = comment["lines"]
-    first_y = y + (96 if len(lines) > 2 else 110 if len(lines) == 2 else 125)
-    line_step = 27 if len(lines) > 2 else 36
-    text_size = 20 if len(lines) > 2 else 23
+    if len(lines) > 3:
+        first_y, line_step, text_size = y + 81, 22, 18
+    elif len(lines) == 3:
+        first_y, line_step, text_size = y + 91, 24, 19
+    elif len(lines) == 2:
+        first_y, line_step, text_size = y + 110, 36, 23
+    else:
+        first_y, line_step, text_size = y + 125, 36, 23
     for index, line_text in enumerate(lines):
         txt(group, x + width / 2, first_y + index * line_step, line_text, text_size, ESPRESSO, 600, "middle")
-    delay = [3.0, 8.0, 13.0, 18.0][comment["sequence"] - 1]
+    delay = [3.4, 5.15, 7.35, 11.55][comment["sequence"] - 1]
     add(group, "animate", attributeName="opacity", values="0;1", begin=f"{delay}s", dur="0.25s", fill="freeze")
     return group
 
@@ -615,7 +620,7 @@ def build_scene_1(scene):
         "01",
     )
     root.find(tag("metadata")).text = (
-        "The complete user-provided Scene 1 footage retains its 16:9 aspect ratio and is centered on a portrait canvas without crop. "
+        "The fixed user-provided Scene 1 footage retains its 16:9 aspect ratio and is centered on a portrait canvas without crop. "
         "Charcoal padding matches the footage background. Four public-comment cards use pseudonyms and generic avatars; two sit above the footage and two below it. "
         "The closing question and phrase caption stay in the lower open space. Public quote sources and access dates are recorded outside this artwork in the storyboard source audit."
     )
@@ -636,8 +641,10 @@ def build_scene_1(scene):
     question = add(root, "g", id="closing-onscreen-question")
     rect(question, 106, 1520, 868, 72, CREAM, rx=22)
     txt(question, 540, 1567, "Are we using psychology terms correctly?", 27, PLUM, 700, "middle")
-    rect(root, 54, 1700, 972, 116, PLUM, rx=22, stroke=CREAM, sw=2)
-    txt(root, 540, 1768, "psychological terms everywhere?", 27, CREAM, 700, "middle")
+    caption = txt(root, 540, 1768, "psychological terms everywhere?", 27, CREAM, 700, "middle")
+    caption.set("stroke", PLUM)
+    caption.set("stroke-width", "2")
+    caption.set("paint-order", "stroke")
     return root
 
 
@@ -2401,12 +2408,12 @@ def make_website():
 </style>
 </head>
 <body><main class="shell">
-<header class="hero"><div><div class="eyebrow">Editable production board · Instagram portrait · 9:16 · 1080 × 1920</div><h1>Therapy Speak Gone Wrong</h1><p>Cherry Cola Editorial: identitas Black Cherry, label keliru Cherry Red, insight Butter Yellow, koreksi Muted Sage, dan bidang Powder Blue serta Warm Cream. Tujuh scene dan dua puluh keyframe tetap portrait 9:16; storyboard Word A4 portrait tersedia untuk diunduh. Headline memakai Space Grotesk, isi DM Sans, label teknis IBM Plex Mono. Naskah tetap menjadi sumber dialog dan VO.</p></div><div class="hero-actions"><a class="action primary" href="Storyboard_Therapy_Speak_Gone_Wrong.docx" download>Download Word · A4 portrait · 1 scene/page</a><a class="action" href="Cherry_Cola_Editorial_Style_Guide.pdf">Download style guide · PDF</a><a class="action" href="motion.html">Open motion studies · Scenes 2–7</a></div></header>
+<header class="hero"><div><div class="eyebrow">Editable production board · Instagram portrait · 9:16 · 1080 × 1920</div><h1>Therapy Speak Gone Wrong</h1><p>Cherry Cola Editorial: identitas Black Cherry, label keliru Cherry Red, insight Butter Yellow, koreksi Muted Sage, dan bidang Powder Blue serta Warm Cream. Tujuh scene disusun berurutan dalam satu project HyperFrames yang dapat diedit dan diekspor lokal. Scene 1 memakai video tetap dengan framing 16:9 utuh, komentar pilihan, dan caption kata demi kata yang diselaraskan manual ke waveform. Headline memakai Space Grotesk, isi DM Sans, label teknis IBM Plex Mono.</p></div><div class="hero-actions"><a class="action primary" href="Storyboard_Therapy_Speak_Gone_Wrong.docx" download>Download Word · A4 portrait · 1 scene/page</a><a class="action" href="Cherry_Cola_Editorial_Style_Guide.pdf">Download style guide · PDF</a><a class="action" href="motion.html">Open motion demo · Scenes 1–7</a><a class="action primary" href="hyperframes/full-film-hyperframes-project.zip" download>Download editable HyperFrames project · Scenes 1–7</a></div></header>
 <div class="style-strip"><strong>Cherry Cola Editorial</strong><span class="swatch"><i style="background:#351e2a"></i>Black Cherry</span><span class="swatch"><i style="background:#a83f55"></i>Cherry Red</span><span class="swatch"><i style="background:#f2d98d"></i>Butter Yellow</span><span class="swatch"><i style="background:#c7dce8"></i>Powder Blue</span><span class="swatch"><i style="background:#f8f3ea"></i>Warm Cream</span><span class="swatch"><i style="background:#a8b5a0"></i>Muted Sage</span><span>· Cherry Red untuk asumsi keliru/konflik · Muted Sage untuk koreksi/refleksi</span></div>
 <section class="safe-guide"><h2>UI-safe composition · short video</h2><p>Important text stays in x=65–1015, y=269–1248. The next 15% (y=1248–1536) may contain secondary illustration or props, without text or key messages. Keep the top 14% and bottom 20% background-only; reserve 6% on the sides. The 20% bottom reserve is this storyboard's layout choice; Meta's Reels ad guide recommends 35%, and organic UI can vary. <a href="../docs/research/short-video-portrait-safe-zones.md">Read platform-source research</a>.</p></section><section class="board" aria-label="Seven scene production board">
 ''' + "\n".join(rows) + '''
 </section>
-<section class="audit"><div><h2>Visual audit</h2><p>Seluruh frame memakai kanvas portrait 1080 × 1920. Cherry Red menandai asumsi keliru/konflik, Muted Sage menunjukkan koreksi/refleksi, dan Butter Yellow menandai insight. Scene 3 tetap tiga case mandiri. Scene 4 berurutan 4A, 4B, 4B2, 4C, 4D. Scene 5 dimulai dengan sampul buku lalu membuka empat prinsip. Scene 6 memisahkan tiga checklist menjadi tiga adegan penuh. Scene 7 memakai ulang hashtag Scene 2 sebelum mengungkap manusia dan headline. Caption VO kata demi kata mengikuti teks naskah sebagai simulasi timing, bukan transkrip rekaman. Contact sheet memperlihatkan dua puluh frame portrait.</p></div><div><h2>Editing &amp; attribution</h2><p>Buka atau unduh setiap SVG untuk mengedit layer vektor dan teks. Scene 5 menggunakan layer buku yang dirakit dari bentuk vektor; ilustrasi Storyset dikreditkan pada kartu scene terkait. Aset Storyset gratis dengan atribusi. <a href="https://github.com/google/fonts" target="_blank" rel="noreferrer">Google Fonts source and licenses</a>; sumber aset dicantumkan pada scene terkait.</p></div></section>
+<section class="audit"><div><h2>Visual audit</h2><p>Seluruh frame memakai kanvas portrait 1080 × 1920. Cherry Red menandai asumsi keliru/konflik, Muted Sage menunjukkan koreksi/refleksi, dan Butter Yellow menandai insight. Scene 3 tetap tiga case mandiri. Scene 4 berurutan 4A, 4B, 4B2, 4C, 4D. Scene 5 dimulai dengan sampul buku lalu membuka empat prinsip. Scene 6 memisahkan tiga checklist menjadi tiga adegan penuh. Scene 7 memakai ulang hashtag Scene 2 sebelum mengungkap manusia dan headline. Caption tampil kata demi kata dengan timing frasa yang diselaraskan manual ke waveform VO, tanpa ASR. Contact sheet memperlihatkan dua puluh frame portrait.</p></div><div><h2>Editing &amp; attribution</h2><p>Buka atau unduh setiap SVG untuk mengedit layer vektor dan teks. Scene 5 menggunakan layer buku yang dirakit dari bentuk vektor; ilustrasi Storyset dikreditkan pada kartu scene terkait. Aset Storyset gratis dengan atribusi. <a href="https://github.com/google/fonts" target="_blank" rel="noreferrer">Google Fonts source and licenses</a>; sumber aset dicantumkan pada scene terkait.</p></div></section>
 <footer class="footer">Semua frame scene memakai viewBox portrait 1080 × 1920, siap disusun sebagai video Instagram Reels 9:16. Scene 1 mempertahankan footage pengguna dalam framing asli 16:9, tanpa crop, dengan padding charcoal dan komentar di ruang atas/bawah. Gerak karakter Scene 06B memakai keyframe PNG generatif berdasarkan karakter Storyset yang dikreditkan; latar dan properti tetap layer terpisah.</footer>
 </main></body></html>'''
     output = ROOT / "index.html"

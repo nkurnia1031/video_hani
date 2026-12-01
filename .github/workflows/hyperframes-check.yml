@@ -55,12 +55,20 @@ jobs:
           - scene: 07
             project: storyboard/hyperframes/scene-07
             snapshots: "0,1.5,4.5,5.8,6.2,9.5"
+          - scene: full-film
+            project: storyboard/hyperframes/full-film
+            snapshots: "0,3.4,20,29.5,44,64.5,80,115.8,130,156.8,180,217,230,255.5,265,270.5"
     defaults:
       run:
         working-directory: ${{ matrix.project }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+
+      - name: Assemble the combined editable project
+        if: matrix.scene == 'full-film'
+        working-directory: ${{ github.workspace }}
+        run: python3 storyboard/build_full_film.py
 
       - name: Set up Node.js
         uses: actions/setup-node@v4

@@ -130,16 +130,16 @@
       </g>
     </svg>
     <g id="stigma-warning-post" data-motion="post-expands-into-notifications">
-      <rect x="68" y="282" width="944" height="224" fill="#A83F55" rx="26" />
-      <rect x="84" y="298" width="912" height="192" fill="#A83F55" rx="20" />
-      <text x="112" y="334" fill="#F8F3EA" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.2">
+      <rect x="68" y="282" width="944" height="224" fill="#351E2A" rx="26" />
+      <rect x="84" y="298" width="912" height="192" fill="#351E2A" rx="20" />
+      <text x="112" y="334" fill="#C7DCE8" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="700" text-anchor="start" letter-spacing="1.2">
         <tspan x="112" dy="0">POSTINGAN</tspan>
       </text>
       <circle cx="962" cy="321" r="7" fill="#A83F55" />
       <text x="112" y="391" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0">
         <tspan x="112" dy="0">Hati-hati sama Dina, dia narsistik</tspan>
       </text>
-      <text x="112" y="455" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0">
+      <text x="112" y="455" fill="#C7DCE8" font-family="DM Sans, sans-serif" font-size="18" font-weight="600" text-anchor="start" letter-spacing="0">
         <tspan x="112" dy="0">Biar yang lain aman.</tspan>
       </text>
     </g>

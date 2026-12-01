@@ -98,11 +98,11 @@
       </g>
     </svg>
     <g id="final-onscreen-text">
-      <rect x="540" y="1082" width="472" height="126" fill="#A8B5A0" rx="24" />
-      <text x="776" y="1133" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="0">
+      <rect x="540" y="1082" width="472" height="126" fill="#351E2A" rx="24" />
+      <text x="776" y="1133" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="0">
         <tspan x="776" dy="0">Don't reduce people</tspan>
       </text>
-      <text x="776" y="1168" fill="#351E2A" font-family="DM Sans, sans-serif" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="0">
+      <text x="776" y="1168" fill="#F8F3EA" font-family="DM Sans, sans-serif" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="0">
         <tspan x="776" dy="0">to labels.</tspan>
       </text>
     </g>

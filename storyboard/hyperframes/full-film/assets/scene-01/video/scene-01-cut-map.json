@@ -1,0 +1,163 @@
+{
+  "source": "scene-01-source-fixed.mp4",
+  "source_duration_seconds": 41.08,
+  "output": "scene-01-trimmed.mp4",
+  "method": "Manual silence edits guided by FFmpeg silencedetect at -35 dBFS for gaps >= 0.35 s. Leading and trailing dead air removed. Internal gaps retain up to 0.08 s around each cut, avoiding breath/dead-air stretches without transcription or word edits. Video cuts are frame-aligned at 25 fps.",
+  "silence_gaps_removed": [
+    {
+      "start": 3.63817,
+      "end": 4.06077
+    },
+    {
+      "start": 4.84692,
+      "end": 5.36854
+    },
+    {
+      "start": 5.74065,
+      "end": 6.09952
+    },
+    {
+      "start": 8.88008,
+      "end": 9.34942
+    },
+    {
+      "start": 10.2932,
+      "end": 10.7257
+    },
+    {
+      "start": 10.8719,
+      "end": 11.3457
+    },
+    {
+      "start": 12.2707,
+      "end": 12.899
+    },
+    {
+      "start": 15.626,
+      "end": 16.153
+    },
+    {
+      "start": 17.4649,
+      "end": 17.8879
+    },
+    {
+      "start": 19.1731,
+      "end": 19.7707
+    },
+    {
+      "start": 22.9746,
+      "end": 23.5015
+    },
+    {
+      "start": 24.2582,
+      "end": 24.7785
+    },
+    {
+      "start": 25.9154,
+      "end": 26.6745
+    },
+    {
+      "start": 33.3172,
+      "end": 34.0372
+    }
+  ],
+  "kept_segments": [
+    {
+      "start": 2.88,
+      "end": 3.68,
+      "start_frame": 72,
+      "end_frame": 92
+    },
+    {
+      "start": 4.04,
+      "end": 4.88,
+      "start_frame": 101,
+      "end_frame": 122
+    },
+    {
+      "start": 5.32,
+      "end": 5.8,
+      "start_frame": 133,
+      "end_frame": 145
+    },
+    {
+      "start": 6.04,
+      "end": 8.92,
+      "start_frame": 151,
+      "end_frame": 223
+    },
+    {
+      "start": 9.32,
+      "end": 10.32,
+      "start_frame": 233,
+      "end_frame": 258
+    },
+    {
+      "start": 10.68,
+      "end": 10.92,
+      "start_frame": 267,
+      "end_frame": 273
+    },
+    {
+      "start": 11.32,
+      "end": 12.32,
+      "start_frame": 283,
+      "end_frame": 308
+    },
+    {
+      "start": 12.84,
+      "end": 15.68,
+      "start_frame": 321,
+      "end_frame": 392
+    },
+    {
+      "start": 16.12,
+      "end": 17.52,
+      "start_frame": 403,
+      "end_frame": 438
+    },
+    {
+      "start": 17.84,
+      "end": 19.2,
+      "start_frame": 446,
+      "end_frame": 480
+    },
+    {
+      "start": 19.72,
+      "end": 23.0,
+      "start_frame": 493,
+      "end_frame": 575
+    },
+    {
+      "start": 23.48,
+      "end": 24.28,
+      "start_frame": 587,
+      "end_frame": 607
+    },
+    {
+      "start": 24.72,
+      "end": 25.96,
+      "start_frame": 618,
+      "end_frame": 649
+    },
+    {
+      "start": 26.64,
+      "end": 33.36,
+      "start_frame": 666,
+      "end_frame": 834
+    },
+    {
+      "start": 34.0,
+      "end": 37.72,
+      "start_frame": 850,
+      "end_frame": 943
+    }
+  ],
+  "output_duration_seconds": 28.6,
+  "video": {
+    "codec_name": "h264",
+    "width": 1280,
+    "height": 720,
+    "r_frame_rate": "25/1"
+  }
+}
