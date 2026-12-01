@@ -87,6 +87,7 @@ jobs:
         run: npx --yes hyperframes@0.9.106 check --json
 
       - name: Capture motion samples in Chromium
+        if: ${{ always() && !cancelled() }}
         run: npx --yes hyperframes@0.9.106 snapshot --at ${{ matrix.snapshots }}
 
       - name: Upload browser audit report
