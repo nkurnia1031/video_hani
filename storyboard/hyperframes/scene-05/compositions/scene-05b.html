@@ -167,11 +167,15 @@ function scaleTimelineChildren(timeline,factor){
 }
 scaleTimelineChildren(tl,1.41863077);
 [
-  ['scene-5.8s',0.671],['scene-6.2s',1.071],['scene-14s',8.871],
-  ['scene-25s',19.871],['scene-38s',32.871],['scene-60.2s',55.077],
+  ['scene-5.8s',0.671],['scene-6.2s',1.071],['scene-14s',8.871],['scene-16.793s',11.664],
+  ['scene-23.511s',18.382],['scene-25s',19.871],['scene-38s',32.871],['scene-60.2s',55.077],
 ].forEach(([label,at])=>tl.call(()=>{
   const cameraNode=document.querySelector('#scene05b-art-camera');
-  console.warn(`[DEBUG-bookcam] ${label} focus=${camera.focusX} scale=${camera.scale} transform=${cameraNode?.getAttribute('transform')}`);
+  const bookNode=document.querySelector('#open-ethics-book');
+  const cardNode=document.querySelector('#scene05-article-card-09');
+  const matrix=cameraNode?.getScreenCTM();
+  const rect=cardNode?.getBoundingClientRect();
+  console.warn(`[DEBUG-bookcam] ${label} focus=${camera.focusX} scale=${camera.scale} transform=${cameraNode?.getAttribute('transform')} screenCTM=${matrix?.a},${matrix?.b},${matrix?.c},${matrix?.d},${matrix?.e},${matrix?.f} cardRect=${rect?.left},${rect?.top},${rect?.width},${rect?.height} bookTransform=${bookNode?.getAttribute('transform')}`);
 },null,at));
 window.__timelines['scene-05b']=tl;
 </script>
