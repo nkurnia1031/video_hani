@@ -314,13 +314,13 @@ SCENES = [
 
 # Revised visual scope from the attached script. Dialogue and voice-over stay verbatim.
 SCENES[0].update({
-    "visual": "Satu komposisi utuh berlatar plum menampilkan perempuan dari grup Character pada ilustrasi People Creating Robot · Rafiki, diisolasi sebagai close-up setengah badan di tengah. Robot, latar, panel, dan properti luar dihilangkan. Empat kartu komentar publik tampil bergantian di sisi kiri dan kanan dengan nama samaran serta avatar generik.",
+    "visual": "Footage pengguna dalam framing sumber 16:9 ditampilkan utuh di tengah kanvas portrait tanpa crop. Area kosong atas/bawah mengikuti warna charcoal latar footage; empat kartu komentar pseudonim masuk di area tersebut tanpa menutupi wajah.",
     "screen": "Are we using psychology terms correctly?",
-    "motion": "Satu scene berlanjut tanpa pemotongan keyframe: empat screenshot komentar publik masuk berurutan di kedua sisi presenter, mengikuti dialog ‘Dia avoidant!’ → ‘toxic’ → ‘depresi’ → ‘That's narcissistic!’. Presenter tetap stabil tanpa pointer atau frame. Nama pada kartu adalah pseudonim; avatar tetap generik dan tidak ada logo aplikasi. Pertanyaan penutup muncul sebelum transisi menuju scene smartphone. Kutipan dan tanggal akses tercatat pada audit sumber Scene 1.",
-    "assets": ["presenter"],
-    "roles": ["People Creating Robot · Rafiki: hanya objek perempuan dari grup Character dipakai. Robot, panel, dan latar sumber tidak dimasukkan. Crop menampilkan setengah badan; warna pakaian diselaraskan dengan palet tanpa merusak sambungan bentuk. Tablet kecil tetap di tangannya agar pose sumber tersambung alami.", "Empat kartu komentar memakai potongan publik. Kartu memakai nama samaran Naya, Bagas, Rani, dan Dito; nama akun sumber, foto profil, serta logo platform tidak ditampilkan. Tiga komentar berlabel ASLI dengan tautan; komentar narcissistic diberi label TIRUAN (bukan komentar asli) pada audit sumber.", "Presenter, empat kartu komentar, dan pertanyaan penutup adalah grup SVG editable. Tidak ada pointer atau bingkai presenter."],
-    "credits": ["presenter"],
-    "background": "Black Cherry #351E2A polos. Outfit presenter memakai Warm Cream; kartu komentar Warm Cream dengan teks Black Cherry, Butter Yellow highlight, Cherry Red istilah keliru, dan Powder Blue aksen.",
+    "motion": "Satu scene berlanjut tanpa pemotongan keyframe: empat kartu komentar masuk bertahap—dua di area atas dan dua di bawah footage—mengikuti dialog ‘Dia avoidant!’ → ‘toxic’ → ‘depresi’ → ‘That's narcissistic!’. Framing video tetap utuh dan wajah tidak tertutup. Pertanyaan penutup dan caption berada di ruang bawah sebelum transisi menuju scene smartphone.",
+    "assets": [],
+    "roles": ["Footage presenter berasal dari video yang diberikan pengguna dan dipertahankan dalam framing sumber 16:9. Padding diisi warna charcoal yang serasi dengan latar video.", "Empat kartu komentar memakai nama samaran Naya, Bagas, Rani, dan Dito; nama akun sumber, foto profil, serta logo platform tidak ditampilkan. Tiga komentar berlabel ASLI dengan tautan; komentar narcissistic berlabel TIRUAN (bukan komentar asli) pada audit sumber.", "Kartu komentar dan pertanyaan penutup tetap menjadi layer SVG editable. Tidak ada ilustrasi pengganti, pointer, atau bingkai presenter."],
+    "credits": [],
+    "background": "Charcoal #20212A yang diselaraskan dengan latar footage 16:9. Kartu komentar Warm Cream dengan teks Black Cherry, Butter Yellow highlight, Cherry Red istilah keliru, dan Powder Blue aksen.",
     "frames": [
         {"code": "01", "slug": "01-the-hook", "title": "The Hook · One Continuous Scene", "time": "00:00–00:30"},
     ],
@@ -610,34 +610,34 @@ def draw_public_comment(root, comment, x, y, width=432, height=174):
 def build_scene_1(scene):
     root = portrait_frame(
         "Scene 1 · The Hook",
-        "One continuous plum-background scene. The woman from the Character object in People Creating Robot · Rafiki is isolated in a centered half-body crop; its robot, props, panels, and background are omitted. Four public-comment cards with pseudonyms appear at the sides.",
-        PLUM,
+        "Complete user-provided 16:9 speaker footage centered without crop. Charcoal padding matches the footage background; two pseudonymous comment cards appear above and two below without covering the speaker's face.",
+        "#20212A",
         "01",
     )
     root.find(tag("metadata")).text = (
-        "Scene 1 is one continuous editable composition. Presenter: the Character object from People Creating Robot · Rafiki (Storyset, free with attribution). "
-        "The half-body crop and outfit recolor preserve the source character's recognizable design and pose. All other source objects are omitted. "
-        "There is no presenter frame or pointer; comment cards use pseudonyms and generic avatars. "
-        "Important text stays inside x=65–1015 and y=269–1248. The top 14% and bottom 20% are background-only; y=1248–1536 may contain secondary non-text illustration only. "
-        "Public quote sources, access dates, and Storyset attribution are recorded outside this artwork in the storyboard source audit."
+        "The complete user-provided Scene 1 footage retains its 16:9 aspect ratio and is centered on a portrait canvas without crop. "
+        "Charcoal padding matches the footage background. Four public-comment cards use pseudonyms and generic avatars; two sit above the footage and two below it. "
+        "The closing question and phrase caption stay in the lower open space. Public quote sources and access dates are recorded outside this artwork in the storyboard source audit."
     )
-    embed_asset(
-        root, "presenter", 260, 390, 560, 500,
-        include_ids=("Character",),
-        view_box="285 130 190 170",
-        color_map={"#407BFF": CREAM},
-        drawable_omit_indices={"Character": (4, 5, 6, 7, 8, 9)},
-    )
+    still = SCENES_DIR / "scene-01-video-still.jpg"
+    still_data = "data:image/jpeg;base64," + base64.b64encode(still.read_bytes()).decode("ascii")
+    add(root, "image", href=still_data, x=0, y=656.25, width=1080, height=607.5,
+        preserveAspectRatio="xMidYMid meet", aria_label="Complete 16:9 Scene 1 video frame")
 
-    positions = [(65, 300, 405), (625, 350, 390), (70, 850, 390), (620, 865, 395)]
-    for comment, (x, y, width) in zip(SCENE1_COMMENT_SOURCES, positions):
-        draw_public_comment(root, comment, x, y, width=width, height=170)
+    positions = [(65, 257, 395, -2.4), (619, 272, 380, 1.8), (71, 1310, 380, 2.1), (607, 1310, 385, -1.7)]
+    for comment, (x, y, width, angle) in zip(SCENE1_COMMENT_SOURCES, positions):
+        group = draw_public_comment(root, comment, x, y, width=width, height=166)
+        group.set("opacity", "1")
+        for child in list(group):
+            if child.tag.rsplit("}", 1)[-1] == "animate":
+                group.remove(child)
+        group.set("transform", f"rotate({angle} {x + width / 2} {y + 83})")
 
-    question = add(root, "g", id="closing-onscreen-question", data_motion="appears-before-phone-zoom")
-    question.set("opacity", "0")
-    rect(question, 106, 1090, 868, 72, CREAM, rx=22)
-    txt(question, 540, 1137, "Are we using psychology terms correctly?", 27, PLUM, 700, "middle")
-    add(question, "animate", attributeName="opacity", values="0;1", begin="22.5s", dur="0.6s", fill="freeze")
+    question = add(root, "g", id="closing-onscreen-question")
+    rect(question, 106, 1520, 868, 72, CREAM, rx=22)
+    txt(question, 540, 1567, "Are we using psychology terms correctly?", 27, PLUM, 700, "middle")
+    rect(root, 54, 1700, 972, 116, PLUM, rx=22, stroke=CREAM, sw=2)
+    txt(root, 540, 1768, "psychological terms everywhere?", 27, CREAM, 700, "middle")
     return root
 
 
@@ -2108,7 +2108,7 @@ def make_docx(contact):
     r = heading.add_run("AUDIT VISUAL")
     set_run(r, 14, INK, True)
     audit = [
-        "Scene 1 memakai objek Character dari People Creating Robot · Rafiki dalam crop setengah badan di tengah. Robot, dekorasi, panel, dan latar dihilangkan; tablet kecil yang menjadi bagian pose perempuan dipertahankan. Tidak ada pointer atau bingkai presenter. Kartu komentar memakai nama samaran Naya, Bagas, Rani, dan Dito; tiga kutipan bersumber publik dan satu bertanda tiruan.",
+        "Scene 1 memakai seluruh video pengguna dengan framing sumber 16:9, diletakkan utuh di tengah kanvas portrait tanpa crop. Padding charcoal mengikuti warna latar footage. Empat kartu komentar memakai nama samaran Naya, Bagas, Rani, dan Dito; dua berada di area atas dan dua di bawah tanpa menutupi wajah. Tiga kutipan bersumber publik dan satu bertanda tiruan.",
         "Scene 2B berupa word cloud 56 hashtag: enam istilah naskah dan lima puluh pemicu, dengan rotasi acak, tumpang tindih, dan tiga hero term. Istilah utama memakai Space Grotesk, tag menengah DM Sans, dan tag kecil IBM Plex Mono.",
         "Scene 3 memisahkan case avoidant, depresi, dan gaslighting. Label Cherry Red muncul lebih dulu; koreksi Muted Sage dikelompokkan terpisah untuk animasi saat VO mengatakan ‘Padahal...’. Ketiga case memakai latar Powder Blue dan kartu Warm Cream.",
         "Scene 4 memakai urutan 4A, 4B, 4B2, 4C, 4D; VO tetap naskah. 4A memakai Raka sendiri; 4B dan 4B2 menampilkan Raka bersama Dina; 4C hanya Raka saat membuat post; 4D hanya Dina. Objek genggam Raka dihilangkan dari semua frame Scene 4. Dialog 4B tetap berupa dua kutipan tanpa panah. Di 4C post peringatan menyebar sebagai notifikasi grup; 4D berakhir dengan teks ‘Don't reduce people to labels.’ Tidak ada objek domino.",
@@ -2135,10 +2135,8 @@ def make_docx(contact):
         set_run(r, 8, ESPRESSO, True)
     p = doc.add_paragraph()
     p.paragraph_format.space_before = Pt(4)
-    r = p.add_run("Objek Character dari People Creating Robot · Rafiki dipakai dengan atribusi Storyset. Crop dan recolor pakaian menjaga pose, siluet, anatomi, dan sambungan bentuk karakter. Tablet yang terhubung dengan pose tangan dipertahankan. Caveat, Space Grotesk, DM Sans, dan IBM Plex Mono memakai SIL Open Font License 1.1; file font dan lisensi disertakan dalam source bundle. Aset Storyset gratis dengan atribusi; tautan sumber per ilustrasi dicantumkan pada scene terkait. Periksa ketentuan Storyset sebelum penggunaan final.")
+    r = p.add_run("Scene 1 memakai footage pengguna dalam framing 16:9 utuh. Aset Storyset pada scene ilustrasi lain dicantumkan dengan atribusi di halaman terkait. Caveat, Space Grotesk, DM Sans, dan IBM Plex Mono memakai SIL Open Font License 1.1; file font dan lisensi disertakan dalam source bundle. Periksa ketentuan Storyset sebelum penggunaan final.")
     set_run(r, 9, MUTED)
-    add_hyperlink(p, "People Creating Robot · Rafiki", "https://storyset.com/illustration/people-creating-robot/rafiki")
-    p.add_run("  ·  ")
     add_hyperlink(p, "Caveat · SIL OFL", "https://github.com/google/fonts/blob/main/ofl/caveat/OFL.txt")
     p.add_run("  ·  ")
     add_hyperlink(p, "Space Grotesk", "https://github.com/google/fonts/tree/main/ofl/spacegrotesk")
@@ -2409,7 +2407,7 @@ def make_website():
 ''' + "\n".join(rows) + '''
 </section>
 <section class="audit"><div><h2>Visual audit</h2><p>Seluruh frame memakai kanvas portrait 1080 × 1920. Cherry Red menandai asumsi keliru/konflik, Muted Sage menunjukkan koreksi/refleksi, dan Butter Yellow menandai insight. Scene 3 tetap tiga case mandiri. Scene 4 berurutan 4A, 4B, 4B2, 4C, 4D. Scene 5 dimulai dengan sampul buku lalu membuka empat prinsip. Scene 6 memisahkan tiga checklist menjadi tiga adegan penuh. Scene 7 memakai ulang hashtag Scene 2 sebelum mengungkap manusia dan headline. Caption VO kata demi kata mengikuti teks naskah sebagai simulasi timing, bukan transkrip rekaman. Contact sheet memperlihatkan dua puluh frame portrait.</p></div><div><h2>Editing &amp; attribution</h2><p>Buka atau unduh setiap SVG untuk mengedit layer vektor dan teks. Scene 5 menggunakan layer buku yang dirakit dari bentuk vektor; ilustrasi Storyset dikreditkan pada kartu scene terkait. Aset Storyset gratis dengan atribusi. <a href="https://github.com/google/fonts" target="_blank" rel="noreferrer">Google Fonts source and licenses</a>; sumber aset dicantumkan pada scene terkait.</p></div></section>
-<footer class="footer">Semua SVG scene menggunakan viewBox portrait 1080 × 1920, siap disusun sebagai video Instagram Reels 9:16. Scene 1 memakai objek Character dari ilustrasi Storyset yang dikreditkan, tanpa robot, properti luar, pointer, atau bingkai presenter. Tablet kecil yang menyatu dengan pose sumber dipertahankan. Gerak karakter Scene 06B memakai keyframe PNG generatif berdasarkan karakter Storyset yang dikreditkan; latar dan properti tetap layer terpisah.</footer>
+<footer class="footer">Semua frame scene memakai viewBox portrait 1080 × 1920, siap disusun sebagai video Instagram Reels 9:16. Scene 1 mempertahankan footage pengguna dalam framing asli 16:9, tanpa crop, dengan padding charcoal dan komentar di ruang atas/bawah. Gerak karakter Scene 06B memakai keyframe PNG generatif berdasarkan karakter Storyset yang dikreditkan; latar dan properti tetap layer terpisah.</footer>
 </main></body></html>'''
     output = ROOT / "index.html"
     output.write_text(html, encoding="utf-8")

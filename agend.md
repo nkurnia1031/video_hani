@@ -147,3 +147,13 @@
 - **Tautan unduh:** Halaman storyboard, motion demo, dan analisis feedback mengarah ke `storyboard/exports/therapy-speak-gone-wrong-final.mp4`.
 - **Validasi:** MP4 akhir H.264/AAC, portrait 720×1280, 30 fps, durasi wadah 271,300 detik (audio 271,276 detik). Sumber capture 360×640 lalu di-upscale ke 720×1280. HyperFrames check Scene 5 lulus dengan 0 error; tersisa peringatan non-blocking untuk safe zone teks, tween kamera, dan tempo caption/hold. Sample frame Scene 5 diperiksa pada awal pan, fokus halaman, dan settle akhir.
 - **Deploy dan tautan:** Commit `45d7e23` sudah di-push ke `main`; GitHub Pages deploy sukses. Demo, halaman analisis, dan MP4 final merespons HTTP 200. Issue #6 diberi komentar hasil implementasi; GitHub browser-check tujuh scene masih berjalan saat pencatatan.
+
+## Koreksi framing Scene 1 — render gabungan ditunda
+
+- **Request:** Pertahankan video Scene 1 dalam framing sumber 16:9 (tanpa crop), isi ruang atas/bawah dengan warna yang menyatu dengan latar footage, dan tempatkan komentar pada area yang nyaman. Pengguna meminta agar render seluruh video ditunda.
+- **Rangkaian skill Ask Matt:** Ask Matt → grill-with-docs (grilling + domain-modeling) → storyboard-motion-camera → HyperFrames + media-use/operations.
+- **Keputusan grill internal sesuai arahan tanpa pertanyaan:** Latar padding charcoal `#20212A` dipilih setelah memeriksa footage. Video tetap utuh, dipusatkan pada kanvas portrait, tanpa zoom yang memotong bingkai sumber. Dua komentar ditempatkan di area atas dan dua di bawah; pertanyaan penutup dan caption tetap di area bawah. Trimming napas/jeda yang sudah disepakati tetap dipertahankan.
+- **Perubahan lokal:** Aset Scene 1 dibuat ulang pada rasio asli 1280×720 dengan potongan audio/video yang sama. Player, frame SVG/PNG, contact sheet, Word storyboard, README, dan analisis feedback diperbarui. Caption tetap ada dan muncul serentak per frasa. Bagian penutup Scene 1 dipisah menjadi tiga beat yang berbeda (pertanyaan, judul acara, ajakan) dengan timing manual yang mendekati VO.
+- **Render:** Render ulang gabungan Scene 1–7 ditunda sesuai instruksi pengguna. Tautan MP4 demo masih menunjuk ke ekspor sebelumnya dan diberi label demikian; file tersebut belum memuat koreksi framing terbaru.
+- **Pemeriksaan visual:** Snapshot Scene 1 pada 2,5; 8; 13,2; 18; 24; 25,5; 27,5; 28; dan 29 detik menunjukkan footage utuh, padding charcoal, komentar bertahap di ruang atas/bawah, caption frasa terpisah, dan wajah tetap terlihat. File source 1280×720, 25 fps; player mempertahankan durasi trim 29,196 detik.
+- **Status:** Perubahan demo Scene 1 selesai secara lokal. Render akhir gabungan tetap ditunda sampai diminta.

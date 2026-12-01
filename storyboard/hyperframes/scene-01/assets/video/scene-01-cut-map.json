@@ -183,5 +183,10 @@
     ]
   ],
   "method": "Remove leading/trailing silence and low-level breath/silence ranges detected below -38 dB for >=120 ms. Keep 120 ms at the start of internal pauses and 20 ms before the next onset; preserve short natural quiet pauses at that reduced length. Video and audio cuts share identical segment boundaries.",
-  "edited_duration_s": 29.196
+  "edited_duration_s": 29.196,
+  "output_framing": "Keep the complete 16:9 source frame centered in the portrait composition; do not crop.",
+  "output_dimensions_px": [
+    1280,
+    720
+  ]
 }
