@@ -646,21 +646,21 @@ const tl=gsap.timeline({paused:true});
 const camera={scale:1.025,x:0,y:18};
 const updateCamera=()=>{const cx=540,cy=760;document.querySelector('#art-camera').setAttribute('transform',`translate(${cx*(1-camera.scale)+camera.x} ${cy*(1-camera.scale)+camera.y}) scale(${camera.scale})`);};
 updateCamera();
-tl.fromTo('#art-camera',{opacity:0},{opacity:1,duration:.25,ease:'power1.out'},0)
-  .to(camera,{scale:1,x:0,y:0,duration:.7,ease:'power3.out',onUpdate:updateCamera},.05)
-  .fromTo('#entry-wipe',{attr:{width:1080}},{attr:{width:0},duration:.56,ease:'power3.inOut'},0);
+tl.fromTo('#art-camera',{opacity:0},{opacity:1,duration:.22,ease:'power1.out'},0)
+  .to(camera,{scale:1,x:0,y:0,duration:.55,ease:'power3.out',onUpdate:updateCamera},.04)
+  .fromTo('#entry-wipe',{attr:{width:1080}},{attr:{width:0},duration:.42,ease:'power3.inOut'},0);
 const tags=Array.from(document.querySelectorAll('[id^=word-cloud-tag-]'));
-          tl.to(tags,{opacity:0,scale:.72,rotation:0,transformOrigin:'50% 50%',duration:.78,ease:'power3.in',stagger:{each:.045,from:'center'}},1.35)
-            .fromTo('#people-reveal-layer',{opacity:0,scale:.78,transformOrigin:'50% 50%'},{opacity:1,scale:1,duration:1.05,ease:'power3.out'},3.85)
-            .to(camera,{scale:1.065,x:0,y:-34,duration:1.15,ease:'power2.inOut',onUpdate:updateCamera},4.3)
-            .to(camera,{scale:1,x:0,y:0,duration:1.1,ease:'power2.inOut',onUpdate:updateCamera},5.4);
+          tl.to(tags,{opacity:0,scale:.45,rotation:0,transformOrigin:'50% 50%',duration:.48,ease:'power3.in',stagger:{each:.028,from:'center'}},1.35)
+            .fromTo('#people-reveal-layer',{opacity:0,scale:.72,y:28,transformOrigin:'50% 50%'},{opacity:1,scale:1,y:0,duration:.68,ease:'back.out(1.5)'},3.75)
+            .to(camera,{scale:1.085,x:0,y:-38,duration:.85,ease:'power2.out',onUpdate:updateCamera},4.2)
+            .to(camera,{scale:1,x:0,y:0,duration:.95,ease:'power2.inOut',onUpdate:updateCamera},5.35);
 
-tl.to(['#scene-speaker-arm-upper','#scene-speaker-arm-forearm','#scene-speaker-arm-hand'],{rotation:4.8,svgOrigin:'145 168',duration:.42,ease:'back.out(1.12)'},4.22)
-  .to(['#scene-speaker-arm-upper','#scene-speaker-arm-forearm','#scene-speaker-arm-hand'],{rotation:0,svgOrigin:'145 168',duration:.56,ease:'power2.out'},4.64)
-  .to('#scene-speaker-head-rig',{rotation:1.1,svgOrigin:'132 159',duration:.62,ease:'sine.inOut'},4.3)
-  .to('#scene-speaker-head-rig',{rotation:0,svgOrigin:'132 159',duration:.6,ease:'power2.out'},4.92)
-  .to('#ssocial-freepik--character-2--inject-2',{rotation:-.55,transformOrigin:'50% 92%',transformBox:'fill-box',duration:.7,ease:'sine.inOut',yoyo:true,repeat:1},4.42)
-  .to('#ssocial-freepik--character-3--inject-2',{rotation:.45,transformOrigin:'50% 92%',transformBox:'fill-box',duration:.72,ease:'sine.inOut',yoyo:true,repeat:1},4.58);
+tl.to(['#scene-speaker-arm-upper','#scene-speaker-arm-forearm','#scene-speaker-arm-hand'],{rotation:10,svgOrigin:'145 168',duration:.36,ease:'back.out(1.4)'},4.15)
+  .to(['#scene-speaker-arm-upper','#scene-speaker-arm-forearm','#scene-speaker-arm-hand'],{rotation:0,svgOrigin:'145 168',duration:.48,ease:'power2.out'},4.64)
+  .to('#scene-speaker-head-rig',{rotation:2.2,svgOrigin:'132 159',duration:.52,ease:'sine.inOut'},4.25)
+  .to('#scene-speaker-head-rig',{rotation:0,svgOrigin:'132 159',duration:.52,ease:'power2.out'},4.92)
+  .to('#ssocial-freepik--character-2--inject-2',{rotation:-1.8,transformOrigin:'50% 92%',transformBox:'fill-box',duration:.65,ease:'sine.inOut',yoyo:true,repeat:1},4.38)
+  .to('#ssocial-freepik--character-3--inject-2',{rotation:1.6,transformOrigin:'50% 92%',transformBox:'fill-box',duration:.68,ease:'sine.inOut',yoyo:true,repeat:1},4.52);
 function scaleTimelineChildren(timeline,factor){
   timeline.getChildren(false,true,false).forEach(animation=>{
     animation.startTime(animation.startTime()*factor);
