@@ -1,6 +1,6 @@
 # Project HyperFrames film penuh
 
-Ini satu project HyperFrames editable berformat 9:16 yang menyusun Scene 1–7 secara berurutan. Setiap scene tetap memiliki komposisi, VO, musik, dan track SFX sendiri. Durasi timeline 271.276 detik (4.52 menit).
+Ini satu project HyperFrames editable berformat 9:16 yang menyusun Title Page (Scene 00) dan Scene 1–7 secara berurutan. Setiap scene tetap memiliki komposisi, VO, musik, dan track SFX sendiri dengan caption kata demi kata yang diselaraskan langsung ke audio VO. Durasi timeline 275.276 detik (4.59 menit).
 
 ## Buka dan edit
 
@@ -18,4 +18,4 @@ Perintah preview membuka HyperFrames Studio di browser dengan timeline lengkap u
 npx --yes hyperframes@0.9.106 render -o therapy-speak-gone-wrong.mp4
 ```
 
-MP4 gabungan sengaja belum dirender di repo. `scene-01-trimmed.mp4` adalah footage Scene 1 setelah napas/jeda jelas dipotong dengan panduan waveform; file fixed asli juga disertakan di `assets/scene-01/video/`.
+Versi MP4 final juga tersedia di `storyboard/exports/therapy-speak-gone-wrong-final.mp4`. `scene-01-trimmed.mp4` adalah footage Scene 1 setelah napas/jeda jelas dipotong dengan panduan waveform; file fixed asli juga disertakan di `assets/scene-01/video/`.
