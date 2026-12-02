@@ -213,7 +213,7 @@ svg{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:hidd
   </g>
   <rect id="entry-wipe" x="0" y="0" width="1080" height="1920" fill="#351E2A" />
 </svg>
-<div class="caption-box" id="caption-box" aria-label="Caption simulasi, disalin persis dari Script Video Kode Etik.pdf"><div class="caption-group" id="scene-04b-caption-01" data-caption-start="0.250" data-caption-duration="4.500"><div class="caption-line"><span class="caption-word" id="scene-04b-word-001" data-word="Second,"><span class="word-ink">Second,</span></span><span class="caption-word" id="scene-04b-word-002" data-word="it"><span class="word-ink">it</span></span><span class="caption-word" id="scene-04b-word-003" data-word="can"><span class="word-ink">can</span></span><span class="caption-word" id="scene-04b-word-004" data-word="create"><span class="word-ink">create</span></span><span class="caption-word" id="scene-04b-word-005" data-word="unnecessary"><span class="word-ink">unnecessary</span></span><span class="caption-word" id="scene-04b-word-006" data-word="conflict."><span class="word-ink">conflict.</span></span></div></div></div>
+<div class="caption-box" id="caption-box" aria-label="Caption kata demi kata diselaraskan langsung dengan audio VO"><div class="caption-group" id="scene-04b-caption-01" data-caption-start="0.411" data-caption-duration="0.430"><div class="caption-line"><span class="caption-word" id="scene-04b-word-001" data-word="us." data-word-start="0.411" data-word-end="0.651"><span class="word-ink">us.</span></span></div></div><div class="caption-group" id="scene-04b-caption-02" data-caption-start="0.891" data-caption-duration="1.820"><div class="caption-line"><span class="caption-word" id="scene-04b-word-002" data-word="Second," data-word-start="0.891" data-word-end="1.331"><span class="word-ink">Second,</span></span><span class="caption-word" id="scene-04b-word-003" data-word="it" data-word-start="1.671" data-word-end="1.771"><span class="word-ink">it</span></span><span class="caption-word" id="scene-04b-word-004" data-word="can" data-word-start="1.771" data-word-end="1.911"><span class="word-ink">can</span></span><span class="caption-word" id="scene-04b-word-005" data-word="create" data-word-start="1.911" data-word-end="2.251"><span class="word-ink">create</span></span><span class="caption-word" id="scene-04b-word-006" data-word="unnecessary" data-word-start="2.251" data-word-end="2.671"><span class="word-ink">unnecessary</span></span></div></div><div class="caption-group" id="scene-04b-caption-03" data-caption-start="2.671" data-caption-duration="0.850"><div class="caption-line"><span class="caption-word" id="scene-04b-word-007" data-word="conflict." data-word-start="2.671" data-word-end="3.451"><span class="word-ink">conflict.</span></span></div></div><div class="caption-group" id="scene-04b-caption-04" data-caption-start="3.571" data-caption-duration="1.670"><div class="caption-line"><span class="caption-word" id="scene-04b-word-008" data-word="Imagine" data-word-start="3.571" data-word-end="4.031"><span class="word-ink">Imagine</span></span><span class="caption-word" id="scene-04b-word-009" data-word="labeling" data-word-start="4.031" data-word-end="4.531"><span class="word-ink">labeling</span></span><span class="caption-word" id="scene-04b-word-010" data-word="someone" data-word-start="4.531" data-word-end="5.011"><span class="word-ink">someone</span></span><span class="caption-word" id="scene-04b-word-011" data-word="as" data-word-start="5.011" data-word-end="5.241"><span class="word-ink">as</span></span></div></div></div>
 </div>
 <script>
 window.__timelines=window.__timelines||{};
@@ -241,29 +241,6 @@ tl.to('#raka-back-torso',{rotation:2.35,svgOrigin:'334 288',duration:.42,ease:'p
   .to(dinaHeadParts,{rotation:1.8,svgOrigin:'166 155',duration:.42,ease:'sine.out'},1.86)
   .to('#dina-arm-left-upper, #dina-arm-left-forearm, #dina-arm-left-hand',{rotation:0,svgOrigin:'146 181',duration:.52,ease:'power2.out'},2.2)
   .to(dinaHeadParts,{rotation:0,svgOrigin:'166 155',duration:.55,ease:'power2.out'},2.42);
-const captionGroups=Array.from(document.querySelectorAll('#caption-box .caption-group'));
-tl.fromTo('#caption-box',{opacity:0,y:18},{opacity:1,y:0,duration:.35,ease:'power3.out'},.12);
-captionGroups.forEach(group=>{
-  const start=Number(group.dataset.captionStart), duration=Number(group.dataset.captionDuration);
-  const words=Array.from(group.querySelectorAll('.caption-word'));
-  const widths=words.map(word=>Math.ceil(word.querySelector('.word-ink').getBoundingClientRect().width)+16);
-  const wordWeights=words.map(word=>{const text=(word.dataset.word||word.textContent||"").replace(/[^a-z]/gi,"").toLowerCase();return Math.max(1,(text.match(/[aeiouy]+/g)||[]).length);});
-const totalWordWeight=wordWeights.reduce((sum,value)=>sum+value,0)||1;
-const revealLead=Math.min(.05,duration*.06),revealTail=Math.min(.18,duration*.14);
-const revealSpan=Math.max(0,duration-revealLead-revealTail);let elapsedWeight=0;
-  tl.fromTo(group,{opacity:0,y:9},{opacity:1,y:0,duration:.14,ease:'power2.out'},start);
-  words.forEach((word,index)=>{
-    const wordSpan=revealSpan*wordWeights[index]/totalWordWeight;const at=start+revealLead+revealSpan*elapsedWeight/totalWordWeight;elapsedWeight+=wordWeights[index];const ink=word.querySelector(".word-ink");
-    tl.to(word,{width:widths[index],opacity:1,duration:Math.max(.035,Math.min(.18,wordSpan*.78)),ease:'power2.out'},at);
-    tl.fromTo(ink,{color:'#F2D98D',y:4,scale:1.04},{color:'#F8F3EA',y:0,scale:1,duration:.18,ease:'back.out(1.3)'},at+.05);
-  });
-  const end=start+duration;
-  const fadeAt=Math.max(start,end-.12);
-  tl.to(group,{opacity:0,y:-6,duration:.12,ease:'power1.in'},fadeAt)
-    .set(group,{visibility:'hidden'},end);
-});
-tl.to('#caption-box',{opacity:0,duration:.15,ease:'power1.in'},Math.max(.2,5.00-.18));
-
 function scaleTimelineChildren(timeline,factor){
   timeline.getChildren(false,true,false).forEach(animation=>{
     animation.startTime(animation.startTime()*factor);
@@ -271,6 +248,34 @@ function scaleTimelineChildren(timeline,factor){
   });
 }
 scaleTimelineChildren(tl,1.02240000);
+// VO-synced word-by-word captions (unscaled composition clock)
+const captionGroups=Array.from(document.querySelectorAll('#caption-box .caption-group'));
+if(captionGroups.length){
+  const firstStart=Number(captionGroups[0].dataset.captionStart);
+  const lastGroup=captionGroups[captionGroups.length-1];
+  const lastEnd=Number(lastGroup.dataset.captionStart)+Number(lastGroup.dataset.captionDuration);
+  tl.fromTo('#caption-box',{opacity:0,y:10},{opacity:1,y:0,duration:.14,ease:'power2.out'},Math.max(0,firstStart-.05));
+  captionGroups.forEach(group=>{
+    const start=Number(group.dataset.captionStart), duration=Number(group.dataset.captionDuration);
+    const words=Array.from(group.querySelectorAll('.caption-word'));
+    const widths=words.map(word=>Math.ceil(word.querySelector('.word-ink').getBoundingClientRect().width)+14);
+    tl.fromTo(group,{opacity:0,y:7},{opacity:1,y:0,duration:.09,ease:'power2.out'},Math.max(0,start-.03));
+    words.forEach((word,index)=>{
+      const at=Number(word.dataset.wordStart);
+      const wEnd=Number(word.dataset.wordEnd);
+      const wDur=Math.max(.08,wEnd-at);
+      const ink=word.querySelector('.word-ink');
+      tl.to(word,{width:widths[index],opacity:1,duration:Math.max(.035,Math.min(.14,wDur*.72)),ease:'power2.out'},at);
+      tl.fromTo(ink,{color:'#F2D98D',y:3,scale:1.05},{color:'#F8F3EA',y:0,scale:1,duration:Math.min(.22,Math.max(.12,wDur*.85)),ease:'back.out(1.3)'},at+.02);
+    });
+    const end=start+duration;
+    const fadeAt=Math.max(start+.08,end-.10);
+    tl.to(group,{opacity:0,y:-5,duration:.10,ease:'power1.in'},fadeAt)
+      .set(group,{visibility:'hidden'},end);
+  });
+  tl.to('#caption-box',{opacity:0,duration:.12,ease:'power1.in'},Math.max(.1,lastEnd-.04));
+}
+
 window.__timelines['scene-04b']=tl;
 </script>
 </template>

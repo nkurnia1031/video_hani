@@ -1,0 +1,3105 @@
+{
+  "01": [
+    {
+      "start": 0.0,
+      "end": 0.18,
+      "word": "Hey"
+    },
+    {
+      "start": 0.18,
+      "end": 0.66,
+      "word": "guys,"
+    },
+    {
+      "start": 0.84,
+      "end": 1.02,
+      "word": "Hani"
+    },
+    {
+      "start": 1.02,
+      "end": 1.52,
+      "word": "here."
+    },
+    {
+      "start": 1.76,
+      "end": 1.92,
+      "word": "Guys,"
+    },
+    {
+      "start": 2.16,
+      "end": 2.32,
+      "word": "pernah"
+    },
+    {
+      "start": 2.32,
+      "end": 2.58,
+      "word": "nggak"
+    },
+    {
+      "start": 2.58,
+      "end": 2.84,
+      "word": "sih?"
+    },
+    {
+      "start": 3.26,
+      "end": 3.36,
+      "word": "Hanya"
+    },
+    {
+      "start": 3.36,
+      "end": 3.62,
+      "word": "karena"
+    },
+    {
+      "start": 3.62,
+      "end": 4.1,
+      "word": "seseorang"
+    },
+    {
+      "start": 4.1,
+      "end": 4.3,
+      "word": "nggak"
+    },
+    {
+      "start": 4.3,
+      "end": 4.64,
+      "word": "balas"
+    },
+    {
+      "start": 4.64,
+      "end": 4.92,
+      "word": "chat,"
+    },
+    {
+      "start": 5.04,
+      "end": 5.18,
+      "word": "kita"
+    },
+    {
+      "start": 5.18,
+      "end": 5.46,
+      "word": "langsung"
+    },
+    {
+      "start": 5.46,
+      "end": 5.84,
+      "word": "bilang,"
+    },
+    {
+      "start": 6.04,
+      "end": 6.14,
+      "word": "eh,"
+    },
+    {
+      "start": 6.28,
+      "end": 6.38,
+      "word": "dia"
+    },
+    {
+      "start": 6.38,
+      "end": 6.62,
+      "word": "pasti"
+    },
+    {
+      "start": 6.62,
+      "end": 7.24,
+      "word": "avoidant."
+    },
+    {
+      "start": 7.32,
+      "end": 7.52,
+      "word": "Teman"
+    },
+    {
+      "start": 7.52,
+      "end": 7.68,
+      "word": "nggak"
+    },
+    {
+      "start": 7.68,
+      "end": 7.88,
+      "word": "jadi"
+    },
+    {
+      "start": 7.88,
+      "end": 8.38,
+      "word": "datang,"
+    },
+    {
+      "start": 8.72,
+      "end": 9.04,
+      "word": "langsung"
+    },
+    {
+      "start": 9.04,
+      "end": 9.24,
+      "word": "kita"
+    },
+    {
+      "start": 9.24,
+      "end": 9.48,
+      "word": "sebut"
+    },
+    {
+      "start": 9.48,
+      "end": 9.98,
+      "word": "toxic."
+    },
+    {
+      "start": 10.12,
+      "end": 10.28,
+      "word": "Lagi"
+    },
+    {
+      "start": 10.28,
+      "end": 10.52,
+      "word": "sedih"
+    },
+    {
+      "start": 10.52,
+      "end": 10.94,
+      "word": "beberapa"
+    },
+    {
+      "start": 10.94,
+      "end": 11.32,
+      "word": "hari,"
+    },
+    {
+      "start": 11.5,
+      "end": 11.82,
+      "word": "langsung"
+    },
+    {
+      "start": 11.82,
+      "end": 12.12,
+      "word": "ngerasa"
+    },
+    {
+      "start": 12.12,
+      "end": 12.82,
+      "word": "depresi."
+    },
+    {
+      "start": 12.86,
+      "end": 13.14,
+      "word": "Atau"
+    },
+    {
+      "start": 13.14,
+      "end": 13.36,
+      "word": "hanya"
+    },
+    {
+      "start": 13.36,
+      "end": 13.6,
+      "word": "karena"
+    },
+    {
+      "start": 13.6,
+      "end": 14.12,
+      "word": "seseorang"
+    },
+    {
+      "start": 14.12,
+      "end": 14.36,
+      "word": "nggak"
+    },
+    {
+      "start": 14.36,
+      "end": 14.82,
+      "word": "sesuai"
+    },
+    {
+      "start": 14.82,
+      "end": 15.0,
+      "word": "dengan"
+    },
+    {
+      "start": 15.0,
+      "end": 15.64,
+      "word": "ekspektasi"
+    },
+    {
+      "start": 15.64,
+      "end": 15.96,
+      "word": "kita,"
+    },
+    {
+      "start": 16.16,
+      "end": 16.28,
+      "word": "kita"
+    },
+    {
+      "start": 16.28,
+      "end": 16.5,
+      "word": "langsung"
+    },
+    {
+      "start": 16.5,
+      "end": 16.78,
+      "word": "bilang,"
+    },
+    {
+      "start": 16.96,
+      "end": 17.18,
+      "word": "that's"
+    },
+    {
+      "start": 17.18,
+      "end": 18.08,
+      "word": "narcissistic."
+    },
+    {
+      "start": 18.32,
+      "end": 18.6,
+      "word": "Wait,"
+    },
+    {
+      "start": 19.16,
+      "end": 19.32,
+      "word": "are"
+    },
+    {
+      "start": 19.32,
+      "end": 19.48,
+      "word": "we"
+    },
+    {
+      "start": 19.48,
+      "end": 19.92,
+      "word": "actually"
+    },
+    {
+      "start": 19.92,
+      "end": 20.54,
+      "word": "understanding"
+    },
+    {
+      "start": 20.54,
+      "end": 21.32,
+      "word": "psychology,"
+    },
+    {
+      "start": 21.72,
+      "end": 21.94,
+      "word": "or"
+    },
+    {
+      "start": 21.94,
+      "end": 22.08,
+      "word": "are"
+    },
+    {
+      "start": 22.08,
+      "end": 22.24,
+      "word": "we"
+    },
+    {
+      "start": 22.24,
+      "end": 22.4,
+      "word": "just"
+    },
+    {
+      "start": 22.4,
+      "end": 23.0,
+      "word": "throwing"
+    },
+    {
+      "start": 23.0,
+      "end": 23.62,
+      "word": "psychological"
+    },
+    {
+      "start": 23.62,
+      "end": 24.06,
+      "word": "terms"
+    },
+    {
+      "start": 24.06,
+      "end": 24.6,
+      "word": "everywhere?"
+    },
+    {
+      "start": 24.92,
+      "end": 25.16,
+      "word": "Welcome"
+    },
+    {
+      "start": 25.16,
+      "end": 25.56,
+      "word": "to"
+    },
+    {
+      "start": 25.56,
+      "end": 26.28,
+      "word": "Therapy"
+    },
+    {
+      "start": 26.28,
+      "end": 26.54,
+      "word": "Speak"
+    },
+    {
+      "start": 26.54,
+      "end": 26.88,
+      "word": "Gone"
+    },
+    {
+      "start": 26.88,
+      "end": 27.16,
+      "word": "Wrong."
+    },
+    {
+      "start": 27.62,
+      "end": 27.86,
+      "word": "Let's"
+    },
+    {
+      "start": 27.86,
+      "end": 28.06,
+      "word": "talk"
+    },
+    {
+      "start": 28.06,
+      "end": 28.36,
+      "word": "about"
+    },
+    {
+      "start": 28.36,
+      "end": 28.58,
+      "word": "it."
+    }
+  ],
+  "02": [
+    {
+      "start": 0.0,
+      "end": 0.12,
+      "word": "Di"
+    },
+    {
+      "start": 0.12,
+      "end": 0.3,
+      "word": "era"
+    },
+    {
+      "start": 0.3,
+      "end": 0.56,
+      "word": "social"
+    },
+    {
+      "start": 0.56,
+      "end": 1.04,
+      "word": "media,"
+    },
+    {
+      "start": 1.5,
+      "end": 1.74,
+      "word": "istilah"
+    },
+    {
+      "start": 1.74,
+      "end": 2.36,
+      "word": "psikologi"
+    },
+    {
+      "start": 2.36,
+      "end": 2.7,
+      "word": "semakin"
+    },
+    {
+      "start": 2.7,
+      "end": 3.0,
+      "word": "sering"
+    },
+    {
+      "start": 3.0,
+      "end": 3.18,
+      "word": "kita"
+    },
+    {
+      "start": 3.18,
+      "end": 3.6,
+      "word": "dengar."
+    },
+    {
+      "start": 3.76,
+      "end": 3.86,
+      "word": "Mulai"
+    },
+    {
+      "start": 3.86,
+      "end": 4.06,
+      "word": "dari"
+    },
+    {
+      "start": 4.06,
+      "end": 4.38,
+      "word": "toxic"
+    },
+    {
+      "start": 4.38,
+      "end": 5.12,
+      "word": "relationship,"
+    },
+    {
+      "start": 5.4,
+      "end": 6.02,
+      "word": "gaslighting,"
+    },
+    {
+      "start": 6.14,
+      "end": 6.54,
+      "word": "trauma,"
+    },
+    {
+      "start": 6.8,
+      "end": 7.04,
+      "word": "sampai"
+    },
+    {
+      "start": 7.04,
+      "end": 7.72,
+      "word": "narcissistic"
+    },
+    {
+      "start": 7.72,
+      "end": 8.28,
+      "word": "behavior."
+    },
+    {
+      "start": 8.56,
+      "end": 8.84,
+      "word": "Fenomena"
+    },
+    {
+      "start": 8.84,
+      "end": 9.16,
+      "word": "ini"
+    },
+    {
+      "start": 9.16,
+      "end": 9.5,
+      "word": "sering"
+    },
+    {
+      "start": 9.5,
+      "end": 9.88,
+      "word": "disebut"
+    },
+    {
+      "start": 9.88,
+      "end": 10.24,
+      "word": "sebagai"
+    },
+    {
+      "start": 10.24,
+      "end": 10.65,
+      "word": "therapy"
+    },
+    {
+      "start": 10.65,
+      "end": 11.06,
+      "word": "speak,"
+    },
+    {
+      "start": 11.2,
+      "end": 11.64,
+      "word": "yaitu"
+    },
+    {
+      "start": 11.64,
+      "end": 12.24,
+      "word": "penggunaan"
+    },
+    {
+      "start": 12.24,
+      "end": 12.56,
+      "word": "istilah"
+    },
+    {
+      "start": 12.56,
+      "end": 12.82,
+      "word": "yang"
+    },
+    {
+      "start": 12.82,
+      "end": 13.2,
+      "word": "berasal"
+    },
+    {
+      "start": 13.2,
+      "end": 13.44,
+      "word": "dari"
+    },
+    {
+      "start": 13.44,
+      "end": 13.74,
+      "word": "dunia"
+    },
+    {
+      "start": 13.74,
+      "end": 14.46,
+      "word": "psikologi"
+    },
+    {
+      "start": 14.46,
+      "end": 14.68,
+      "word": "atau"
+    },
+    {
+      "start": 14.68,
+      "end": 15.24,
+      "word": "terapi"
+    },
+    {
+      "start": 15.24,
+      "end": 15.8,
+      "word": "dalam"
+    },
+    {
+      "start": 15.8,
+      "end": 16.44,
+      "word": "percakapan"
+    },
+    {
+      "start": 16.44,
+      "end": 17.1,
+      "word": "sehari-hari."
+    },
+    {
+      "start": 17.34,
+      "end": 17.62,
+      "word": "Actually,"
+    },
+    {
+      "start": 17.74,
+      "end": 17.92,
+      "word": "there's"
+    },
+    {
+      "start": 17.92,
+      "end": 18.12,
+      "word": "nothing"
+    },
+    {
+      "start": 18.12,
+      "end": 18.48,
+      "word": "wrong"
+    },
+    {
+      "start": 18.48,
+      "end": 18.7,
+      "word": "with"
+    },
+    {
+      "start": 18.7,
+      "end": 19.0,
+      "word": "learning"
+    },
+    {
+      "start": 19.0,
+      "end": 19.52,
+      "word": "psychological"
+    },
+    {
+      "start": 19.52,
+      "end": 20.26,
+      "word": "terms."
+    },
+    {
+      "start": 20.44,
+      "end": 20.94,
+      "word": "Justru,"
+    },
+    {
+      "start": 21.12,
+      "end": 21.5,
+      "word": "memahami"
+    },
+    {
+      "start": 21.5,
+      "end": 22.06,
+      "word": "psikologi"
+    },
+    {
+      "start": 22.06,
+      "end": 22.26,
+      "word": "bisa"
+    },
+    {
+      "start": 22.26,
+      "end": 22.72,
+      "word": "membantu"
+    },
+    {
+      "start": 22.72,
+      "end": 23.06,
+      "word": "kita"
+    },
+    {
+      "start": 23.06,
+      "end": 23.48,
+      "word": "mengenali"
+    },
+    {
+      "start": 23.48,
+      "end": 24.04,
+      "word": "emosi,"
+    },
+    {
+      "start": 24.36,
+      "end": 24.7,
+      "word": "memahami"
+    },
+    {
+      "start": 24.7,
+      "end": 25.3,
+      "word": "perilaku,"
+    },
+    {
+      "start": 25.68,
+      "end": 25.76,
+      "word": "dan"
+    },
+    {
+      "start": 25.7,
+      "end": 26.18,
+      "word": "membangun"
+    },
+    {
+      "start": 26.18,
+      "end": 26.6,
+      "word": "hubungan"
+    },
+    {
+      "start": 26.6,
+      "end": 26.7,
+      "word": "yang"
+    },
+    {
+      "start": 26.7,
+      "end": 26.88,
+      "word": "lebih"
+    },
+    {
+      "start": 26.88,
+      "end": 27.26,
+      "word": "sehat."
+    },
+    {
+      "start": 27.38,
+      "end": 27.46,
+      "word": "But"
+    },
+    {
+      "start": 27.46,
+      "end": 27.82,
+      "word": "here's"
+    },
+    {
+      "start": 27.82,
+      "end": 27.92,
+      "word": "the"
+    },
+    {
+      "start": 27.92,
+      "end": 28.28,
+      "word": "problem."
+    },
+    {
+      "start": 28.28,
+      "end": 28.86,
+      "word": "Ketika"
+    },
+    {
+      "start": 28.86,
+      "end": 29.56,
+      "word": "istilah-istilah"
+    },
+    {
+      "start": 29.56,
+      "end": 29.94,
+      "word": "tersebut"
+    },
+    {
+      "start": 29.94,
+      "end": 30.42,
+      "word": "digunakan"
+    },
+    {
+      "start": 30.42,
+      "end": 30.86,
+      "word": "tanpa"
+    },
+    {
+      "start": 30.86,
+      "end": 31.36,
+      "word": "memahami"
+    },
+    {
+      "start": 31.36,
+      "end": 31.94,
+      "word": "maknanya,"
+    },
+    {
+      "start": 32.12,
+      "end": 32.26,
+      "word": "kita"
+    },
+    {
+      "start": 32.26,
+      "end": 32.48,
+      "word": "bisa"
+    },
+    {
+      "start": 32.48,
+      "end": 32.78,
+      "word": "salah"
+    },
+    {
+      "start": 32.78,
+      "end": 33.18,
+      "word": "menilai"
+    },
+    {
+      "start": 33.18,
+      "end": 33.4,
+      "word": "diri"
+    },
+    {
+      "start": 33.4,
+      "end": 33.68,
+      "word": "sendiri"
+    },
+    {
+      "start": 33.68,
+      "end": 34.2,
+      "word": "maupun"
+    },
+    {
+      "start": 34.2,
+      "end": 34.5,
+      "word": "orang"
+    },
+    {
+      "start": 34.5,
+      "end": 34.8,
+      "word": "lain."
+    }
+  ],
+  "03a": [
+    {
+      "start": 0.0,
+      "end": 0.34,
+      "word": "Contoh"
+    },
+    {
+      "start": 0.34,
+      "end": 0.72,
+      "word": "pertama,"
+    },
+    {
+      "start": 0.94,
+      "end": 1.2,
+      "word": "teman"
+    },
+    {
+      "start": 1.2,
+      "end": 1.44,
+      "word": "kita"
+    },
+    {
+      "start": 1.44,
+      "end": 1.68,
+      "word": "belum"
+    },
+    {
+      "start": 1.68,
+      "end": 2.12,
+      "word": "membalas"
+    },
+    {
+      "start": 2.12,
+      "end": 2.28,
+      "word": "chat"
+    },
+    {
+      "start": 2.28,
+      "end": 2.64,
+      "word": "selama"
+    },
+    {
+      "start": 2.64,
+      "end": 3.08,
+      "word": "beberapa"
+    },
+    {
+      "start": 3.08,
+      "end": 3.38,
+      "word": "jam."
+    },
+    {
+      "start": 3.56,
+      "end": 3.92,
+      "word": "Lalu,"
+    },
+    {
+      "start": 4.1,
+      "end": 4.28,
+      "word": "kita"
+    },
+    {
+      "start": 4.28,
+      "end": 4.6,
+      "word": "langsung"
+    },
+    {
+      "start": 4.6,
+      "end": 5.14,
+      "word": "menyimpulkan"
+    },
+    {
+      "start": 5.14,
+      "end": 5.48,
+      "word": "bahwa"
+    },
+    {
+      "start": 5.48,
+      "end": 5.66,
+      "word": "dia"
+    },
+    {
+      "start": 5.66,
+      "end": 5.9,
+      "word": "punya"
+    },
+    {
+      "start": 5.9,
+      "end": 6.5,
+      "word": "avoidant"
+    },
+    {
+      "start": 6.5,
+      "end": 6.98,
+      "word": "attachment."
+    },
+    {
+      "start": 7.3,
+      "end": 7.92,
+      "word": "Padahal,"
+    },
+    {
+      "start": 8.08,
+      "end": 8.32,
+      "word": "mungkin"
+    },
+    {
+      "start": 8.32,
+      "end": 8.56,
+      "word": "dia"
+    },
+    {
+      "start": 8.56,
+      "end": 8.84,
+      "word": "sedang"
+    },
+    {
+      "start": 8.84,
+      "end": 9.26,
+      "word": "sibuk,"
+    },
+    {
+      "start": 9.36,
+      "end": 10.06,
+      "word": "kelelahan,"
+    },
+    {
+      "start": 10.06,
+      "end": 10.32,
+      "word": "atau"
+    },
+    {
+      "start": 10.32,
+      "end": 10.56,
+      "word": "memang"
+    },
+    {
+      "start": 10.56,
+      "end": 10.86,
+      "word": "belum"
+    },
+    {
+      "start": 10.86,
+      "end": 11.26,
+      "word": "sempat"
+    },
+    {
+      "start": 11.26,
+      "end": 11.8,
+      "word": "membalas."
+    },
+    {
+      "start": 12.02,
+      "end": 12.24,
+      "word": "One"
+    },
+    {
+      "start": 12.24,
+      "end": 12.62,
+      "word": "situation"
+    },
+    {
+      "start": 12.62,
+      "end": 13.16,
+      "word": "doesn't"
+    },
+    {
+      "start": 13.16,
+      "end": 13.5,
+      "word": "define"
+    },
+    {
+      "start": 13.5,
+      "end": 14.1,
+      "word": "someone's"
+    },
+    {
+      "start": 14.1,
+      "end": 14.5,
+      "word": "entire"
+    },
+    {
+      "start": 14.5,
+      "end": 15.0,
+      "word": "personality."
+    }
+  ],
+  "03b": [
+    {
+      "start": 0.0,
+      "end": 0.54,
+      "word": "Contoh"
+    },
+    {
+      "start": 0.54,
+      "end": 0.98,
+      "word": "kedua,"
+    },
+    {
+      "start": 1.12,
+      "end": 1.28,
+      "word": "kita"
+    },
+    {
+      "start": 1.28,
+      "end": 1.66,
+      "word": "merasa"
+    },
+    {
+      "start": 1.66,
+      "end": 1.98,
+      "word": "sedih"
+    },
+    {
+      "start": 1.98,
+      "end": 2.36,
+      "word": "setelah"
+    },
+    {
+      "start": 2.36,
+      "end": 2.72,
+      "word": "gagal"
+    },
+    {
+      "start": 2.72,
+      "end": 3.12,
+      "word": "mencapai"
+    },
+    {
+      "start": 3.12,
+      "end": 3.52,
+      "word": "target,"
+    },
+    {
+      "start": 3.64,
+      "end": 4.22,
+      "word": "kemudian"
+    },
+    {
+      "start": 4.22,
+      "end": 4.76,
+      "word": "langsung"
+    },
+    {
+      "start": 4.76,
+      "end": 5.06,
+      "word": "menyebut"
+    },
+    {
+      "start": 5.06,
+      "end": 5.34,
+      "word": "diri"
+    },
+    {
+      "start": 5.34,
+      "end": 5.58,
+      "word": "sendiri"
+    },
+    {
+      "start": 5.58,
+      "end": 6.1,
+      "word": "mengalami"
+    },
+    {
+      "start": 6.1,
+      "end": 6.8,
+      "word": "depresi."
+    },
+    {
+      "start": 6.92,
+      "end": 7.62,
+      "word": "Padahal,"
+    },
+    {
+      "start": 7.74,
+      "end": 8.02,
+      "word": "sedih"
+    },
+    {
+      "start": 8.02,
+      "end": 8.46,
+      "word": "merupakan"
+    },
+    {
+      "start": 8.46,
+      "end": 8.82,
+      "word": "emosi"
+    },
+    {
+      "start": 8.82,
+      "end": 9.34,
+      "word": "manusia"
+    },
+    {
+      "start": 9.34,
+      "end": 9.52,
+      "word": "yang"
+    },
+    {
+      "start": 9.52,
+      "end": 9.88,
+      "word": "normal."
+    },
+    {
+      "start": 10.32,
+      "end": 10.88,
+      "word": "Kesedihan"
+    },
+    {
+      "start": 10.88,
+      "end": 11.26,
+      "word": "setelah"
+    },
+    {
+      "start": 11.26,
+      "end": 11.7,
+      "word": "mengalami"
+    },
+    {
+      "start": 11.7,
+      "end": 12.4,
+      "word": "kegagalan"
+    },
+    {
+      "start": 12.4,
+      "end": 12.94,
+      "word": "tidak"
+    },
+    {
+      "start": 12.94,
+      "end": 13.5,
+      "word": "otomatis"
+    },
+    {
+      "start": 13.5,
+      "end": 14.0,
+      "word": "menunjukkan"
+    },
+    {
+      "start": 14.0,
+      "end": 14.34,
+      "word": "adanya"
+    },
+    {
+      "start": 14.34,
+      "end": 14.78,
+      "word": "gangguan"
+    },
+    {
+      "start": 14.78,
+      "end": 15.38,
+      "word": "depresi."
+    }
+  ],
+  "03c": [
+    {
+      "start": 0.0,
+      "end": 0.44,
+      "word": "Contoh"
+    },
+    {
+      "start": 0.44,
+      "end": 0.92,
+      "word": "ketiga,"
+    },
+    {
+      "start": 0.98,
+      "end": 1.46,
+      "word": "seseorang"
+    },
+    {
+      "start": 1.46,
+      "end": 1.8,
+      "word": "tidak"
+    },
+    {
+      "start": 1.8,
+      "end": 2.12,
+      "word": "setuju"
+    },
+    {
+      "start": 2.12,
+      "end": 2.34,
+      "word": "dengan"
+    },
+    {
+      "start": 2.34,
+      "end": 2.74,
+      "word": "pendapat"
+    },
+    {
+      "start": 2.74,
+      "end": 3.06,
+      "word": "kita,"
+    },
+    {
+      "start": 3.36,
+      "end": 3.68,
+      "word": "lalu"
+    },
+    {
+      "start": 3.68,
+      "end": 4.02,
+      "word": "langsung"
+    },
+    {
+      "start": 4.02,
+      "end": 4.42,
+      "word": "dituduh"
+    },
+    {
+      "start": 4.42,
+      "end": 4.82,
+      "word": "melakukan"
+    },
+    {
+      "start": 4.82,
+      "end": 5.22,
+      "word": "gaslighting."
+    },
+    {
+      "start": 5.7,
+      "end": 6.28,
+      "word": "Padahal,"
+    },
+    {
+      "start": 6.42,
+      "end": 6.98,
+      "word": "disagreement"
+    },
+    {
+      "start": 6.98,
+      "end": 7.44,
+      "word": "atau"
+    },
+    {
+      "start": 7.44,
+      "end": 7.94,
+      "word": "perbedaan"
+    },
+    {
+      "start": 7.94,
+      "end": 8.46,
+      "word": "pendapat"
+    },
+    {
+      "start": 8.46,
+      "end": 8.86,
+      "word": "tidak"
+    },
+    {
+      "start": 8.86,
+      "end": 9.38,
+      "word": "otomatis"
+    },
+    {
+      "start": 9.38,
+      "end": 9.82,
+      "word": "termasuk"
+    },
+    {
+      "start": 9.82,
+      "end": 10.46,
+      "word": "gaslighting."
+    },
+    {
+      "start": 10.56,
+      "end": 10.76,
+      "word": "Kita"
+    },
+    {
+      "start": 10.76,
+      "end": 11.0,
+      "word": "perlu"
+    },
+    {
+      "start": 11.0,
+      "end": 11.36,
+      "word": "melihat"
+    },
+    {
+      "start": 11.36,
+      "end": 11.94,
+      "word": "konteks,"
+    },
+    {
+      "start": 12.08,
+      "end": 12.34,
+      "word": "pola"
+    },
+    {
+      "start": 12.34,
+      "end": 12.92,
+      "word": "perilaku,"
+    },
+    {
+      "start": 13.22,
+      "end": 13.3,
+      "word": "dan"
+    },
+    {
+      "start": 13.28,
+      "end": 13.78,
+      "word": "bagaimana"
+    },
+    {
+      "start": 13.78,
+      "end": 14.24,
+      "word": "tindakan"
+    },
+    {
+      "start": 14.24,
+      "end": 14.66,
+      "word": "tersebut"
+    },
+    {
+      "start": 14.66,
+      "end": 15.12,
+      "word": "terjadi."
+    }
+  ],
+  "04": [
+    {
+      "start": 0.0,
+      "end": 0.26,
+      "word": "Now,"
+    },
+    {
+      "start": 0.38,
+      "end": 0.52,
+      "word": "why"
+    },
+    {
+      "start": 0.52,
+      "end": 0.78,
+      "word": "should"
+    },
+    {
+      "start": 0.78,
+      "end": 1.1,
+      "word": "we"
+    },
+    {
+      "start": 1.1,
+      "end": 1.48,
+      "word": "care?"
+    },
+    {
+      "start": 1.72,
+      "end": 1.94,
+      "word": "First,"
+    },
+    {
+      "start": 2.28,
+      "end": 2.7,
+      "word": "misusing"
+    },
+    {
+      "start": 2.7,
+      "end": 3.18,
+      "word": "psychological"
+    },
+    {
+      "start": 3.18,
+      "end": 3.96,
+      "word": "terms"
+    },
+    {
+      "start": 3.96,
+      "end": 4.12,
+      "word": "can"
+    },
+    {
+      "start": 4.12,
+      "end": 4.36,
+      "word": "make"
+    },
+    {
+      "start": 4.36,
+      "end": 4.56,
+      "word": "us"
+    },
+    {
+      "start": 4.56,
+      "end": 5.12,
+      "word": "misunderstand"
+    },
+    {
+      "start": 5.12,
+      "end": 5.74,
+      "word": "our"
+    },
+    {
+      "start": 5.74,
+      "end": 6.04,
+      "word": "own"
+    },
+    {
+      "start": 6.04,
+      "end": 6.68,
+      "word": "emotions."
+    },
+    {
+      "start": 7.02,
+      "end": 7.22,
+      "word": "Normal"
+    },
+    {
+      "start": 7.22,
+      "end": 7.66,
+      "word": "feelings"
+    },
+    {
+      "start": 7.66,
+      "end": 7.96,
+      "word": "like"
+    },
+    {
+      "start": 7.96,
+      "end": 8.44,
+      "word": "sadness,"
+    },
+    {
+      "start": 8.88,
+      "end": 9.2,
+      "word": "fear,"
+    },
+    {
+      "start": 9.5,
+      "end": 9.6,
+      "word": "or"
+    },
+    {
+      "start": 9.6,
+      "end": 10.22,
+      "word": "disappointment"
+    },
+    {
+      "start": 10.22,
+      "end": 10.56,
+      "word": "can"
+    },
+    {
+      "start": 10.56,
+      "end": 10.78,
+      "word": "feel"
+    },
+    {
+      "start": 10.78,
+      "end": 10.92,
+      "word": "like"
+    },
+    {
+      "start": 10.92,
+      "end": 11.32,
+      "word": "something"
+    },
+    {
+      "start": 11.32,
+      "end": 11.62,
+      "word": "is"
+    },
+    {
+      "start": 11.62,
+      "end": 11.86,
+      "word": "seriously"
+    },
+    {
+      "start": 11.86,
+      "end": 12.42,
+      "word": "wrong"
+    },
+    {
+      "start": 12.42,
+      "end": 12.68,
+      "word": "with"
+    },
+    {
+      "start": 12.68,
+      "end": 12.92,
+      "word": "us."
+    },
+    {
+      "start": 13.16,
+      "end": 13.6,
+      "word": "Second,"
+    },
+    {
+      "start": 13.94,
+      "end": 14.04,
+      "word": "it"
+    },
+    {
+      "start": 14.04,
+      "end": 14.18,
+      "word": "can"
+    },
+    {
+      "start": 14.18,
+      "end": 14.52,
+      "word": "create"
+    },
+    {
+      "start": 14.52,
+      "end": 14.94,
+      "word": "unnecessary"
+    },
+    {
+      "start": 14.94,
+      "end": 15.72,
+      "word": "conflict."
+    },
+    {
+      "start": 15.84,
+      "end": 16.3,
+      "word": "Imagine"
+    },
+    {
+      "start": 16.3,
+      "end": 16.8,
+      "word": "labeling"
+    },
+    {
+      "start": 16.8,
+      "end": 17.28,
+      "word": "someone"
+    },
+    {
+      "start": 17.28,
+      "end": 17.56,
+      "word": "as"
+    },
+    {
+      "start": 17.56,
+      "end": 18.44,
+      "word": "narcissistic"
+    },
+    {
+      "start": 18.44,
+      "end": 18.7,
+      "word": "just"
+    },
+    {
+      "start": 18.7,
+      "end": 18.96,
+      "word": "because"
+    },
+    {
+      "start": 18.96,
+      "end": 19.18,
+      "word": "they"
+    },
+    {
+      "start": 19.18,
+      "end": 19.48,
+      "word": "disagree"
+    },
+    {
+      "start": 19.48,
+      "end": 19.92,
+      "word": "with"
+    },
+    {
+      "start": 19.92,
+      "end": 20.14,
+      "word": "you."
+    },
+    {
+      "start": 20.28,
+      "end": 20.46,
+      "word": "And"
+    },
+    {
+      "start": 20.46,
+      "end": 20.82,
+      "word": "third,"
+    },
+    {
+      "start": 21.12,
+      "end": 21.2,
+      "word": "it"
+    },
+    {
+      "start": 21.18,
+      "end": 21.36,
+      "word": "can"
+    },
+    {
+      "start": 21.36,
+      "end": 21.84,
+      "word": "reinforce"
+    },
+    {
+      "start": 21.84,
+      "end": 22.52,
+      "word": "stigma."
+    },
+    {
+      "start": 23.0,
+      "end": 23.34,
+      "word": "Mental"
+    },
+    {
+      "start": 23.34,
+      "end": 23.6,
+      "word": "health"
+    },
+    {
+      "start": 23.6,
+      "end": 24.0,
+      "word": "conditions"
+    },
+    {
+      "start": 24.0,
+      "end": 24.36,
+      "word": "are"
+    },
+    {
+      "start": 24.36,
+      "end": 24.8,
+      "word": "complex"
+    },
+    {
+      "start": 24.8,
+      "end": 25.62,
+      "word": "experiences,"
+    },
+    {
+      "start": 26.42,
+      "end": 26.68,
+      "word": "not"
+    },
+    {
+      "start": 26.68,
+      "end": 27.24,
+      "word": "simply"
+    },
+    {
+      "start": 27.24,
+      "end": 27.68,
+      "word": "labels"
+    },
+    {
+      "start": 27.68,
+      "end": 27.9,
+      "word": "we"
+    },
+    {
+      "start": 27.9,
+      "end": 28.06,
+      "word": "can"
+    },
+    {
+      "start": 28.06,
+      "end": 28.34,
+      "word": "attach"
+    },
+    {
+      "start": 28.34,
+      "end": 28.68,
+      "word": "to"
+    },
+    {
+      "start": 28.68,
+      "end": 29.04,
+      "word": "someone"
+    },
+    {
+      "start": 29.04,
+      "end": 29.4,
+      "word": "based"
+    },
+    {
+      "start": 29.4,
+      "end": 29.64,
+      "word": "on"
+    },
+    {
+      "start": 29.64,
+      "end": 29.96,
+      "word": "one"
+    },
+    {
+      "start": 29.96,
+      "end": 30.46,
+      "word": "behavior."
+    },
+    {
+      "start": 30.78,
+      "end": 31.1,
+      "word": "Remember,"
+    },
+    {
+      "start": 31.48,
+      "end": 31.84,
+      "word": "psychology"
+    },
+    {
+      "start": 31.84,
+      "end": 32.26,
+      "word": "is"
+    },
+    {
+      "start": 32.26,
+      "end": 32.6,
+      "word": "more"
+    },
+    {
+      "start": 32.6,
+      "end": 32.86,
+      "word": "than"
+    },
+    {
+      "start": 32.86,
+      "end": 33.04,
+      "word": "just"
+    },
+    {
+      "start": 33.04,
+      "end": 33.18,
+      "word": "a"
+    },
+    {
+      "start": 33.18,
+      "end": 33.58,
+      "word": "collection"
+    },
+    {
+      "start": 33.58,
+      "end": 33.92,
+      "word": "of"
+    },
+    {
+      "start": 33.92,
+      "end": 34.26,
+      "word": "viral"
+    },
+    {
+      "start": 34.26,
+      "end": 34.94,
+      "word": "terms."
+    },
+    {
+      "start": 35.2,
+      "end": 35.28,
+      "word": "It"
+    },
+    {
+      "start": 35.28,
+      "end": 35.4,
+      "word": "is"
+    },
+    {
+      "start": 35.4,
+      "end": 35.52,
+      "word": "a"
+    },
+    {
+      "start": 35.52,
+      "end": 35.9,
+      "word": "scientific"
+    },
+    {
+      "start": 35.9,
+      "end": 36.4,
+      "word": "discipline"
+    },
+    {
+      "start": 36.4,
+      "end": 37.02,
+      "word": "that"
+    },
+    {
+      "start": 37.02,
+      "end": 37.5,
+      "word": "requires"
+    },
+    {
+      "start": 37.5,
+      "end": 38.16,
+      "word": "context,"
+    },
+    {
+      "start": 38.62,
+      "end": 38.92,
+      "word": "evidence,"
+    },
+    {
+      "start": 39.38,
+      "end": 39.48,
+      "word": "and"
+    },
+    {
+      "start": 39.48,
+      "end": 39.92,
+      "word": "careful"
+    },
+    {
+      "start": 39.92,
+      "end": 40.52,
+      "word": "understanding."
+    }
+  ],
+  "05": [
+    {
+      "start": 0.0,
+      "end": 0.4,
+      "word": "That's"
+    },
+    {
+      "start": 0.4,
+      "end": 0.66,
+      "word": "also"
+    },
+    {
+      "start": 0.66,
+      "end": 0.94,
+      "word": "why"
+    },
+    {
+      "start": 0.94,
+      "end": 1.3,
+      "word": "ethical"
+    },
+    {
+      "start": 1.3,
+      "end": 2.08,
+      "word": "responsibility"
+    },
+    {
+      "start": 2.08,
+      "end": 2.76,
+      "word": "matters"
+    },
+    {
+      "start": 2.76,
+      "end": 3.14,
+      "word": "when"
+    },
+    {
+      "start": 3.14,
+      "end": 3.3,
+      "word": "we"
+    },
+    {
+      "start": 3.3,
+      "end": 3.52,
+      "word": "talk"
+    },
+    {
+      "start": 3.52,
+      "end": 3.78,
+      "word": "about"
+    },
+    {
+      "start": 3.78,
+      "end": 4.36,
+      "word": "psychology."
+    },
+    {
+      "start": 4.68,
+      "end": 4.96,
+      "word": "Dalam"
+    },
+    {
+      "start": 4.96,
+      "end": 5.12,
+      "word": "Kode"
+    },
+    {
+      "start": 5.12,
+      "end": 5.46,
+      "word": "Etik"
+    },
+    {
+      "start": 5.46,
+      "end": 6.02,
+      "word": "Psikologi"
+    },
+    {
+      "start": 6.02,
+      "end": 6.26,
+      "word": "Indonesia,"
+    },
+    {
+      "start": 6.76,
+      "end": 7.0,
+      "word": "ada"
+    },
+    {
+      "start": 7.0,
+      "end": 7.42,
+      "word": "beberapa"
+    },
+    {
+      "start": 7.42,
+      "end": 7.9,
+      "word": "prinsip"
+    },
+    {
+      "start": 7.9,
+      "end": 8.08,
+      "word": "yang"
+    },
+    {
+      "start": 8.08,
+      "end": 8.44,
+      "word": "relevan"
+    },
+    {
+      "start": 8.44,
+      "end": 8.74,
+      "word": "dengan"
+    },
+    {
+      "start": 8.74,
+      "end": 9.18,
+      "word": "fenomena"
+    },
+    {
+      "start": 9.18,
+      "end": 9.48,
+      "word": "ini."
+    },
+    {
+      "start": 9.74,
+      "end": 10.0,
+      "word": "Pasal"
+    },
+    {
+      "start": 10.0,
+      "end": 10.36,
+      "word": "9"
+    },
+    {
+      "start": 10.36,
+      "end": 11.2,
+      "word": "menekankan"
+    },
+    {
+      "start": 11.2,
+      "end": 11.44,
+      "word": "bahwa"
+    },
+    {
+      "start": 11.44,
+      "end": 11.9,
+      "word": "keputusan"
+    },
+    {
+      "start": 11.9,
+      "end": 12.38,
+      "word": "psikolog"
+    },
+    {
+      "start": 12.38,
+      "end": 12.62,
+      "word": "dan"
+    },
+    {
+      "start": 12.62,
+      "end": 13.04,
+      "word": "ilmuwan"
+    },
+    {
+      "start": 13.04,
+      "end": 13.64,
+      "word": "psikologi"
+    },
+    {
+      "start": 13.64,
+      "end": 13.84,
+      "word": "harus"
+    },
+    {
+      "start": 13.84,
+      "end": 14.38,
+      "word": "didasarkan"
+    },
+    {
+      "start": 14.38,
+      "end": 14.66,
+      "word": "pada"
+    },
+    {
+      "start": 14.66,
+      "end": 15.16,
+      "word": "pengetahuan"
+    },
+    {
+      "start": 15.16,
+      "end": 15.76,
+      "word": "ilmiah"
+    },
+    {
+      "start": 15.76,
+      "end": 15.98,
+      "word": "dan"
+    },
+    {
+      "start": 15.98,
+      "end": 16.32,
+      "word": "sikap"
+    },
+    {
+      "start": 16.32,
+      "end": 16.74,
+      "word": "profesional"
+    },
+    {
+      "start": 16.74,
+      "end": 17.1,
+      "word": "yang"
+    },
+    {
+      "start": 17.1,
+      "end": 17.36,
+      "word": "telah"
+    },
+    {
+      "start": 17.36,
+      "end": 17.76,
+      "word": "teruji."
+    },
+    {
+      "start": 17.9,
+      "end": 18.36,
+      "word": "Artinya,"
+    },
+    {
+      "start": 18.72,
+      "end": 19.12,
+      "word": "psychological"
+    },
+    {
+      "start": 19.12,
+      "end": 19.88,
+      "word": "terms"
+    },
+    {
+      "start": 19.88,
+      "end": 20.16,
+      "word": "should"
+    },
+    {
+      "start": 20.16,
+      "end": 20.56,
+      "word": "not"
+    },
+    {
+      "start": 20.56,
+      "end": 20.8,
+      "word": "be"
+    },
+    {
+      "start": 20.8,
+      "end": 21.08,
+      "word": "based"
+    },
+    {
+      "start": 21.08,
+      "end": 21.24,
+      "word": "on"
+    },
+    {
+      "start": 21.24,
+      "end": 21.72,
+      "word": "assumptions"
+    },
+    {
+      "start": 21.72,
+      "end": 22.02,
+      "word": "or"
+    },
+    {
+      "start": 22.02,
+      "end": 22.44,
+      "word": "viral"
+    },
+    {
+      "start": 22.44,
+      "end": 23.0,
+      "word": "trends"
+    },
+    {
+      "start": 23.0,
+      "end": 23.26,
+      "word": "alone."
+    },
+    {
+      "start": 23.54,
+      "end": 23.92,
+      "word": "Pasal"
+    },
+    {
+      "start": 23.92,
+      "end": 24.32,
+      "word": "15"
+    },
+    {
+      "start": 24.32,
+      "end": 25.16,
+      "word": "membahas"
+    },
+    {
+      "start": 25.16,
+      "end": 25.68,
+      "word": "penghindaran"
+    },
+    {
+      "start": 25.68,
+      "end": 26.16,
+      "word": "dampak"
+    },
+    {
+      "start": 26.16,
+      "end": 26.52,
+      "word": "buruk."
+    },
+    {
+      "start": 26.52,
+      "end": 26.94,
+      "word": "Jadi,"
+    },
+    {
+      "start": 27.3,
+      "end": 27.8,
+      "word": "informasi"
+    },
+    {
+      "start": 27.8,
+      "end": 28.36,
+      "word": "psikologi"
+    },
+    {
+      "start": 28.36,
+      "end": 28.6,
+      "word": "perlu"
+    },
+    {
+      "start": 28.6,
+      "end": 29.26,
+      "word": "disampaikan"
+    },
+    {
+      "start": 29.26,
+      "end": 29.46,
+      "word": "dengan"
+    },
+    {
+      "start": 29.46,
+      "end": 30.36,
+      "word": "mempertimbangkan"
+    },
+    {
+      "start": 30.36,
+      "end": 30.92,
+      "word": "kemungkinan"
+    },
+    {
+      "start": 30.92,
+      "end": 31.5,
+      "word": "dampaknya"
+    },
+    {
+      "start": 31.5,
+      "end": 32.0,
+      "word": "terhadap"
+    },
+    {
+      "start": 32.0,
+      "end": 32.18,
+      "word": "orang"
+    },
+    {
+      "start": 32.18,
+      "end": 32.54,
+      "word": "lain."
+    },
+    {
+      "start": 32.72,
+      "end": 33.1,
+      "word": "Pasal"
+    },
+    {
+      "start": 33.1,
+      "end": 33.6,
+      "word": "28"
+    },
+    {
+      "start": 33.6,
+      "end": 34.92,
+      "word": "mengingatkan"
+    },
+    {
+      "start": 34.92,
+      "end": 35.26,
+      "word": "bahwa"
+    },
+    {
+      "start": 35.26,
+      "end": 35.78,
+      "word": "pernyataan"
+    },
+    {
+      "start": 35.78,
+      "end": 36.16,
+      "word": "publik"
+    },
+    {
+      "start": 36.16,
+      "end": 36.42,
+      "word": "harus"
+    },
+    {
+      "start": 36.42,
+      "end": 37.06,
+      "word": "disampaikan"
+    },
+    {
+      "start": 37.06,
+      "end": 37.4,
+      "word": "secara"
+    },
+    {
+      "start": 37.4,
+      "end": 38.06,
+      "word": "bijaksana,"
+    },
+    {
+      "start": 38.4,
+      "end": 38.86,
+      "word": "jujur,"
+    },
+    {
+      "start": 39.0,
+      "end": 39.4,
+      "word": "teliti,"
+    },
+    {
+      "start": 39.76,
+      "end": 39.84,
+      "word": "dan"
+    },
+    {
+      "start": 39.8,
+      "end": 40.48,
+      "word": "hati-hati"
+    },
+    {
+      "start": 40.48,
+      "end": 41.18,
+      "word": "serta"
+    },
+    {
+      "start": 41.18,
+      "end": 41.72,
+      "word": "berpedoman"
+    },
+    {
+      "start": 41.72,
+      "end": 42.08,
+      "word": "pada"
+    },
+    {
+      "start": 42.08,
+      "end": 42.48,
+      "word": "dasar"
+    },
+    {
+      "start": 42.48,
+      "end": 43.08,
+      "word": "ilmiah."
+    },
+    {
+      "start": 43.3,
+      "end": 43.82,
+      "word": "Sementara"
+    },
+    {
+      "start": 43.82,
+      "end": 44.24,
+      "word": "itu,"
+    },
+    {
+      "start": 44.54,
+      "end": 44.84,
+      "word": "Pasal"
+    },
+    {
+      "start": 44.84,
+      "end": 45.3,
+      "word": "31"
+    },
+    {
+      "start": 45.3,
+      "end": 46.52,
+      "word": "menekankan"
+    },
+    {
+      "start": 46.52,
+      "end": 46.82,
+      "word": "bahwa"
+    },
+    {
+      "start": 46.82,
+      "end": 47.5,
+      "word": "pernyataan"
+    },
+    {
+      "start": 47.5,
+      "end": 47.94,
+      "word": "melalui"
+    },
+    {
+      "start": 47.94,
+      "end": 48.38,
+      "word": "media"
+    },
+    {
+      "start": 48.38,
+      "end": 48.82,
+      "word": "harus"
+    },
+    {
+      "start": 48.82,
+      "end": 49.44,
+      "word": "konsisten"
+    },
+    {
+      "start": 49.44,
+      "end": 49.78,
+      "word": "dengan"
+    },
+    {
+      "start": 49.78,
+      "end": 50.02,
+      "word": "kode"
+    },
+    {
+      "start": 50.02,
+      "end": 50.68,
+      "word": "etik"
+    },
+    {
+      "start": 50.68,
+      "end": 50.92,
+      "word": "dan"
+    },
+    {
+      "start": 50.92,
+      "end": 51.46,
+      "word": "didasarkan"
+    },
+    {
+      "start": 51.46,
+      "end": 51.8,
+      "word": "pada"
+    },
+    {
+      "start": 51.8,
+      "end": 52.38,
+      "word": "pengetahuan"
+    },
+    {
+      "start": 52.38,
+      "end": 52.82,
+      "word": "serta"
+    },
+    {
+      "start": 52.82,
+      "end": 53.18,
+      "word": "praktik"
+    },
+    {
+      "start": 53.18,
+      "end": 53.8,
+      "word": "psikologi"
+    },
+    {
+      "start": 53.8,
+      "end": 53.9,
+      "word": "yang"
+    },
+    {
+      "start": 53.9,
+      "end": 54.28,
+      "word": "tepat."
+    },
+    {
+      "start": 54.28,
+      "end": 54.72,
+      "word": "So,"
+    },
+    {
+      "start": 55.08,
+      "end": 55.4,
+      "word": "sharing"
+    },
+    {
+      "start": 55.4,
+      "end": 55.9,
+      "word": "psychology"
+    },
+    {
+      "start": 55.9,
+      "end": 56.18,
+      "word": "is"
+    },
+    {
+      "start": 56.18,
+      "end": 56.6,
+      "word": "not"
+    },
+    {
+      "start": 56.6,
+      "end": 56.96,
+      "word": "just"
+    },
+    {
+      "start": 56.96,
+      "end": 57.24,
+      "word": "about"
+    },
+    {
+      "start": 57.24,
+      "end": 57.48,
+      "word": "being"
+    },
+    {
+      "start": 57.48,
+      "end": 58.04,
+      "word": "relatable,"
+    },
+    {
+      "start": 58.38,
+      "end": 58.56,
+      "word": "it's"
+    },
+    {
+      "start": 58.56,
+      "end": 58.86,
+      "word": "also"
+    },
+    {
+      "start": 58.86,
+      "end": 59.16,
+      "word": "about"
+    },
+    {
+      "start": 59.16,
+      "end": 59.42,
+      "word": "being"
+    },
+    {
+      "start": 59.42,
+      "end": 59.86,
+      "word": "responsible."
+    }
+  ],
+  "06": [
+    {
+      "start": 0.0,
+      "end": 0.32,
+      "word": "So,"
+    },
+    {
+      "start": 0.68,
+      "end": 1.04,
+      "word": "how"
+    },
+    {
+      "start": 1.04,
+      "end": 1.44,
+      "word": "can"
+    },
+    {
+      "start": 1.44,
+      "end": 1.64,
+      "word": "we"
+    },
+    {
+      "start": 1.64,
+      "end": 1.8,
+      "word": "use"
+    },
+    {
+      "start": 1.8,
+      "end": 2.34,
+      "word": "psychological"
+    },
+    {
+      "start": 2.34,
+      "end": 2.98,
+      "word": "terms"
+    },
+    {
+      "start": 2.98,
+      "end": 3.26,
+      "word": "more"
+    },
+    {
+      "start": 3.26,
+      "end": 3.72,
+      "word": "wisely?"
+    },
+    {
+      "start": 4.06,
+      "end": 4.42,
+      "word": "Here's"
+    },
+    {
+      "start": 4.42,
+      "end": 4.54,
+      "word": "your"
+    },
+    {
+      "start": 4.54,
+      "end": 5.02,
+      "word": "three-step"
+    },
+    {
+      "start": 5.02,
+      "end": 5.6,
+      "word": "reminder."
+    },
+    {
+      "start": 6.04,
+      "end": 6.24,
+      "word": "Number"
+    },
+    {
+      "start": 6.24,
+      "end": 6.82,
+      "word": "one,"
+    },
+    {
+      "start": 7.06,
+      "end": 7.52,
+      "word": "understand"
+    },
+    {
+      "start": 7.52,
+      "end": 8.0,
+      "word": "before"
+    },
+    {
+      "start": 8.0,
+      "end": 8.28,
+      "word": "you"
+    },
+    {
+      "start": 8.28,
+      "end": 8.62,
+      "word": "label."
+    },
+    {
+      "start": 8.94,
+      "end": 9.12,
+      "word": "Cari"
+    },
+    {
+      "start": 9.12,
+      "end": 9.4,
+      "word": "tahu"
+    },
+    {
+      "start": 9.4,
+      "end": 9.76,
+      "word": "makna"
+    },
+    {
+      "start": 9.76,
+      "end": 10.02,
+      "word": "suatu"
+    },
+    {
+      "start": 10.02,
+      "end": 10.44,
+      "word": "istilah"
+    },
+    {
+      "start": 10.44,
+      "end": 10.9,
+      "word": "sebelum"
+    },
+    {
+      "start": 10.9,
+      "end": 11.58,
+      "word": "menggunakannya."
+    },
+    {
+      "start": 11.78,
+      "end": 12.06,
+      "word": "Number"
+    },
+    {
+      "start": 12.06,
+      "end": 12.52,
+      "word": "two,"
+    },
+    {
+      "start": 12.84,
+      "end": 13.0,
+      "word": "describe"
+    },
+    {
+      "start": 13.0,
+      "end": 13.68,
+      "word": "behavior,"
+    },
+    {
+      "start": 14.02,
+      "end": 14.3,
+      "word": "not"
+    },
+    {
+      "start": 14.3,
+      "end": 14.92,
+      "word": "diagnose"
+    },
+    {
+      "start": 14.92,
+      "end": 15.44,
+      "word": "people."
+    },
+    {
+      "start": 15.74,
+      "end": 16.12,
+      "word": "Daripada"
+    },
+    {
+      "start": 16.12,
+      "end": 16.46,
+      "word": "langsung"
+    },
+    {
+      "start": 16.46,
+      "end": 16.78,
+      "word": "menyebut"
+    },
+    {
+      "start": 16.78,
+      "end": 17.38,
+      "word": "seseorang"
+    },
+    {
+      "start": 17.38,
+      "end": 17.96,
+      "word": "narsisis,"
+    },
+    {
+      "start": 18.38,
+      "end": 18.52,
+      "word": "lebih"
+    },
+    {
+      "start": 18.52,
+      "end": 18.84,
+      "word": "baik"
+    },
+    {
+      "start": 18.84,
+      "end": 19.38,
+      "word": "jelaskan"
+    },
+    {
+      "start": 19.38,
+      "end": 19.82,
+      "word": "perilaku"
+    },
+    {
+      "start": 19.82,
+      "end": 20.38,
+      "word": "spesifik"
+    },
+    {
+      "start": 20.38,
+      "end": 20.64,
+      "word": "yang"
+    },
+    {
+      "start": 20.64,
+      "end": 21.0,
+      "word": "membuat"
+    },
+    {
+      "start": 21.0,
+      "end": 21.28,
+      "word": "kita"
+    },
+    {
+      "start": 21.28,
+      "end": 21.64,
+      "word": "merasa"
+    },
+    {
+      "start": 21.64,
+      "end": 21.92,
+      "word": "tidak"
+    },
+    {
+      "start": 21.92,
+      "end": 22.2,
+      "word": "nyaman."
+    },
+    {
+      "start": 22.54,
+      "end": 22.82,
+      "word": "Number"
+    },
+    {
+      "start": 22.82,
+      "end": 23.32,
+      "word": "three,"
+    },
+    {
+      "start": 23.58,
+      "end": 23.8,
+      "word": "know"
+    },
+    {
+      "start": 23.8,
+      "end": 24.06,
+      "word": "your"
+    },
+    {
+      "start": 24.06,
+      "end": 24.54,
+      "word": "limits."
+    },
+    {
+      "start": 24.84,
+      "end": 25.2,
+      "word": "Konten"
+    },
+    {
+      "start": 25.2,
+      "end": 25.38,
+      "word": "media"
+    },
+    {
+      "start": 25.38,
+      "end": 25.94,
+      "word": "sosial"
+    },
+    {
+      "start": 25.94,
+      "end": 26.22,
+      "word": "bisa"
+    },
+    {
+      "start": 26.22,
+      "end": 26.56,
+      "word": "menjadi"
+    },
+    {
+      "start": 26.56,
+      "end": 26.9,
+      "word": "sumber"
+    },
+    {
+      "start": 26.9,
+      "end": 27.34,
+      "word": "edukasi"
+    },
+    {
+      "start": 27.34,
+      "end": 27.8,
+      "word": "awal,"
+    },
+    {
+      "start": 27.8,
+      "end": 28.08,
+      "word": "but"
+    },
+    {
+      "start": 28.08,
+      "end": 28.28,
+      "word": "it"
+    },
+    {
+      "start": 28.28,
+      "end": 28.72,
+      "word": "cannot"
+    },
+    {
+      "start": 28.72,
+      "end": 29.32,
+      "word": "replace"
+    },
+    {
+      "start": 29.32,
+      "end": 30.08,
+      "word": "professional"
+    },
+    {
+      "start": 30.08,
+      "end": 30.64,
+      "word": "assessment."
+    },
+    {
+      "start": 30.96,
+      "end": 31.06,
+      "word": "And"
+    },
+    {
+      "start": 31.06,
+      "end": 31.3,
+      "word": "most"
+    },
+    {
+      "start": 31.3,
+      "end": 31.86,
+      "word": "importantly,"
+    },
+    {
+      "start": 32.2,
+      "end": 32.44,
+      "word": "allow"
+    },
+    {
+      "start": 32.44,
+      "end": 32.9,
+      "word": "yourself"
+    },
+    {
+      "start": 32.9,
+      "end": 33.18,
+      "word": "and"
+    },
+    {
+      "start": 33.18,
+      "end": 33.38,
+      "word": "others"
+    },
+    {
+      "start": 33.38,
+      "end": 33.66,
+      "word": "to"
+    },
+    {
+      "start": 33.66,
+      "end": 34.12,
+      "word": "experience"
+    },
+    {
+      "start": 34.12,
+      "end": 34.62,
+      "word": "normal"
+    },
+    {
+      "start": 34.62,
+      "end": 35.02,
+      "word": "human"
+    },
+    {
+      "start": 35.02,
+      "end": 35.64,
+      "word": "emotions"
+    },
+    {
+      "start": 35.64,
+      "end": 36.04,
+      "word": "without"
+    },
+    {
+      "start": 36.04,
+      "end": 36.6,
+      "word": "immediately"
+    },
+    {
+      "start": 36.6,
+      "end": 37.08,
+      "word": "turning"
+    },
+    {
+      "start": 37.08,
+      "end": 37.38,
+      "word": "them"
+    },
+    {
+      "start": 37.38,
+      "end": 37.56,
+      "word": "into"
+    },
+    {
+      "start": 37.56,
+      "end": 37.86,
+      "word": "disorders."
+    }
+  ],
+  "07": [
+    {
+      "start": 0.0,
+      "end": 0.46,
+      "word": "Psychology"
+    },
+    {
+      "start": 0.46,
+      "end": 1.04,
+      "word": "should"
+    },
+    {
+      "start": 1.04,
+      "end": 1.36,
+      "word": "help"
+    },
+    {
+      "start": 1.36,
+      "end": 1.58,
+      "word": "us"
+    },
+    {
+      "start": 1.58,
+      "end": 2.12,
+      "word": "understand"
+    },
+    {
+      "start": 2.12,
+      "end": 2.56,
+      "word": "people,"
+    },
+    {
+      "start": 2.84,
+      "end": 3.22,
+      "word": "not"
+    },
+    {
+      "start": 3.22,
+      "end": 3.68,
+      "word": "reduce"
+    },
+    {
+      "start": 3.68,
+      "end": 4.1,
+      "word": "them"
+    },
+    {
+      "start": 4.1,
+      "end": 4.28,
+      "word": "to"
+    },
+    {
+      "start": 4.28,
+      "end": 4.58,
+      "word": "labels."
+    },
+    {
+      "start": 5.08,
+      "end": 5.38,
+      "word": "So,"
+    },
+    {
+      "start": 5.52,
+      "end": 5.7,
+      "word": "before"
+    },
+    {
+      "start": 5.7,
+      "end": 5.94,
+      "word": "you"
+    },
+    {
+      "start": 5.94,
+      "end": 6.1,
+      "word": "say"
+    },
+    {
+      "start": 6.1,
+      "end": 6.36,
+      "word": "it,"
+    },
+    {
+      "start": 6.56,
+      "end": 6.76,
+      "word": "make"
+    },
+    {
+      "start": 6.76,
+      "end": 6.98,
+      "word": "sure"
+    },
+    {
+      "start": 6.98,
+      "end": 7.14,
+      "word": "you"
+    },
+    {
+      "start": 7.14,
+      "end": 7.54,
+      "word": "understand"
+    },
+    {
+      "start": 7.54,
+      "end": 7.86,
+      "word": "it,"
+    },
+    {
+      "start": 7.98,
+      "end": 8.16,
+      "word": "because"
+    },
+    {
+      "start": 8.16,
+      "end": 8.56,
+      "word": "not"
+    },
+    {
+      "start": 8.56,
+      "end": 8.88,
+      "word": "every"
+    },
+    {
+      "start": 8.88,
+      "end": 9.22,
+      "word": "emotion"
+    },
+    {
+      "start": 9.22,
+      "end": 9.5,
+      "word": "is"
+    },
+    {
+      "start": 9.5,
+      "end": 9.58,
+      "word": "a"
+    },
+    {
+      "start": 9.56,
+      "end": 9.94,
+      "word": "disorder,"
+    },
+    {
+      "start": 10.32,
+      "end": 10.42,
+      "word": "and"
+    },
+    {
+      "start": 10.42,
+      "end": 10.7,
+      "word": "not"
+    },
+    {
+      "start": 10.7,
+      "end": 10.96,
+      "word": "every"
+    },
+    {
+      "start": 10.96,
+      "end": 11.38,
+      "word": "behavior"
+    },
+    {
+      "start": 11.38,
+      "end": 11.72,
+      "word": "needs"
+    },
+    {
+      "start": 11.72,
+      "end": 11.88,
+      "word": "a"
+    },
+    {
+      "start": 11.88,
+      "end": 12.42,
+      "word": "psychological"
+    },
+    {
+      "start": 12.42,
+      "end": 12.86,
+      "word": "label."
+    },
+    {
+      "start": 13.08,
+      "end": 13.22,
+      "word": "Think"
+    },
+    {
+      "start": 13.22,
+      "end": 13.52,
+      "word": "before"
+    },
+    {
+      "start": 13.52,
+      "end": 13.76,
+      "word": "you"
+    },
+    {
+      "start": 13.76,
+      "end": 14.04,
+      "word": "label."
+    },
+    {
+      "start": 14.32,
+      "end": 14.48,
+      "word": "Stay"
+    },
+    {
+      "start": 14.48,
+      "end": 14.92,
+      "word": "curious,"
+    },
+    {
+      "start": 15.28,
+      "end": 15.5,
+      "word": "stay"
+    },
+    {
+      "start": 15.5,
+      "end": 15.8,
+      "word": "kind."
+    }
+  ]
+}

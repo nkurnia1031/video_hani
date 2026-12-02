@@ -19,6 +19,7 @@ OUT = HYPERFRAMES / "full-film"
 ZIP_OUT = HYPERFRAMES / "full-film-hyperframes-project.zip"
 
 SCENES = [
+    ("00", HYPERFRAMES / "scene-00", 4.0),
     ("01", HYPERFRAMES / "scene-01", 29.196),
     ("02", HYPERFRAMES, 35.0),
     ("03", HYPERFRAMES / "scene-03", 51.296),
@@ -162,7 +163,7 @@ def main_index(hosts: list[str], duration: float) -> str:
 def build_readme(duration: float) -> str:
     return f'''# Project HyperFrames film penuh
 
-Ini satu project HyperFrames editable berformat 9:16 yang menyusun Scene 1–7 secara berurutan. Setiap scene tetap memiliki komposisi, VO, musik, dan track SFX sendiri. Durasi timeline {duration:.3f} detik ({duration / 60:.2f} menit).
+Ini satu project HyperFrames editable berformat 9:16 yang menyusun Title Page (Scene 00) dan Scene 1–7 secara berurutan. Setiap scene tetap memiliki komposisi, VO, musik, dan track SFX sendiri dengan caption kata demi kata yang diselaraskan langsung ke audio VO. Durasi timeline {duration:.3f} detik ({duration / 60:.2f} menit).
 
 ## Buka dan edit
 
@@ -180,7 +181,7 @@ Perintah preview membuka HyperFrames Studio di browser dengan timeline lengkap u
 npx --yes hyperframes@0.9.106 render -o therapy-speak-gone-wrong.mp4
 ```
 
-MP4 gabungan sengaja belum dirender di repo. `scene-01-trimmed.mp4` adalah footage Scene 1 setelah napas/jeda jelas dipotong dengan panduan waveform; file fixed asli juga disertakan di `assets/scene-01/video/`.
+Versi MP4 final juga tersedia di `storyboard/exports/therapy-speak-gone-wrong-final.mp4`. `scene-01-trimmed.mp4` adalah footage Scene 1 setelah napas/jeda jelas dipotong dengan panduan waveform; file fixed asli juga disertakan di `assets/scene-01/video/`.
 '''
 
 
