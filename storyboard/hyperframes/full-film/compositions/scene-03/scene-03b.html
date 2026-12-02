@@ -203,9 +203,9 @@ svg{display:block;width:100%;height:100%;overflow:hidden}
   const rakaHeadParts=['#raka-head-neck','#raka-head-neckline','#raka-head-shade','#raka-head-hair-01','#raka-head-face','#raka-head-hair-02','#raka-head-hair-03','#raka-head-hair-04','#raka-head-hair-05','#raka-head-ear','#raka-head-nose','#raka-head-brow-left','#raka-head-brow-right','#scene03b-eye-left','#scene03b-eye-right','#raka-head-mouth'];
   // Asset-Warp Rig: Raka bends forward + lowers leg on wrong-label impact, then straightens on correction
   tl.to("#raka-upper-body-bend",{rotation:-10.5,scaleY:0.965,svgOrigin:"334 288",duration:.72,ease:"power3.out"},5.85)
-    .to("#raka-leg-lower-rig",{rotation:-9,y:5,svgOrigin:"312 292",duration:.8,ease:"power3.out"},5.9)
+    .to("#raka-leg-lower-rig",{rotation:-9,svgOrigin:"312 292",duration:.8,ease:"power3.out"},5.9)
     .to("#raka-upper-body-bend",{rotation:-1.5,scaleY:1,svgOrigin:"334 288",duration:.95,ease:"power2.inOut"},7.25)
-    .to("#raka-leg-lower-rig",{rotation:-2,y:1,svgOrigin:"312 292",duration:.95,ease:"sine.inOut"},7.3)
+    .to("#raka-leg-lower-rig",{rotation:-2,svgOrigin:"312 292",duration:.95,ease:"sine.inOut"},7.3)
     .to("#raka-back-torso",{rotation:2.2,svgOrigin:"334 288",duration:1.25,ease:"sine.inOut",repeat:5,yoyo:true},1.55)
     .to(rakaHeadParts,{rotation:-1.4,svgOrigin:"344 218",duration:.52,ease:"sine.out"},2.15)
     .to(rakaHeadParts,{rotation:.4,svgOrigin:"344 218",duration:.7,ease:"sine.inOut"},2.77)
