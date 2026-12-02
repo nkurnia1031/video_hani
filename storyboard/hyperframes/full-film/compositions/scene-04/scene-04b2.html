@@ -217,19 +217,21 @@ const tl=gsap.timeline({paused:true});
 const camera={scale:1.025,x:0,y:18};
 const updateCamera=()=>{const cx=540,cy=760;document.querySelector('#art-camera').setAttribute('transform',`translate(${cx*(1-camera.scale)+camera.x} ${cy*(1-camera.scale)+camera.y}) scale(${camera.scale})`);};
 updateCamera();
-tl.fromTo('#art-camera',{opacity:0},{opacity:1,duration:.25,ease:'power1.out'},0)
-  .to(camera,{scale:1,x:0,y:0,duration:.7,ease:'power3.out',onUpdate:updateCamera},.05)
-  .fromTo('#entry-wipe',{attr:{width:1080}},{attr:{width:0},duration:.56,ease:'power3.inOut'},0);
-tl.to(camera,{scale:1.065,x:0,y:-16,duration:1.1,ease:'power2.out',onUpdate:updateCamera},.9)
-          .fromTo('#narcissistic-stamp',{opacity:0,y:-26,scale:1.24,rotation:-6},{opacity:1,y:0,scale:1,rotation:0,duration:.46,ease:'back.out(1.6)',transformOrigin:'50% 50%'},.45)
-          .to('#narcissistic-stamp',{rotation:1.5,duration:.08,ease:'power1.inOut',yoyo:true,repeat:3},.92);
+tl.fromTo('#art-camera',{opacity:0},{opacity:1,duration:.22,ease:'power1.out'},0)
+  .to(camera,{scale:1,x:0,y:0,duration:.55,ease:'power3.out',onUpdate:updateCamera},.04)
+  .fromTo('#entry-wipe',{attr:{width:1080}},{attr:{width:0},duration:.42,ease:'power3.inOut'},0);
+tl.fromTo('#narcissistic-stamp',{opacity:0,y:-34,scale:1.45,rotation:-9},{opacity:1,y:0,scale:1,rotation:0,duration:.34,ease:'back.out(1.9)',transformOrigin:'50% 50%'},.45)
+          .to(camera,{scale:1.11,x:0,y:-24,duration:.26,ease:'power3.out',onUpdate:updateCamera},.48)
+          .to('#narcissistic-stamp',{rotation:2.4,scale:1.04,duration:.07,ease:'power1.inOut',yoyo:true,repeat:3},.78)
+          .to(camera,{scale:1.065,x:0,y:-16,duration:.75,ease:'power2.inOut',onUpdate:updateCamera},.95);
 
 const rakaHeadParts=['#raka-head-neck','#raka-head-neckline','#raka-head-shade','#raka-head-hair-01','#raka-head-face','#raka-head-hair-02','#raka-head-hair-03','#raka-head-hair-04','#raka-head-hair-05','#raka-head-ear','#raka-head-nose','#raka-head-brow-left','#raka-head-brow-right','#raka-head-eye-left','#raka-head-eye-right','#raka-head-mouth'];
 const dinaHeadParts=['#dina-head-neck','#dina-head-brow-left','#dina-head-mouth','#dina-head-eye-left','#dina-head-nose','#dina-head-face','#dina-head-hair-back','#dina-head-hair-top','#dina-head-ear'];
-tl.to('#raka-back-torso',{rotation:1.9,svgOrigin:'334 288',duration:.3,ease:'power2.out'},.58)
-  .to(rakaHeadParts,{rotation:-2.1,svgOrigin:'344 218',duration:.34,ease:'back.out(1.1)'},.66)
-  .to(rakaHeadParts,{rotation:0,svgOrigin:'344 218',duration:.62,ease:'power2.out'},1.0)
-  .to(dinaHeadParts,{rotation:-1.6,svgOrigin:'166 155',duration:.38,ease:'sine.out'},.72)
+tl.to('#raka-back-torso',{rotation:3.8,svgOrigin:'334 288',duration:.28,ease:'power3.out'},.55)
+  .to(rakaHeadParts,{rotation:-2.8,svgOrigin:'344 218',duration:.32,ease:'back.out(1.3)'},.6)
+  .to('#raka-back-torso',{rotation:1.2,svgOrigin:'334 288',duration:.7,ease:'power2.out'},1.05)
+  .to(rakaHeadParts,{rotation:0,svgOrigin:'344 218',duration:.6,ease:'power2.out'},1.05)
+  .to(dinaHeadParts,{rotation:-2.8,svgOrigin:'166 155',duration:.34,ease:'sine.out'},.68)
   .to(dinaHeadParts,{rotation:0,svgOrigin:'166 155',duration:.6,ease:'power2.out'},1.12);
 function scaleTimelineChildren(timeline,factor){
   timeline.getChildren(false,true,false).forEach(animation=>{
